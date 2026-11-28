@@ -1,7 +1,6 @@
 {
- "updated": "2026-11-28T10:10:44+00:00",
+ "updated": "2026-11-28T18:50:13+00:00",
  "days": [
-  "2026-11-15",
   "2026-11-16",
   "2026-11-17",
   "2026-11-18",
@@ -14,7 +13,8 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "recent_days": 3,
  "items": [
@@ -39,8 +39,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -60,196 +60,17 @@
    ]
   },
   {
-   "label": "うどん",
-   "q": "うどん",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.55,
-   "ratio": 2.47,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    2,
-    0,
-    1,
-    6,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "3f59385202e63b45",
-     "title": "資さんうどんが線路の上に！JR名古屋駅1番線に約70席、12月11日から10日間限定OPEN",
-     "link": "https://report.iko-yo.net/articles/35989",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36260/normal.jpg?1795679536"
-    },
-    {
-     "id": "f6e5589f021d77b0",
-     "title": "資さんうどん、JR名古屋駅1番線に10日間限定で出店。2027年の東海エリア出店より早く「肉ごぼ天うどん」を食べられる",
-     "link": "https://news.yahoo.co.jp/articles/8dad710545806649cbc6399675205f91cb9bdd62",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000038-impgrw-000-1-view.jpg?exp=10800"
-    },
-    {
-     "id": "f50201a8f81f281f",
-     "title": "JR名古屋駅1番線企画 第9弾『資さんうどん』が期間限定オープン！",
-     "link": "https://www.sankei.com/pressrelease/prtimes/QD4UNJPCKVO6RLXSVYSPH42ONM/",
-     "source": "産経ニュース",
-     "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FZPEHUQC4ANPZLCVONO6BH27SKE?auth=011dd3bf66060a645cd4cae68eff1e02a9c93be1585566037e05f1eabbabcb62&quality=50&smart=true&width=1200&height=675"
-    }
-   ]
-  },
-  {
-   "label": "セブン-イレブン",
-   "q": "セブン-イレブン",
-   "kind": "chain",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    1,
-    3,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "381788ce12e4929f",
-     "title": "【12月1日〜発売】セブン-イレブン 新商品パンまとめ「ごつごつちょこぱん くろ」「ふんわり食感ミルクティードーナツ」など",
-     "link": "https://topics.smt.docomo.ne.jp/amp/article/entabe/trend/entabe-62311",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/entabe/m_entabe-62311.jpg"
-    },
-    {
-     "id": "4e324cf6419ff0cf",
-     "title": "【セブン-イレブン】12月1日発売！新商品麺類30選（全国）～「龍上海本店監修 山形赤湯からみそラーメン」「蟹の旨み広がるトマトクリームパスタ」ほか～",
-     "link": "https://entabe.jp/amp/62316/summary-seveneleven-december-1st-new-noodles",
-     "source": "えん食べ [グルメニュース]",
-     "image": "https://image.entabe.jp/upload/20261125/images/thumb_seven-eleven-noodles-zenkoku-20261125.jpg"
-    },
-    {
-     "id": "9a86c5d2d57f6791",
-     "title": "セブン-イレブン 小豆ホイップ揚げパン 十勝産小豆のつぶあん使用 の感想・クチコミ・商品情報",
-     "link": "https://mognavi.jp/product/1415525",
-     "source": "もぐナビ",
-     "image": null
-    }
-   ]
-  },
-  {
-   "label": "ハンバーグ",
-   "q": "ハンバーグ",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "a9d56f29e64cf0c2",
-     "title": "東急ストア×東急病院 第６弾『東急病院管理栄養士監修 豆腐ハンバーグ弁当』を発売！",
-     "link": "https://prtimes.jp/main/html/rd/p/000001423.000010686.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/10686/1423/10686-1423-71a093bde19f3ff939d14869b45adcdd-3040x1316.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "c79345d0a658b396",
-     "title": "「ほっともっと」とろ～り濃厚！4種のチーズを包み込んだ『チーズインハンバーグ弁当』新発売",
-     "link": "https://prtimes.jp/main/html/rd/p/000001749.000054093.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/54093/1749/54093-1749-55d0a0e9b81c335d565540fae1faf322-1081x1441.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "弁当",
-   "q": "弁当",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "a9d56f29e64cf0c2",
-     "title": "東急ストア×東急病院 第６弾『東急病院管理栄養士監修 豆腐ハンバーグ弁当』を発売！",
-     "link": "https://prtimes.jp/main/html/rd/p/000001423.000010686.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/10686/1423/10686-1423-71a093bde19f3ff939d14869b45adcdd-3040x1316.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "c79345d0a658b396",
-     "title": "「ほっともっと」とろ～り濃厚！4種のチーズを包み込んだ『チーズインハンバーグ弁当』新発売",
-     "link": "https://prtimes.jp/main/html/rd/p/000001749.000054093.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/54093/1749/54093-1749-55d0a0e9b81c335d565540fae1faf322-1081x1441.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
    "label": "さつまいも",
    "q": "さつまいも",
    "kind": "dish",
    "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    1,
     0,
     1,
     0,
@@ -259,6 +80,7 @@
     0,
     0,
     2,
+    0,
     0
    ],
    "articles": [
@@ -275,6 +97,54 @@
      "link": "https://report.iko-yo.net/articles/35885",
      "source": "いこーよニュース",
      "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36174/normal.jpg?1795504917"
+    }
+   ]
+  },
+  {
+   "label": "焼肉",
+   "q": "焼肉",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "9520e14d078bd371",
+     "title": "銀座のステーキ名店・銀座一宮が、本気で焼肉に挑む。築地場外市場に【炭火焼肉 一宮】が2026年12月1日（火）オープン",
+     "link": "https://prtimes.jp/main/html/rd/p/000000011.000172839.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/172839/11/172839-11-1f530dc8773c01422836a5e54a57192f-1252x700.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "d5472fdc2a0d8cd1",
+     "title": "あの焼肉の名店“叙々苑”が名古屋に初上陸! 4/23オープン",
+     "link": "https://www.walkerplus.com/article/5147/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/5147/11829_615.jpg"
+    },
+    {
+     "id": "99f2f21d5683b39a",
+     "title": "「焼肉焼いて」とおねだり! 2度美味しいメイド居酒屋",
+     "link": "https://www.walkerplus.com/article/2953/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/2953/7017_615.jpg"
     }
    ]
   }

@@ -1,18 +1,13 @@
 {
- "updated": "2026-11-28T19:10:00+09:00",
- "items": 377,
- "with_image": 329,
- "google_decode_ok": 35,
+ "updated": "2026-11-29T03:49:29+09:00",
+ "items": 369,
+ "with_image": 327,
+ "google_decode_ok": 49,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "kobe-journal.com: URLError: <urlopen error timed out>",
-  "www.shizuoka-life.jp: URLError: <urlopen error timed out>",
-  "x-bomberth.com: URLError: <urlopen error timed out>",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.nikkan.co.jp: HTTPError: HTTP Error 405: Not Allowed",
-  "howtravel-gourmet.com: URLError: <urlopen error timed out>"
+  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden",
+  "x-bomberth.com: TimeoutError: The read operation timed out",
+  "www.nikkan.co.jp: HTTPError: HTTP Error 405: Not Allowed"
  ]
 }
