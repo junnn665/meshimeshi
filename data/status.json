@@ -1,13 +1,12 @@
 {
- "updated": "2026-11-29T03:49:29+09:00",
- "items": 369,
- "with_image": 327,
- "google_decode_ok": 49,
+ "updated": "2026-11-29T09:26:01+09:00",
+ "items": 375,
+ "with_image": 333,
+ "google_decode_ok": 38,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden",
-  "x-bomberth.com: TimeoutError: The read operation timed out",
+  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
   "www.nikkan.co.jp: HTTPError: HTTP Error 405: Not Allowed"
  ]
 }
