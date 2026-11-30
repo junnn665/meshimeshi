@@ -1,7 +1,6 @@
 {
- "updated": "2026-11-30T07:55:01+00:00",
+ "updated": "2026-11-30T21:12:26+00:00",
  "days": [
-  "2026-11-17",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
@@ -14,98 +13,9 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "recent_days": 3,
- "items": [
-  {
-   "label": "おいおいこんな美味しくて良いの",
-   "q": "おいおいこんな美味しくて良いの",
-   "kind": "shop",
-   "recent": 2,
-   "base_per_day": 0.0,
-   "ratio": 2.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "dbf0f224b31ca924",
-     "title": "「おいおいこんな美味しくて良いの」愛知県の知る人ぞ知る“ステーキの名店”に「超絶コスパ」「赤ワインもガブガブ進む」の声",
-     "link": "https://news.nicovideo.jp/watch/nw20042395?news_ref=search_search",
-     "source": "ニコニコニュース",
-     "image": null
-    },
-    {
-     "id": "d5ce9cbb23e919a5",
-     "title": "「おいおいこんな美味しくて良いの」 愛知県の“ステーキの名店”に「超絶コスパ」「赤ワインもガブガブ進む」の声 | グルメ ねとらぼリサーチ",
-     "link": "https://nlab.itmedia.co.jp/research/articles/4116826/",
-     "source": "ねとらぼ",
-     "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/11/1795162049_1726564931_pixta_92857246_M.jpg"
-    }
-   ]
-  },
-  {
-   "label": "焼肉",
-   "q": "焼肉",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    2,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "9c0b9811cb4f7285",
-     "title": "【あみやき亭中部地区】12月2日（水）千種店が移転グランドオープン！ドリンク4品半額を開催！アイスクリームバー導入で食べ放題もさらに進化 ！宴会席完備！12月14日（月）から平日焼肉ランチもスタート！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000413.000130952.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/130952/413/130952-413-5166ba45b9172502275ebb617deb5ed3-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "9520e14d078bd371",
-     "title": "銀座のステーキ名店・銀座一宮が、本気で焼肉に挑む。築地場外市場に【炭火焼肉 一宮】が2026年12月1日（火）オープン",
-     "link": "https://prtimes.jp/main/html/rd/p/000000011.000172839.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/172839/11/172839-11-1f530dc8773c01422836a5e54a57192f-1252x700.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "d5472fdc2a0d8cd1",
-     "title": "あの焼肉の名店“叙々苑”が名古屋に初上陸! 4/23オープン",
-     "link": "https://www.walkerplus.com/article/5147/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/5147/11829_615.jpg"
-    }
-   ]
-  }
- ]
+ "items": []
 }
