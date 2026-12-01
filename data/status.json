@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-01T06:11:52+09:00",
- "items": 383,
- "with_image": 355,
- "google_decode_ok": 41,
+ "updated": "2026-12-01T19:40:18+09:00",
+ "items": 380,
+ "with_image": 353,
+ "google_decode_ok": 59,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.msn.com: og:image なし (43324 文字)",
   "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
-  "natalie.mu: HTTPError: HTTP Error 405: Not Allowed"
+  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
+  "go2senkyo.com: HTTPError: HTTP Error 403: Forbidden",
+  "x-bomberth.com: TimeoutError: The read operation timed out"
  ]
 }

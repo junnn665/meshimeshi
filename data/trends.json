@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:12:26+00:00",
+ "updated": "2026-12-01T10:40:56+00:00",
  "days": [
   "2026-11-18",
   "2026-11-19",
@@ -17,5 +17,191 @@
   "2026-12-01"
  ],
  "recent_days": 3,
- "items": []
+ "items": [
+  {
+   "label": "いちご",
+   "q": "いちご",
+   "kind": "dish",
+   "recent": 6,
+   "base_per_day": 0.27,
+   "ratio": 3.58,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    3,
+    2
+   ],
+   "articles": [
+    {
+     "id": "8c6fe5ba9679c14f",
+     "title": "名駅直結の人気カフェに冬の限定メニュー！苺のパンケーキにスモアココアなど12/3〜",
+     "link": "https://news.livedoor.com/article/detail/32948888/",
+     "source": "ライブドアニュース",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/5/d57e5_1784_47f7a10bf783772ddb5fbda7669eb7de.jpg"
+    },
+    {
+     "id": "45e208882cdd8ef3",
+     "title": "いちごスイーツの行列店『オードリー』がJR名古屋タカシマヤに12月23日まで期間限定出店",
+     "link": "https://jouhou.nagoya/audrey-202612/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2025/12/audrey-image001-600x400.jpg"
+    },
+    {
+     "id": "f3b813f8432231e4",
+     "title": "【名古屋】＜鉄板焼「匠」＞炎とドライアイスが織りなす、ライブ感あふれる美食体験あいち牛や金目鯛、旬のいちご「とちおとめ」を贅沢に堪能『五感で楽しむ早春の特別コース』",
+     "link": "https://www.at-s.com/feed/article/pr_times/2109638.html",
+     "source": "アットエス",
+     "image": null
+    }
+   ]
+  },
+  {
+   "label": "銀だこ",
+   "q": "銀だこ",
+   "kind": "chain",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "articles": [
+    {
+     "id": "dfec1003e6ce7f8f",
+     "title": "たこ焼居酒屋『銀だこハイボール酒場』名古屋2号店が栄に12月2日オープン。お値打ち開店記念イベントを実施",
+     "link": "https://jouhou.nagoya/gindaco-highball-sakae/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gindaco-highball-sakae001-600x400.jpg"
+    },
+    {
+     "id": "33c95dc866f4fad1",
+     "title": "名古屋・栄エリアに初登場！「銀だこハイボール酒場」が2026年12月2日に栄住吉にてグランドオープン メニュー＆営業時間＆2日間限定のお得なオープニングイベントなど注目ポイントを徹底解説【栄】",
+     "link": "https://nagoyato.com/posts/21290",
+     "source": "ナゴヤトコトン",
+     "image": "https://nagoyato.com/wp-content/uploads/2026/11/image-164-edited.png"
+    }
+   ]
+  },
+  {
+   "label": "ローソン",
+   "q": "ローソン",
+   "kind": "chain",
+   "recent": 7,
+   "base_per_day": 0.82,
+   "ratio": 2.17,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    5,
+    0,
+    0,
+    6,
+    1
+   ],
+   "articles": [
+    {
+     "id": "b3a1827685905edd",
+     "title": "【12月1日～発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×ゴディバ ショコラロールケーキ」・「ザクほろシュー（ダブルチョコクリーム）」など注目デザートまとめ",
+     "link": "https://entabe.jp/62382/seven-eleven-familymart-lawson-new-sweets-december-2026",
+     "source": "えん食べ [グルメニュース]",
+     "image": "https://image.entabe.jp/upload/20261201/images/thumbnail_20261201_1280_web_1.jpg"
+    },
+    {
+     "id": "d7b2df1dc640ecc7",
+     "title": "画像・写真 | ローソン、味仙・七宝麻辣湯・重慶飯店監修の“痺れ・旨辛グルメ”発売 名店の味を手頃な価格で 2枚目",
+     "link": "https://www.oricon.co.jp/news/2496286/photo/2/",
+     "source": "オリコンニュース",
+     "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496286/20261130_164657_p_o_72926355.jpg"
+    },
+    {
+     "id": "2f12c49511c0b137",
+     "title": "【ローソン】浅草ヨシカミにグリル満天星、“パンエス”ほか老舗・人気店9社とコラボ 洋食からスイーツまで名店監修グルメずらり",
+     "link": "https://www.oricon.co.jp/news/2496305/photo/3/",
+     "source": "オリコンニュース",
+     "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496305/20261130_164657_p_o_72926355.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ファミリーマート",
+   "q": "ファミリーマート",
+   "kind": "chain",
+   "recent": 3,
+   "base_per_day": 0.27,
+   "ratio": 1.93,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1
+   ],
+   "articles": [
+    {
+     "id": "84af5f168b3b0c6f",
+     "title": "【12月1日発売】ファミリーマート 新商品お惣菜まとめ「国産黒毛和牛のすき焼き」「やわらか食感の牛すじ煮込み」など",
+     "link": "https://entabe.jp/62355/summary-familymart-december-1st-new-deli",
+     "source": "えん食べ [グルメニュース]",
+     "image": "https://image.entabe.jp/upload/20261130/images/thumb_deli.jpg"
+    },
+    {
+     "id": "315850e22f9717c0",
+     "title": "【2026年12月発売!】今週発売! ファミリーマートの注目新作スイーツ4選",
+     "link": "https://article.auone.jp/5df7fcb9-f312-477f-bc79-bcf5f67bcbf1",
+     "source": "au Webポータル",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/11/30/https___news_mynavi_jp_article_20261130-5445671__w1200.webp"
+    },
+    {
+     "id": "e872b957d6542d13",
+     "title": "ファミリーマート いちごとミルクのスティックケーキ（ファミリーマート）クチコミ1件・評価4.0/7点",
+     "link": "https://mognavi.jp/product/1413510",
+     "source": "もぐナビ",
+     "image": "https://mognavi.jp/image/food/00/01/01/3681187_original.jpg"
+    }
+   ]
+  }
+ ]
 }
