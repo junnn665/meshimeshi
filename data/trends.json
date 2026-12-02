@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-01T10:40:56+00:00",
+ "updated": "2026-12-02T08:46:23+00:00",
  "days": [
-  "2026-11-18",
   "2026-11-19",
   "2026-11-20",
   "2026-11-21",
@@ -14,20 +13,116 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "recent_days": 3,
  "items": [
   {
-   "label": "いちご",
-   "q": "いちご",
-   "kind": "dish",
+   "label": "ファミリーマート",
+   "q": "ファミリーマート",
+   "kind": "chain",
    "recent": 6,
-   "base_per_day": 0.27,
-   "ratio": 3.58,
+   "base_per_day": 0.18,
+   "ratio": 4.21,
    "new": false,
    "daily": [
     0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    3
+   ],
+   "articles": [
+    {
+     "id": "c87795bf5ff53435",
+     "title": "ファミリーマート、パンの耳約1.2トンを活用―東海約2,500店でグラタン",
+     "link": "https://news.infoseek.co.jp/article/zaikei_880182/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/zaikei/zaikei_880182_0-enlarge.jpg"
+    },
+    {
+     "id": "c99ba452827ccc3c",
+     "title": "ファミリーマート、サンドイッチ製造工程で生じるパンの耳を活用した「ミートソースのパングラタン」を東海エリアで数量限定発売",
+     "link": "https://www.nikkei.com/article/DGXZRSP716087_S6A201C2000000/",
+     "source": "日本経済新聞",
+     "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3966104002122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=30ff09595e2c0cfa085eeea36ecec8db"
+    },
+    {
+     "id": "8de92a9632fe19a5",
+     "title": "ファミリーマート、東海エリアの約2,500店でパングラタン発売",
+     "link": "https://news.dellows.jp/1472835/",
+     "source": "Dellows News",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1472835_1.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ローソン",
+   "q": "ローソン",
+   "kind": "chain",
+   "recent": 9,
+   "base_per_day": 0.82,
+   "ratio": 2.75,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    5,
+    0,
+    0,
+    6,
+    1,
+    2
+   ],
+   "articles": [
+    {
+     "id": "8bf033cd93687158",
+     "title": "ローソン、人気店監修グルメフェアで11品発売 - 「パンとエスプレッソと」コラボ3品は12/14までアプリクーポンで30円引き",
+     "link": "https://news.infoseek.co.jp/article/mynavi_3252216/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3252216_0-enlarge.jpg"
+    },
+    {
+     "id": "9b315f4cd8783e42",
+     "title": "ローソン「人気店監修 グルメフェア」｜人気店の味を気軽に楽しめる11品が12月1日に登場",
+     "link": "https://dtimes.jp/post-1486778/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-6bff1bd8e406a2ea06789b27b9dd3b74-20261202-1f79ba.jpg"
+    },
+    {
+     "id": "b3a1827685905edd",
+     "title": "【12月1日～発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×ゴディバ ショコラロールケーキ」・「ザクほろシュー（ダブルチョコクリーム）」など注目デザートまとめ",
+     "link": "https://entabe.jp/62382/seven-eleven-familymart-lawson-new-sweets-december-2026",
+     "source": "えん食べ [グルメニュース]",
+     "image": "https://image.entabe.jp/upload/20261201/images/thumbnail_20261201_1280_web_1.jpg"
+    }
+   ]
+  },
+  {
+   "label": "いちご",
+   "q": "いちご",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.36,
+   "ratio": 2.63,
+   "new": false,
+   "daily": [
     0,
     0,
     0,
@@ -40,7 +135,8 @@
     0,
     1,
     3,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -67,9 +163,9 @@
    ]
   },
   {
-   "label": "銀だこ",
-   "q": "銀だこ",
-   "kind": "chain",
+   "label": "中華",
+   "q": "町中華",
+   "kind": "dish",
    "recent": 2,
    "base_per_day": 0.0,
    "ratio": 2.5,
@@ -92,29 +188,29 @@
    ],
    "articles": [
     {
-     "id": "dfec1003e6ce7f8f",
-     "title": "たこ焼居酒屋『銀だこハイボール酒場』名古屋2号店が栄に12月2日オープン。お値打ち開店記念イベントを実施",
-     "link": "https://jouhou.nagoya/gindaco-highball-sakae/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gindaco-highball-sakae001-600x400.jpg"
+     "id": "f74310f61444a965",
+     "title": "カロリーの集合住宅かよ！ 名古屋駅近くで1280円の超・背徳メシを発見 見た目は炒飯界のラスボス…食べたら「計算されてるぞ」",
+     "link": "https://news.infoseek.co.jp/article/trafficnews_732840/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/trafficnews/trafficnews_732840_0-enlarge.jpg"
     },
     {
-     "id": "33c95dc866f4fad1",
-     "title": "名古屋・栄エリアに初登場！「銀だこハイボール酒場」が2026年12月2日に栄住吉にてグランドオープン メニュー＆営業時間＆2日間限定のお得なオープニングイベントなど注目ポイントを徹底解説【栄】",
-     "link": "https://nagoyato.com/posts/21290",
-     "source": "ナゴヤトコトン",
-     "image": "https://nagoyato.com/wp-content/uploads/2026/11/image-164-edited.png"
+     "id": "be7e8aafa6e4f758",
+     "title": "＜明日から＞ファミマ「丸源ラーメン」監修の2品登場 「肉そば」＆相性抜群の「熟成醤油 チャーハン」",
+     "link": "https://news.infoseek.co.jp/article/modelpress_4885854/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/modelpress/modelpress_4885854_0-enlarge.jpg"
     }
    ]
   },
   {
-   "label": "ローソン",
-   "q": "ローソン",
-   "kind": "chain",
-   "recent": 7,
-   "base_per_day": 0.82,
-   "ratio": 2.17,
-   "new": false,
+   "label": "おにぎり",
+   "q": "おにぎり",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
    "daily": [
     0,
     0,
@@ -122,46 +218,87 @@
     0,
     0,
     0,
-    1,
-    2,
-    1,
-    5,
     0,
     0,
-    6,
+    0,
+    0,
+    0,
+    1,
+    0,
     1
    ],
    "articles": [
+    {
+     "id": "e25fa497c7bea837",
+     "title": "【2026年12月第1週】コンビニおにぎり・コンビニ手巻寿司の新商品！海老マヨやカニカマ寿司など冬の新作まとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31264/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31264.jpg?ts=1796174100000"
+    },
+    {
+     "id": "389ab3bce3e85282",
+     "title": "ローソン「人気店監修 グルメフェア」開始 グリル満天星の大人様プレート、吉野家の牛丼おにぎりなど",
+     "link": "https://topics.smt.docomo.ne.jp/article/ssnp/business/ssnp-20261130-713931?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png"
+    }
+   ]
+  },
+  {
+   "label": "ケーキ",
+   "q": "ケーキ",
+   "kind": "dish",
+   "recent": 6,
+   "base_per_day": 0.82,
+   "ratio": 1.88,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    3,
+    3,
+    1,
+    0,
+    2,
+    2,
+    2
+   ],
+   "articles": [
+    {
+     "id": "1d366b57c07222b9",
+     "title": "【2026年12月第1週】コンビニスイーツの新商品！ミニかまくらやゴディバコラボロールケーキなど冬の新作まとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31270/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31270.jpg?ts=1796192100000"
+    },
+    {
+     "id": "313354451372647f",
+     "title": "【梅田】東海オンエア『りょう』さんの『La Maison du R』が関西初出店！限定ケーキも（よっしー@関西グルメ） - エキスパート",
+     "link": "https://news.yahoo.co.jp/expert/articles/aeefba76dcc1bafce7db19710ab227c70ba0e1e7",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/yosshikansaigurume/02778950/title-1796133714507.jpeg?exp=10800"
+    },
     {
      "id": "b3a1827685905edd",
      "title": "【12月1日～発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×ゴディバ ショコラロールケーキ」・「ザクほろシュー（ダブルチョコクリーム）」など注目デザートまとめ",
      "link": "https://entabe.jp/62382/seven-eleven-familymart-lawson-new-sweets-december-2026",
      "source": "えん食べ [グルメニュース]",
      "image": "https://image.entabe.jp/upload/20261201/images/thumbnail_20261201_1280_web_1.jpg"
-    },
-    {
-     "id": "d7b2df1dc640ecc7",
-     "title": "画像・写真 | ローソン、味仙・七宝麻辣湯・重慶飯店監修の“痺れ・旨辛グルメ”発売 名店の味を手頃な価格で 2枚目",
-     "link": "https://www.oricon.co.jp/news/2496286/photo/2/",
-     "source": "オリコンニュース",
-     "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496286/20261130_164657_p_o_72926355.jpg"
-    },
-    {
-     "id": "2f12c49511c0b137",
-     "title": "【ローソン】浅草ヨシカミにグリル満天星、“パンエス”ほか老舗・人気店9社とコラボ 洋食からスイーツまで名店監修グルメずらり",
-     "link": "https://www.oricon.co.jp/news/2496305/photo/3/",
-     "source": "オリコンニュース",
-     "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496305/20261130_164657_p_o_72926355.jpg"
     }
    ]
   },
   {
-   "label": "ファミリーマート",
-   "q": "ファミリーマート",
-   "kind": "chain",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
+   "label": "パン",
+   "q": "パン",
+   "kind": "dish",
+   "recent": 14,
+   "base_per_day": 2.36,
+   "ratio": 1.79,
    "new": false,
    "daily": [
     0,
@@ -169,37 +306,37 @@
     0,
     0,
     0,
+    8,
+    3,
+    5,
+    7,
+    2,
     1,
+    5,
     2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    1
+    7
    ],
    "articles": [
     {
-     "id": "84af5f168b3b0c6f",
-     "title": "【12月1日発売】ファミリーマート 新商品お惣菜まとめ「国産黒毛和牛のすき焼き」「やわらか食感の牛すじ煮込み」など",
-     "link": "https://entabe.jp/62355/summary-familymart-december-1st-new-deli",
-     "source": "えん食べ [グルメニュース]",
-     "image": "https://image.entabe.jp/upload/20261130/images/thumb_deli.jpg"
+     "id": "8bf033cd93687158",
+     "title": "ローソン、人気店監修グルメフェアで11品発売 - 「パンとエスプレッソと」コラボ3品は12/14までアプリクーポンで30円引き",
+     "link": "https://news.infoseek.co.jp/article/mynavi_3252216/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3252216_0-enlarge.jpg"
     },
     {
-     "id": "315850e22f9717c0",
-     "title": "【2026年12月発売!】今週発売! ファミリーマートの注目新作スイーツ4選",
-     "link": "https://article.auone.jp/5df7fcb9-f312-477f-bc79-bcf5f67bcbf1",
-     "source": "au Webポータル",
-     "image": "https://portal.auone.jp/media/thumbnails/2026/11/30/https___news_mynavi_jp_article_20261130-5445671__w1200.webp"
+     "id": "c87795bf5ff53435",
+     "title": "ファミリーマート、パンの耳約1.2トンを活用―東海約2,500店でグラタン",
+     "link": "https://news.infoseek.co.jp/article/zaikei_880182/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/zaikei/zaikei_880182_0-enlarge.jpg"
     },
     {
-     "id": "e872b957d6542d13",
-     "title": "ファミリーマート いちごとミルクのスティックケーキ（ファミリーマート）クチコミ1件・評価4.0/7点",
-     "link": "https://mognavi.jp/product/1413510",
-     "source": "もぐナビ",
-     "image": "https://mognavi.jp/image/food/00/01/01/3681187_original.jpg"
+     "id": "a37b531c2b50e885",
+     "title": "サンドイッチの“パンの耳”約1.2トンをアップサイクル！ 冬のあったか夕食に濃厚デミグラス仕立ての「ミートソースのパングラタン」 〜朝のサンドイッチが夜のごちそうへ。12月8日（火）発売",
+     "link": "https://hamamatsu.keizai.biz/release/695580/",
+     "source": "浜松経済新聞",
+     "image": "https://prtimes.jp/img/46210/2669/thumb/d46210-2669-f466eb8916c6f2c1da64-5.jpg"
     }
    ]
   }
