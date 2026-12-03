@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-02T17:45:36+09:00",
- "items": 381,
- "with_image": 359,
+ "updated": "2026-12-03T20:16:51+09:00",
+ "items": 378,
+ "with_image": 354,
  "google_decode_ok": 65,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.nagoyatv.com: og:image なし (41533 文字)",
-  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden",
-  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.msn.com: og:image なし (43353 文字)",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "tver.jp: og:image なし (17548 文字)",
+  "www.hotpepper.jp: og:image なし (74670 文字)",
+  "www.hotpepper.jp: og:image なし (69983 文字)"
  ]
 }

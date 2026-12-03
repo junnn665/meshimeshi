@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-02T08:46:23+00:00",
+ "updated": "2026-12-03T11:17:28+00:00",
  "days": [
-  "2026-11-19",
   "2026-11-20",
   "2026-11-21",
   "2026-11-22",
@@ -14,17 +13,66 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "recent_days": 3,
  "items": [
   {
+   "label": "手羽先",
+   "q": "手羽先",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.0,
+   "ratio": 5.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "articles": [
+    {
+     "id": "00bc35533cf6f863",
+     "title": "プレスリリース：［名古屋4号店］手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に 藤が丘駅前にオープン！当日は生ビールが1円！（PR TIMES）",
+     "link": "https://mainichi.jp/articles/20261203/pr2/00m/020/440000c",
+     "source": "毎日新聞",
+     "image": null
+    },
+    {
+     "id": "e296ef1428f57f71",
+     "title": "【名古屋市・栄】栄駅徒歩1分！ドン・キホーテ栄本店6階の屋内BBQ場で東海地方のご当地グルメを満喫！手羽先や味噌トンテキなどを楽しめる「東海名物BBQコース」が12月5日（土）より新登場！",
+     "link": "https://prtimes.jp/main/html/rd/p/000001230.000045400.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/45400/1230/45400-1230-29c9955edbd2040d22fbff3c638304da-1007x1007.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "e7f6dc14668ff197",
+     "title": "【虎ノ門】ワンランク上の世界の山ちゃん 「山」が虎ノ門ヒルズにオープン！ 名古屋コーチンと幻の手羽先を実食",
+     "link": "https://topics.smt.docomo.ne.jp/amp/article/irohameguri/region/irohameguri-39542",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/irohameguri/m_irohameguri-39542.jpg"
+    }
+   ]
+  },
+  {
    "label": "ファミリーマート",
    "q": "ファミリーマート",
    "kind": "chain",
-   "recent": 6,
+   "recent": 4,
    "base_per_day": 0.18,
-   "ratio": 4.21,
+   "ratio": 2.91,
    "new": false,
    "daily": [
     0,
@@ -32,7 +80,6 @@
     0,
     0,
     0,
-    2,
     0,
     0,
     0,
@@ -40,7 +87,8 @@
     0,
     2,
     1,
-    3
+    3,
+    0
    ],
    "articles": [
     {
@@ -67,60 +115,12 @@
    ]
   },
   {
-   "label": "ローソン",
-   "q": "ローソン",
-   "kind": "chain",
-   "recent": 9,
-   "base_per_day": 0.82,
-   "ratio": 2.75,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    1,
-    5,
-    0,
-    0,
-    6,
-    1,
-    2
-   ],
-   "articles": [
-    {
-     "id": "8bf033cd93687158",
-     "title": "ローソン、人気店監修グルメフェアで11品発売 - 「パンとエスプレッソと」コラボ3品は12/14までアプリクーポンで30円引き",
-     "link": "https://news.infoseek.co.jp/article/mynavi_3252216/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3252216_0-enlarge.jpg"
-    },
-    {
-     "id": "9b315f4cd8783e42",
-     "title": "ローソン「人気店監修 グルメフェア」｜人気店の味を気軽に楽しめる11品が12月1日に登場",
-     "link": "https://dtimes.jp/post-1486778/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-6bff1bd8e406a2ea06789b27b9dd3b74-20261202-1f79ba.jpg"
-    },
-    {
-     "id": "b3a1827685905edd",
-     "title": "【12月1日～発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×ゴディバ ショコラロールケーキ」・「ザクほろシュー（ダブルチョコクリーム）」など注目デザートまとめ",
-     "link": "https://entabe.jp/62382/seven-eleven-familymart-lawson-new-sweets-december-2026",
-     "source": "えん食べ [グルメニュース]",
-     "image": "https://image.entabe.jp/upload/20261201/images/thumbnail_20261201_1280_web_1.jpg"
-    }
-   ]
-  },
-  {
    "label": "いちご",
    "q": "いちご",
    "kind": "dish",
    "recent": 5,
-   "base_per_day": 0.36,
-   "ratio": 2.63,
+   "base_per_day": 0.55,
+   "ratio": 2.09,
    "new": false,
    "daily": [
     0,
@@ -130,213 +130,35 @@
     0,
     1,
     1,
-    1,
     0,
     0,
     1,
     3,
     2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "8c6fe5ba9679c14f",
-     "title": "名駅直結の人気カフェに冬の限定メニュー！苺のパンケーキにスモアココアなど12/3〜",
-     "link": "https://news.livedoor.com/article/detail/32948888/",
-     "source": "ライブドアニュース",
-     "image": "https://image.news.livedoor.com/newsimage/stf/d/5/d57e5_1784_47f7a10bf783772ddb5fbda7669eb7de.jpg"
-    },
-    {
-     "id": "45e208882cdd8ef3",
-     "title": "いちごスイーツの行列店『オードリー』がJR名古屋タカシマヤに12月23日まで期間限定出店",
-     "link": "https://jouhou.nagoya/audrey-202612/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2025/12/audrey-image001-600x400.jpg"
-    },
-    {
-     "id": "f3b813f8432231e4",
-     "title": "【名古屋】＜鉄板焼「匠」＞炎とドライアイスが織りなす、ライブ感あふれる美食体験あいち牛や金目鯛、旬のいちご「とちおとめ」を贅沢に堪能『五感で楽しむ早春の特別コース』",
-     "link": "https://www.at-s.com/feed/article/pr_times/2109638.html",
-     "source": "アットエス",
-     "image": null
-    }
-   ]
-  },
-  {
-   "label": "中華",
-   "q": "町中華",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.0,
-   "ratio": 2.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     1,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "f74310f61444a965",
-     "title": "カロリーの集合住宅かよ！ 名古屋駅近くで1280円の超・背徳メシを発見 見た目は炒飯界のラスボス…食べたら「計算されてるぞ」",
-     "link": "https://news.infoseek.co.jp/article/trafficnews_732840/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/trafficnews/trafficnews_732840_0-enlarge.jpg"
-    },
-    {
-     "id": "be7e8aafa6e4f758",
-     "title": "＜明日から＞ファミマ「丸源ラーメン」監修の2品登場 「肉そば」＆相性抜群の「熟成醤油 チャーハン」",
-     "link": "https://news.infoseek.co.jp/article/modelpress_4885854/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/modelpress/modelpress_4885854_0-enlarge.jpg"
-    }
-   ]
-  },
-  {
-   "label": "おにぎり",
-   "q": "おにぎり",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.0,
-   "ratio": 2.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "e25fa497c7bea837",
-     "title": "【2026年12月第1週】コンビニおにぎり・コンビニ手巻寿司の新商品！海老マヨやカニカマ寿司など冬の新作まとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-31264/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31264.jpg?ts=1796174100000"
-    },
-    {
-     "id": "389ab3bce3e85282",
-     "title": "ローソン「人気店監修 グルメフェア」開始 グリル満天星の大人様プレート、吉野家の牛丼おにぎりなど",
-     "link": "https://topics.smt.docomo.ne.jp/article/ssnp/business/ssnp-20261130-713931?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png"
-    }
-   ]
-  },
-  {
-   "label": "ケーキ",
-   "q": "ケーキ",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.82,
-   "ratio": 1.88,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    3,
-    3,
-    1,
-    0,
-    2,
-    2,
     2
    ],
    "articles": [
     {
-     "id": "1d366b57c07222b9",
-     "title": "【2026年12月第1週】コンビニスイーツの新商品！ミニかまくらやゴディバコラボロールケーキなど冬の新作まとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-31270/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31270.jpg?ts=1796192100000"
+     "id": "1151d6f50eeb64af",
+     "title": "0〜5歳無料！ヒルトン名古屋で地中海×いちごスイーツ食べ放題の冬ビュッフェが1/7〜",
+     "link": "https://report.iko-yo.net/articles/36133",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36443/normal.jpg?1796280239"
     },
     {
-     "id": "313354451372647f",
-     "title": "【梅田】東海オンエア『りょう』さんの『La Maison du R』が関西初出店！限定ケーキも（よっしー@関西グルメ） - エキスパート",
-     "link": "https://news.yahoo.co.jp/expert/articles/aeefba76dcc1bafce7db19710ab227c70ba0e1e7",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/yosshikansaigurume/02778950/title-1796133714507.jpeg?exp=10800"
+     "id": "c09aa090480e61f1",
+     "title": "【愛知・西尾】いちご農園の『ベリーちゃんのいちごパフェ』12/11㈮解禁！1個～圧巻の3段タワー【６個盛り合わせ】まで登場！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000035.000108194.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/108194/35/108194-35-93f7c92a3dd163ecb5b4c9c486573be7-1200x800.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "b3a1827685905edd",
-     "title": "【12月1日～発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×ゴディバ ショコラロールケーキ」・「ザクほろシュー（ダブルチョコクリーム）」など注目デザートまとめ",
-     "link": "https://entabe.jp/62382/seven-eleven-familymart-lawson-new-sweets-december-2026",
-     "source": "えん食べ [グルメニュース]",
-     "image": "https://image.entabe.jp/upload/20261201/images/thumbnail_20261201_1280_web_1.jpg"
-    }
-   ]
-  },
-  {
-   "label": "パン",
-   "q": "パン",
-   "kind": "dish",
-   "recent": 14,
-   "base_per_day": 2.36,
-   "ratio": 1.79,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    8,
-    3,
-    5,
-    7,
-    2,
-    1,
-    5,
-    2,
-    7
-   ],
-   "articles": [
-    {
-     "id": "8bf033cd93687158",
-     "title": "ローソン、人気店監修グルメフェアで11品発売 - 「パンとエスプレッソと」コラボ3品は12/14までアプリクーポンで30円引き",
-     "link": "https://news.infoseek.co.jp/article/mynavi_3252216/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3252216_0-enlarge.jpg"
-    },
-    {
-     "id": "c87795bf5ff53435",
-     "title": "ファミリーマート、パンの耳約1.2トンを活用―東海約2,500店でグラタン",
-     "link": "https://news.infoseek.co.jp/article/zaikei_880182/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/zaikei/zaikei_880182_0-enlarge.jpg"
-    },
-    {
-     "id": "a37b531c2b50e885",
-     "title": "サンドイッチの“パンの耳”約1.2トンをアップサイクル！ 冬のあったか夕食に濃厚デミグラス仕立ての「ミートソースのパングラタン」 〜朝のサンドイッチが夜のごちそうへ。12月8日（火）発売",
-     "link": "https://hamamatsu.keizai.biz/release/695580/",
-     "source": "浜松経済新聞",
-     "image": "https://prtimes.jp/img/46210/2669/thumb/d46210-2669-f466eb8916c6f2c1da64-5.jpg"
+     "id": "4f67d4aced31ff17",
+     "title": "ヒルトン名古屋「いちご×抹茶」スイーツビュッフェ、“ぷるぷる”わらび餅付き大福や春色ティラミス",
+     "link": "https://www.fashion-press.net/news/154165",
+     "source": "ファッションプレス",
+     "image": "https://www.fashion-press.net/img/news/154165/top.jpg?1796185233"
     }
    ]
   }
