@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-03T11:17:28+00:00",
+ "updated": "2026-12-04T07:45:24+00:00",
  "days": [
-  "2026-11-20",
   "2026-11-21",
   "2026-11-22",
   "2026-11-23",
@@ -14,7 +13,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "recent_days": 3,
  "items": [
@@ -39,8 +39,8 @@
     0,
     0,
     0,
-    0,
-    5
+    5,
+    0
    ],
    "articles": [
     {
@@ -70,9 +70,9 @@
    "label": "ファミリーマート",
    "q": "ファミリーマート",
    "kind": "chain",
-   "recent": 4,
-   "base_per_day": 0.18,
-   "ratio": 2.91,
+   "recent": 5,
+   "base_per_day": 0.27,
+   "ratio": 3.02,
    "new": false,
    "daily": [
     0,
@@ -84,13 +84,20 @@
     0,
     0,
     0,
-    0,
     2,
     1,
-    3,
-    0
+    4,
+    0,
+    1
    ],
    "articles": [
+    {
+     "id": "470f390f27937140",
+     "title": "吉田鋼太郎「ミスユニバースみたい」 ファミリーマート「ご当地ホイップクリームパン」新商品発表会",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ampUekg4MHFyV09EdzVwVUQ4YlBIMkxfSEZ5WmdXOV9UbUxkV1hGdmRxcEFXcFVmLXhDWUdrU3N6bi1idjRzazdTNzJHc0JYV3Fpc2YweWF6WFFuQjJoeFVNTS1jUzBzaTRDbFRwZHpsaUhjZUE?oc=5",
+     "source": "サンスポ",
+     "image": null
+    },
     {
      "id": "c87795bf5ff53435",
      "title": "ファミリーマート、パンの耳約1.2トンを活用―東海約2,500店でグラタン",
@@ -99,28 +106,21 @@
      "image": "https://media.image.infoseek.co.jp/isnews/photos/zaikei/zaikei_880182_0-enlarge.jpg"
     },
     {
-     "id": "c99ba452827ccc3c",
-     "title": "ファミリーマート、サンドイッチ製造工程で生じるパンの耳を活用した「ミートソースのパングラタン」を東海エリアで数量限定発売",
-     "link": "https://www.nikkei.com/article/DGXZRSP716087_S6A201C2000000/",
-     "source": "日本経済新聞",
-     "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3966104002122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=30ff09595e2c0cfa085eeea36ecec8db"
-    },
-    {
-     "id": "8de92a9632fe19a5",
-     "title": "ファミリーマート、東海エリアの約2,500店でパングラタン発売",
-     "link": "https://news.dellows.jp/1472835/",
-     "source": "Dellows News",
-     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1472835_1.jpg"
+     "id": "a37b531c2b50e885",
+     "title": "サンドイッチの“パンの耳”約1.2トンをアップサイクル！ 冬のあったか夕食に濃厚デミグラス仕立ての「ミートソースのパングラタン」 ～朝のサンドイッチが夜のごちそうへ。12月8日（火）発売～ | 株式会社ファミリーマートのプレスリリース",
+     "link": "https://hamamatsu.keizai.biz/release/695580/",
+     "source": "浜松経済新聞",
+     "image": "https://prtimes.jp/img/46210/2669/thumb/d46210-2669-f466eb8916c6f2c1da64-5.jpg"
     }
    ]
   },
   {
-   "label": "いちご",
-   "q": "いちご",
+   "label": "韓国グルメ",
+   "q": "韓国",
    "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.55,
-   "ratio": 2.09,
+   "recent": 3,
+   "base_per_day": 0.18,
+   "ratio": 2.26,
    "new": false,
    "daily": [
     0,
@@ -129,36 +129,36 @@
     0,
     0,
     1,
+    0,
+    0,
     1,
     0,
     0,
     1,
-    3,
-    2,
-    1,
+    0,
     2
    ],
    "articles": [
     {
-     "id": "1151d6f50eeb64af",
-     "title": "0〜5歳無料！ヒルトン名古屋で地中海×いちごスイーツ食べ放題の冬ビュッフェが1/7〜",
-     "link": "https://report.iko-yo.net/articles/36133",
+     "id": "07d2adba9bcf8084",
+     "title": "韓国で人気の進化系ワッフル「クロッフル」も登場！中テレ祭り2026グルメ先行オープン 福島・郡山",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9relVxdXF2Nzh5QWktS2F3QlhUQWtSRHRvaEJ2RHZTLWZOcy1BR1dkLXhjNWxtbC1YREREdFBiQjZhN1lxRkI3a09EbjV0QWRwOTZ2UVRZaVJBX094Vy1xMlB4U3FSSWJj0gFuQVVfeXFMUDY1cnktbUh0eEV2U1pnbWVQRmlWYTl2WklNdmlVbXV6c25TTExoRFQ0YjhzMV9ULXhNcTlTZzhHZ0ludi1TT1VqOS10Q1hRbG8wdVdGQTVBQUZVWGlraEx4Z2RMM1pIdE9qRUNQTVE?oc=5",
+     "source": "Infoseek",
+     "image": null
+    },
+    {
+     "id": "a1e34d6159b3fd24",
+     "title": "【名古屋観光】韓国人の友人2人と巡る名古屋の旅! 定番グルメから ...",
+     "link": "https://www.msn.com/ja-jp/food-and-drink/%E5%85%A8%E8%88%AC/%E5%90%8D%E5%8F%A4%E5%B1%8B%E8%A6%B3%E5%85%89-%E9%9F%93%E5%9B%BD%E4%BA%BA%E3%81%AE%E5%8F%8B%E4%BA%BA2%E4%BA%BA%E3%81%A8%E5%B7%A1%E3%82%8B%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%AE%E6%97%85-%E5%AE%9A%E7%95%AA%E3%82%B0%E3%83%AB%E3%83%A1%E3%81%8B%E3%82%89%E7%B5%B6%E6%99%AF%E3%81%BE%E3%81%A7%E6%BA%80%E5%96%AB%E3%81%97%E3%81%9F%E6%BB%9E%E5%9C%A8%E8%A8%98/ar-AA2iPaYq",
+     "source": "MAQUIA on MSN",
+     "image": null
+    },
+    {
+     "id": "05c986fdb6c8f9e9",
+     "title": "ニラックスブッフェで韓国グルメ食べ放題！ビビンバやヤンニョムチキンがなど38店舗で",
+     "link": "https://report.iko-yo.net/articles/36084",
      "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36443/normal.jpg?1796280239"
-    },
-    {
-     "id": "c09aa090480e61f1",
-     "title": "【愛知・西尾】いちご農園の『ベリーちゃんのいちごパフェ』12/11㈮解禁！1個～圧巻の3段タワー【６個盛り合わせ】まで登場！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000035.000108194.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/108194/35/108194-35-93f7c92a3dd163ecb5b4c9c486573be7-1200x800.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "4f67d4aced31ff17",
-     "title": "ヒルトン名古屋「いちご×抹茶」スイーツビュッフェ、“ぷるぷる”わらび餅付き大福や春色ティラミス",
-     "link": "https://www.fashion-press.net/news/154165",
-     "source": "ファッションプレス",
-     "image": "https://www.fashion-press.net/img/news/154165/top.jpg?1796185233"
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36378/normal.jpg?1796178995"
     }
    ]
   }
