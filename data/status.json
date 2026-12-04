@@ -1,18 +1,20 @@
 {
- "updated": "2026-12-05T01:51:50+09:00",
- "items": 377,
- "with_image": 330,
- "google_decode_ok": 35,
+ "updated": "2026-12-05T08:47:27+09:00",
+ "items": 375,
+ "with_image": 324,
+ "google_decode_ok": 40,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "www.msn.com: og:image なし (43321 文字)",
+  "natalie.mu: HTTPError: HTTP Error 405: Not Allowed",
+  "news.shoninsha.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.j-cast.com: og:image なし (137169 文字)",
   "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
   "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "mdpr.jp: og:image なし (12111 文字)",
   "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden"
+  "www.hotpepper.jp: og:image なし (70313 文字)",
+  "www.hotpepper.jp: og:image なし (72518 文字)"
  ]
 }
