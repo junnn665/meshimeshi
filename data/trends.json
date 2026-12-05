@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:48:03+00:00",
+ "updated": "2026-12-05T07:27:13+00:00",
  "days": [
   "2026-11-22",
   "2026-11-23",
@@ -100,7 +100,48 @@
     },
     {
      "id": "9a469f7d8957e75d",
-     "title": "【名古屋4号店】手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に",
+     "title": "【名古屋4号店】手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に 藤が丘駅前にオープン！当日は生ビールが1円！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000204.000049183.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/49183/204/49183-204-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "ビール",
+   "q": "ビール",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "articles": [
+    {
+     "id": "00bc35533cf6f863",
+     "title": "プレスリリース：［名古屋4号店］手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に 藤が丘駅前にオープン！当日は生ビールが1円！（PR TIMES）",
+     "link": "https://mainichi.jp/articles/20261203/pr2/00m/020/440000c",
+     "source": "毎日新聞",
+     "image": null
+    },
+    {
+     "id": "9a469f7d8957e75d",
+     "title": "【名古屋4号店】手羽先自慢のエンタメ系居酒屋『居酒屋革命 酔っ手羽』が12月17日（木）に 藤が丘駅前にオープン！当日は生ビールが1円！",
      "link": "https://prtimes.jp/main/html/rd/p/000000204.000049183.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/49183/204/49183-204-4c5fbfa5a0ce7603cb8f504d6c64472b-1740x811.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
