@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-06T08:01:53+09:00",
- "items": 380,
- "with_image": 328,
- "google_decode_ok": 25,
+ "updated": "2026-12-06T12:49:27+09:00",
+ "items": 378,
+ "with_image": 326,
+ "google_decode_ok": 24,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.msn.com: og:image なし (42744 文字)",
-  "www.j-cast.com: og:image なし (137187 文字)",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.j-cast.com: og:image なし (137202 文字)",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
   "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
