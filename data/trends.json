@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:49:51+00:00",
+ "updated": "2026-12-06T13:13:23+00:00",
  "days": [
   "2026-11-23",
   "2026-11-24",
@@ -17,5 +17,47 @@
   "2026-12-06"
  ],
  "recent_days": 3,
- "items": []
+ "items": [
+  {
+   "label": "餃子",
+   "q": "餃子",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "articles": [
+    {
+     "id": "c1ce93bf65098617",
+     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルに2027年1月オープン",
+     "link": "https://jouhou.nagoya/gyoza-ishimatsu-meieki/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu-image001.jpg"
+    },
+    {
+     "id": "96c3439dda7e31cc",
+     "title": "「浜松の食文化の未来をつくる」石松餃子が採用サイトを開設",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Pc0d0SmFIdzdiVDMxVW5NWmd5VzdWYXByLVNSaV9jaFlrSUFjeUpjN282dklEdGgxSkJ6NGdSZC1ULWV5a2g4cDlYQTZiZXNXRHRlUjVPY2t4dDBqNTVkSmJSU1RaRUVpNkUxQzJYalJidw?oc=5",
+     "source": "Infoseek",
+     "image": null
+    }
+   ]
+  }
+ ]
 }
