@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-06T13:13:23+00:00",
+ "updated": "2026-12-06T21:45:51+00:00",
  "days": [
-  "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
@@ -14,7 +13,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "recent_days": 3,
  "items": [
@@ -23,8 +23,8 @@
    "q": "餃子",
    "kind": "dish",
    "recent": 2,
-   "base_per_day": 0.09,
-   "ratio": 1.96,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
    "new": false,
    "daily": [
     0,
@@ -35,12 +35,12 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
     0,
-    1
+    2,
+    0
    ],
    "articles": [
     {
@@ -51,11 +51,11 @@
      "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu-image001.jpg"
     },
     {
-     "id": "96c3439dda7e31cc",
-     "title": "「浜松の食文化の未来をつくる」石松餃子が採用サイトを開設",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Pc0d0SmFIdzdiVDMxVW5NWmd5VzdWYXByLVNSaV9jaFlrSUFjeUpjN282dklEdGgxSkJ6NGdSZC1ULWV5a2g4cDlYQTZiZXNXRHRlUjVPY2t4dDBqNTVkSmJSU1RaRUVpNkUxQzJYalJidw?oc=5",
-     "source": "Infoseek",
-     "image": null
+     "id": "b775ace9aeb2ebc6",
+     "title": "道の駅グランテラス筑西で全国餃子祭り開催へ 宇都宮や浜松など各地の名店が集結",
+     "link": "https://news.dellows.jp/1084225/",
+     "source": "Dellows News",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1084225_1.jpg"
     }
    ]
   }
