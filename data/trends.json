@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:45:51+00:00",
+ "updated": "2026-12-07T03:17:46+00:00",
  "days": [
   "2026-11-24",
   "2026-11-25",
@@ -22,9 +22,9 @@
    "label": "餃子",
    "q": "餃子",
    "kind": "dish",
-   "recent": 2,
+   "recent": 4,
    "base_per_day": 0.18,
-   "ratio": 1.62,
+   "ratio": 2.91,
    "new": false,
    "daily": [
     0,
@@ -40,22 +40,70 @@
     1,
     0,
     2,
-    0
+    2
    ],
    "articles": [
+    {
+     "id": "a9002b2110027163",
+     "title": "浜松餃子の元祖「石松餃子」が採用強化 名古屋出店の先に見据える新ブランドと創業100年への挑戦",
+     "link": "https://topics.smt.docomo.ne.jp/article/wasabee/region/wasabee-20261207-20867329",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png"
+    },
+    {
+     "id": "bccfd3170f7b8895",
+     "title": "「バーミヤン」人気メニュー12品が半額に 餃子164円、生ビール274円など “クーポン祭り開催中",
+     "link": "https://www.oricon.co.jp/news/2497797/photo/4/",
+     "source": "オリコンニュース",
+     "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497797/20261207_091756_p_o_27977604.jpg"
+    },
     {
      "id": "c1ce93bf65098617",
      "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルに2027年1月オープン",
      "link": "https://jouhou.nagoya/gyoza-ishimatsu-meieki/",
      "source": "名古屋情報通",
      "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu-image001.jpg"
+    }
+   ]
+  },
+  {
+   "label": "きしめん",
+   "q": "きしめん",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0
+   ],
+   "articles": [
+    {
+     "id": "9f9c2b6f2db25259",
+     "title": "【兵庫県初出店】コメダ珈琲店の和喫茶ブランド「おかげ庵 西宮札場筋店」さんが2027年2月下旬頃にオープンを予定されているみたい！お席で焼きたてが味わえるおだんごや、きしめん、鉄板のスパゲティーなどの名古屋メシも充実♪ #新規オープン #新店情報 #おかげ庵",
+     "link": "https://higashinada-journal.com/spot/other/122667/",
+     "source": "東灘ジャーナル",
+     "image": "https://higashinada-journal.com/wp/wp-content/uploads/2026/12/LL_img_626132_1.webp"
     },
     {
-     "id": "b775ace9aeb2ebc6",
-     "title": "道の駅グランテラス筑西で全国餃子祭り開催へ 宇都宮や浜松など各地の名店が集結",
-     "link": "https://news.dellows.jp/1084225/",
-     "source": "Dellows News",
-     "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1084225_1.jpg"
+     "id": "534ba21f8cae2ef4",
+     "title": "名古屋ナンバーズ あま市編 「三ツ角屋」魚料理が盛りだくさんのきしめん屋さん！＆「駅前飯店」ごまがたっぷりで濃厚過ぎる担々麺！？ 『PS純金（ゴールド）』 | グルメ | よみもの",
+     "link": "https://locipo.jp/media/gourmet/entry-5650.html",
+     "source": "locipo.jp",
+     "image": "https://locipo.jp/media/media/001/202612/5_1.jpg"
     }
    ]
   }
