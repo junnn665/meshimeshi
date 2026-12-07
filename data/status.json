@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-07T12:17:14+09:00",
- "items": 377,
- "with_image": 326,
- "google_decode_ok": 35,
+ "updated": "2026-12-08T00:00:20+09:00",
+ "items": 376,
+ "with_image": 322,
+ "google_decode_ok": 47,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.alba.co.jp: HTTPError: HTTP Error 429: Too Many Requests",
-  "www.msn.com: og:image なし (43201 文字)",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.j-cast.com: og:image なし (137291 文字)",
+  "t.co: og:image なし (378 文字)",
   "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.goobike.com: HTTPError: HTTP Error 403: Forbidden",
+  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden",
+  "www.msn.com: og:image なし (43014 文字)",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.j-cast.com: og:image なし (137285 文字)"
  ]
 }

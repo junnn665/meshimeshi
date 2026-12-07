@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-07T03:17:46+00:00",
+ "updated": "2026-12-07T15:01:03+00:00",
  "days": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -14,10 +13,52 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "コメダ和喫茶 おかげ庵 安城店",
+   "q": "コメダ和喫茶 おかげ庵 安城店",
+   "kind": "shop",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "b6fca44dfcc65b13",
+     "title": "＼ いつものコメダも、和のおかげ庵も。西三河に広がる2つの“くつろぎ” ／愛知県・安城市初出店！「コメダ和喫茶 おかげ庵 安城店」が2026年12月9日(水)オープン！",
+     "link": "https://www.chiba-tv.com/plus/detail/amp/2026122296799",
+     "source": "千葉テレビ放送",
+     "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1502558845398647808/origin_1.jpg"
+    },
+    {
+     "id": "a573c73f44a455d8",
+     "title": "いつものコメダも、和のおかげ庵も。 西三河に広がる2つの“くつろぎ” ／ 愛知県・安城市初出店！「コメダ和喫茶 おかげ庵 安城店」が 2026年12月9日(水)オープン！",
+     "link": "https://newscast.jp/smart/news/7167278",
+     "source": "Newscast.jp",
+     "image": "https://www.atpress.ne.jp/attachments/wN6qIH6Nb7aIopDsJkUS.jpg"
+    }
+   ]
+  },
   {
    "label": "餃子",
    "q": "餃子",
@@ -34,13 +75,13 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
     0,
     2,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -67,43 +108,50 @@
    ]
   },
   {
-   "label": "きしめん",
-   "q": "きしめん",
+   "label": "ステーキ",
+   "q": "ステーキ",
    "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
+   "recent": 4,
+   "base_per_day": 0.55,
+   "ratio": 1.71,
    "new": false,
    "daily": [
     0,
     0,
     0,
+    3,
+    0,
+    1,
     1,
     0,
     0,
-    0,
-    0,
-    0,
     1,
     0,
-    2,
     0,
+    4,
     0
    ],
    "articles": [
     {
-     "id": "9f9c2b6f2db25259",
-     "title": "【兵庫県初出店】コメダ珈琲店の和喫茶ブランド「おかげ庵 西宮札場筋店」さんが2027年2月下旬頃にオープンを予定されているみたい！お席で焼きたてが味わえるおだんごや、きしめん、鉄板のスパゲティーなどの名古屋メシも充実♪ #新規オープン #新店情報 #おかげ庵",
-     "link": "https://higashinada-journal.com/spot/other/122667/",
-     "source": "東灘ジャーナル",
-     "image": "https://higashinada-journal.com/wp/wp-content/uploads/2026/12/LL_img_626132_1.webp"
+     "id": "ca4619015dc8336a",
+     "title": "『ステーキのあさくま』が瑞穂区・パロマ瑞穂スタジアムに2027年春オープン！モーニング、カフェ営業も予定",
+     "link": "https://jouhou.nagoya/asakuma-mizuho/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/asakuma-image001-600x403.jpg"
     },
     {
-     "id": "534ba21f8cae2ef4",
-     "title": "名古屋ナンバーズ あま市編 「三ツ角屋」魚料理が盛りだくさんのきしめん屋さん！＆「駅前飯店」ごまがたっぷりで濃厚過ぎる担々麺！？ 『PS純金（ゴールド）』 | グルメ | よみもの",
-     "link": "https://locipo.jp/media/gourmet/entry-5650.html",
-     "source": "locipo.jp",
-     "image": "https://locipo.jp/media/media/001/202612/5_1.jpg"
+     "id": "8c970317d82a917a",
+     "title": "ステーキのあさくまがパロマ瑞穂スタジアムに2027年春出店 サラダバーやモーニングも",
+     "link": "https://report.iko-yo.net/articles/36234",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36538/normal.png?1796625898"
+    },
+    {
+     "id": "5acb539ce0598a27",
+     "title": "【ステーキのあさくま】パロマ瑞穂スタジアムへの出店決定！2027年春オープン予定",
+     "link": "https://prtimes.jp/main/html/rd/p/000000345.000030130.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/30130/345/30130-345-9a40087ea5b0130a68925acfb2b41085-2952x1713.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   }
