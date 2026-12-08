@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-08T04:13:53+00:00",
+ "updated": "2026-12-08T16:32:17+00:00",
  "days": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
@@ -14,10 +13,59 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "カレー",
+   "q": "カレー",
+   "kind": "dish",
+   "recent": 4,
+   "base_per_day": 0.09,
+   "ratio": 3.54,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "articles": [
+    {
+     "id": "c6cdfb6c95952db2",
+     "title": "石川のソウルフード「チャンピオンカレー」が「がブリチキン。」とコラボ！12月10日より限定メニュー登場",
+     "link": "https://www.at-s.com/feed/article/pr_times/2115410.html",
+     "source": "アットエス",
+     "image": null
+    },
+    {
+     "id": "6c0e527a7b9ad79e",
+     "title": "「明星 若鯱家 コク旨カレーうどん」2027年1月11日(月)新発売",
+     "link": "https://www.kochinews.co.jp/article/detail/1073494",
+     "source": "高知新聞",
+     "image": null
+    },
+    {
+     "id": "f9d5566e43267939",
+     "title": "「カレーのダム…」愛知の喫茶店が出す「ヒレカツカレー（大）」1450円…「しょぼいの嫌」からあげ追加も（オリコン）",
+     "link": "https://www.oricon.co.jp/news/2498085/photo/3/",
+     "source": "オリコンニュース",
+     "image": "https://contents.oricon.co.jp/upimg/news/2499000/2498085/20261208_105741_p_o_60267337.jpg"
+    }
+   ]
+  },
   {
    "label": "コメダ和喫茶 おかげ庵 安城店",
    "q": "コメダ和喫茶 おかげ庵 安城店",
@@ -38,8 +86,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0
    ],
    "articles": [
@@ -60,63 +108,14 @@
    ]
   },
   {
-   "label": "餃子",
-   "q": "餃子",
-   "kind": "dish",
-   "recent": 4,
-   "base_per_day": 0.18,
-   "ratio": 2.91,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    2,
-    2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "a9002b2110027163",
-     "title": "浜松餃子の元祖「石松餃子」が採用強化 名古屋出店の先に見据える新ブランドと創業100年への挑戦",
-     "link": "https://topics.smt.docomo.ne.jp/article/wasabee/region/wasabee-20261207-20867329",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png"
-    },
-    {
-     "id": "bccfd3170f7b8895",
-     "title": "「バーミヤン」人気メニュー12品が半額に 餃子164円、生ビール274円など “クーポン祭り開催中",
-     "link": "https://www.oricon.co.jp/news/2497797/photo/4/",
-     "source": "オリコンニュース",
-     "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497797/20261207_091756_p_o_27977604.jpg"
-    },
-    {
-     "id": "c1ce93bf65098617",
-     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルに2027年1月オープン",
-     "link": "https://jouhou.nagoya/gyoza-ishimatsu-meieki/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu-image001.jpg"
-    }
-   ]
-  },
-  {
    "label": "ステーキ",
    "q": "ステーキ",
    "kind": "dish",
-   "recent": 5,
+   "recent": 6,
    "base_per_day": 0.55,
-   "ratio": 2.09,
+   "ratio": 2.47,
    "new": false,
    "daily": [
-    0,
     0,
     0,
     3,
@@ -129,7 +128,8 @@
     0,
     0,
     4,
-    1
+    2,
+    0
    ],
    "articles": [
     {
@@ -140,18 +140,66 @@
      "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/2396dc428c2df1a67fb54638f3903fc5.jpeg"
     },
     {
+     "id": "e8a4d7f882a1fa60",
+     "title": "【ステーキのあさくま】愛知県蒲郡市に初出店！12月16日（水）グランドオープン、12月13日（日）には極上ステーキ食べ放題「匠肉祭り」を開催。また、12月11日(金)メディア内覧会も開催",
+     "link": "https://www.asahi.com/and/pressrelease/17068675",
+     "source": "朝日新聞",
+     "image": "https://www.asahi.com/and/ogp/ogp_and.png"
+    },
+    {
      "id": "ca4619015dc8336a",
      "title": "『ステーキのあさくま』が瑞穂区・パロマ瑞穂スタジアムに2027年春オープン！モーニング、カフェ営業も予定",
      "link": "https://jouhou.nagoya/asakuma-mizuho/",
      "source": "名古屋情報通",
      "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/asakuma-image001-600x403.jpg"
+    }
+   ]
+  },
+  {
+   "label": "うどん",
+   "q": "うどん",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "6c0e527a7b9ad79e",
+     "title": "「明星 若鯱家 コク旨カレーうどん」2027年1月11日(月)新発売",
+     "link": "https://www.kochinews.co.jp/article/detail/1073494",
+     "source": "高知新聞",
+     "image": null
     },
     {
-     "id": "8c970317d82a917a",
-     "title": "ステーキのあさくまがパロマ瑞穂スタジアムに2027年春出店 サラダバーやモーニングも",
-     "link": "https://report.iko-yo.net/articles/36234",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36538/normal.png?1796625898"
+     "id": "4e27828c0ffb48e2",
+     "title": "全国138店舗から65店舗に半減のステーキチェーン 愛知の店舗閉店へ 跡地は急拡大のうどん店",
+     "link": "https://www.shizuoka-life.jp/post-16379/",
+     "source": "静岡ライフ",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/2396dc428c2df1a67fb54638f3903fc5.jpeg"
+    },
+    {
+     "id": "9ef71d6f83066894",
+     "title": "名古屋の「朝めしコレクション」最新事情！ かけうどんから旅行気分になるお店 台湾式の朝食や温まるスープに込めた思いとは！？",
+     "link": "https://locipo.jp/creative/48dde960-5b7b-4e6c-90d5-3ad25bc6f4c2",
+     "source": "Locipo(ロキポ)",
+     "image": "https://assets.locipo.jp/creatives/185007/original-48dde960-5b7b-4e6c-90d5-3ad25bc6f4c2-20261207111207.jpg"
     }
    ]
   }
