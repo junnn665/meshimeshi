@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:01:03+00:00",
+ "updated": "2026-12-08T04:13:53+00:00",
  "days": [
   "2026-11-25",
   "2026-11-26",
@@ -111,9 +111,9 @@
    "label": "ステーキ",
    "q": "ステーキ",
    "kind": "dish",
-   "recent": 4,
+   "recent": 5,
    "base_per_day": 0.55,
-   "ratio": 1.71,
+   "ratio": 2.09,
    "new": false,
    "daily": [
     0,
@@ -129,9 +129,16 @@
     0,
     0,
     4,
-    0
+    1
    ],
    "articles": [
+    {
+     "id": "4e27828c0ffb48e2",
+     "title": "全国138店舗から65店舗に半減のステーキチェーン 愛知の店舗閉店へ 跡地は急拡大のうどん店",
+     "link": "https://www.shizuoka-life.jp/post-16379/",
+     "source": "静岡ライフ",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/2396dc428c2df1a67fb54638f3903fc5.jpeg"
+    },
     {
      "id": "ca4619015dc8336a",
      "title": "『ステーキのあさくま』が瑞穂区・パロマ瑞穂スタジアムに2027年春オープン！モーニング、カフェ営業も予定",
@@ -145,13 +152,6 @@
      "link": "https://report.iko-yo.net/articles/36234",
      "source": "いこーよニュース",
      "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36538/normal.png?1796625898"
-    },
-    {
-     "id": "5acb539ce0598a27",
-     "title": "【ステーキのあさくま】パロマ瑞穂スタジアムへの出店決定！2027年春オープン予定",
-     "link": "https://prtimes.jp/main/html/rd/p/000000345.000030130.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/30130/345/30130-345-9a40087ea5b0130a68925acfb2b41085-2952x1713.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   }
