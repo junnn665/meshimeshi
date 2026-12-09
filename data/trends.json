@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:32:17+00:00",
+ "updated": "2026-12-09T02:28:37+00:00",
  "days": [
   "2026-11-26",
   "2026-11-27",
@@ -111,9 +111,9 @@
    "label": "ステーキ",
    "q": "ステーキ",
    "kind": "dish",
-   "recent": 6,
+   "recent": 7,
    "base_per_day": 0.55,
-   "ratio": 2.47,
+   "ratio": 2.84,
    "new": false,
    "daily": [
     0,
@@ -129,9 +129,16 @@
     0,
     4,
     2,
-    0
+    1
    ],
    "articles": [
+    {
+     "id": "e5c1e945eb68b6fe",
+     "title": "あさくま／愛知県に「ステーキのあさくま 瑞穂スタジアム店」27年春オープン",
+     "link": "https://www.ryutsuu.biz/store/s120972.html",
+     "source": "流通ニュース",
+     "image": "https://www.ryutsuu.biz/main/images/2026/12/20261209asakuma1-e1796719886549.webp"
+    },
     {
      "id": "4e27828c0ffb48e2",
      "title": "全国138店舗から65店舗に半減のステーキチェーン 愛知の店舗閉店へ 跡地は急拡大のうどん店",
@@ -145,13 +152,47 @@
      "link": "https://www.asahi.com/and/pressrelease/17068675",
      "source": "朝日新聞",
      "image": "https://www.asahi.com/and/ogp/ogp_and.png"
+    }
+   ]
+  },
+  {
+   "label": "はま寿司",
+   "q": "はま寿司",
+   "kind": "chain",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "articles": [
+    {
+     "id": "adca47b4ea385b6a",
+     "title": "しろたんとお寿司の共演！「はま寿司のしろたん福箱2027」オリジナルコラボグッズを製作",
+     "link": "https://prtimes.jp/main/html/rd/p/000000307.000033942.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/33942/307/33942-307-a561a9beb50a19241e2e2bbf667f31de-2361x1353.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "ca4619015dc8336a",
-     "title": "『ステーキのあさくま』が瑞穂区・パロマ瑞穂スタジアムに2027年春オープン！モーニング、カフェ営業も予定",
-     "link": "https://jouhou.nagoya/asakuma-mizuho/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/asakuma-image001-600x403.jpg"
+     "id": "675c49270ad0affd",
+     "title": "【はま寿司】「はま寿司のしろたん福箱2027」を販売決定！「しろたん」とのオリジナルコラボグッズと、3,500円分のお食事ご優待券付きの福箱を4,000円（税込）で抽選販売",
+     "link": "https://prtimes.jp/main/html/rd/p/000001237.000097263.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/97263/1237/97263-1237-49dfcb24e2ba8d8380a8ad60e49b5241-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   },
@@ -159,9 +200,9 @@
    "label": "うどん",
    "q": "うどん",
    "kind": "dish",
-   "recent": 3,
+   "recent": 5,
    "base_per_day": 0.36,
-   "ratio": 1.67,
+   "ratio": 2.63,
    "new": false,
    "daily": [
     0,
@@ -177,29 +218,77 @@
     0,
     1,
     2,
-    0
+    2
    ],
    "articles": [
+    {
+     "id": "09fd2b9672de74f2",
+     "title": "北九州のソウルフード「資さんうどん」がJR名古屋駅1番線ホームに登場！12月11日（金）から10日間限定のPOP-UPレストラン",
+     "link": "https://topics.smt.docomo.ne.jp/article/fukaboritokai/trend/fukaboritokai-26236",
+     "source": "dメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png"
+    },
+    {
+     "id": "7fa7248f9a571b30",
+     "title": "全国120店舗超のうどんチェーン 名古屋駅に10日間限定で出店 線路の上に客席",
+     "link": "https://www.shizuoka-life.jp/post-16388/",
+     "source": "shizuoka-life",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-2.jpg"
+    },
     {
      "id": "6c0e527a7b9ad79e",
      "title": "「明星 若鯱家 コク旨カレーうどん」2027年1月11日(月)新発売",
      "link": "https://www.kochinews.co.jp/article/detail/1073494",
      "source": "高知新聞",
      "image": null
+    }
+   ]
+  },
+  {
+   "label": "寿司",
+   "q": "寿司",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2
+   ],
+   "articles": [
+    {
+     "id": "adca47b4ea385b6a",
+     "title": "しろたんとお寿司の共演！「はま寿司のしろたん福箱2027」オリジナルコラボグッズを製作",
+     "link": "https://prtimes.jp/main/html/rd/p/000000307.000033942.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/33942/307/33942-307-a561a9beb50a19241e2e2bbf667f31de-2361x1353.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "4e27828c0ffb48e2",
-     "title": "全国138店舗から65店舗に半減のステーキチェーン 愛知の店舗閉店へ 跡地は急拡大のうどん店",
-     "link": "https://www.shizuoka-life.jp/post-16379/",
-     "source": "静岡ライフ",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/2396dc428c2df1a67fb54638f3903fc5.jpeg"
+     "id": "675c49270ad0affd",
+     "title": "【はま寿司】「はま寿司のしろたん福箱2027」を販売決定！「しろたん」とのオリジナルコラボグッズと、3,500円分のお食事ご優待券付きの福箱を4,000円（税込）で抽選販売",
+     "link": "https://prtimes.jp/main/html/rd/p/000001237.000097263.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/97263/1237/97263-1237-49dfcb24e2ba8d8380a8ad60e49b5241-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "9ef71d6f83066894",
-     "title": "名古屋の「朝めしコレクション」最新事情！ かけうどんから旅行気分になるお店 台湾式の朝食や温まるスープに込めた思いとは！？",
-     "link": "https://locipo.jp/creative/48dde960-5b7b-4e6c-90d5-3ad25bc6f4c2",
-     "source": "Locipo(ロキポ)",
-     "image": "https://assets.locipo.jp/creatives/185007/original-48dde960-5b7b-4e6c-90d5-3ad25bc6f4c2-20261207111207.jpg"
+     "id": "a47840cc39229498",
+     "title": "【12/15グランドOPEN!!】新静岡セノバに誕生する『くし葉』では、自分で揚げる「串揚げ」に加え、寿司にスイーツ串・ジェラートまで食べ放題！選んで揚げて味わう至福の食体験をお届けいたします！",
+     "link": "https://prtimes.jp/main/html/rd/p/000001331.000033462.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/33462/1331/33462-1331-0f9a3e8d9fdc1065fd45fa18cd14836e-1200x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   }
