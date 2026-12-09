@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-09T02:28:37+00:00",
+ "updated": "2026-12-09T16:23:25+00:00",
  "days": [
-  "2026-11-26",
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
@@ -14,7 +13,8 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "recent_days": 3,
  "items": [
@@ -22,12 +22,11 @@
    "label": "カレー",
    "q": "カレー",
    "kind": "dish",
-   "recent": 4,
+   "recent": 5,
    "base_per_day": 0.09,
-   "ratio": 3.54,
+   "ratio": 4.32,
    "new": false,
    "daily": [
-    0,
     0,
     0,
     0,
@@ -40,9 +39,17 @@
     0,
     0,
     4,
+    1,
     0
    ],
    "articles": [
+    {
+     "id": "19b3a77cc4d92927",
+     "title": "【資さんうどん】ご飯大盛り（丼・カレー）値下げ！旨辛の『辛海老天鍋焼きうどん』『辛もつ鍋うどん』が新登場します！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000445.000037031.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/37031/445/37031-445-dd701e48f2a676c8fea5dbd3b1664b17-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
     {
      "id": "c6cdfb6c95952db2",
      "title": "石川のソウルフード「チャンピオンカレー」が「がブリチキン。」とコラボ！12月10日より限定メニュー登場",
@@ -56,102 +63,54 @@
      "link": "https://www.kochinews.co.jp/article/detail/1073494",
      "source": "高知新聞",
      "image": null
-    },
-    {
-     "id": "f9d5566e43267939",
-     "title": "「カレーのダム…」愛知の喫茶店が出す「ヒレカツカレー（大）」1450円…「しょぼいの嫌」からあげ追加も（オリコン）",
-     "link": "https://www.oricon.co.jp/news/2498085/photo/3/",
-     "source": "オリコンニュース",
-     "image": "https://contents.oricon.co.jp/upimg/news/2499000/2498085/20261208_105741_p_o_60267337.jpg"
     }
    ]
   },
   {
-   "label": "コメダ和喫茶 おかげ庵 安城店",
-   "q": "コメダ和喫茶 おかげ庵 安城店",
-   "kind": "shop",
-   "recent": 2,
-   "base_per_day": 0.0,
-   "ratio": 2.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "b6fca44dfcc65b13",
-     "title": "＼ いつものコメダも、和のおかげ庵も。西三河に広がる2つの“くつろぎ” ／愛知県・安城市初出店！「コメダ和喫茶 おかげ庵 安城店」が2026年12月9日(水)オープン！",
-     "link": "https://www.chiba-tv.com/plus/detail/amp/2026122296799",
-     "source": "千葉テレビ放送",
-     "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1502558845398647808/origin_1.jpg"
-    },
-    {
-     "id": "a573c73f44a455d8",
-     "title": "いつものコメダも、和のおかげ庵も。 西三河に広がる2つの“くつろぎ” ／ 愛知県・安城市初出店！「コメダ和喫茶 おかげ庵 安城店」が 2026年12月9日(水)オープン！",
-     "link": "https://newscast.jp/smart/news/7167278",
-     "source": "Newscast.jp",
-     "image": "https://www.atpress.ne.jp/attachments/wN6qIH6Nb7aIopDsJkUS.jpg"
-    }
-   ]
-  },
-  {
-   "label": "ステーキ",
-   "q": "ステーキ",
+   "label": "うどん",
+   "q": "うどん",
    "kind": "dish",
-   "recent": 7,
-   "base_per_day": 0.55,
-   "ratio": 2.84,
+   "recent": 8,
+   "base_per_day": 0.45,
+   "ratio": 3.6,
    "new": false,
    "daily": [
     0,
     0,
-    3,
     0,
     1,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    4,
     2,
-    1
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    6,
+    0
    ],
    "articles": [
     {
-     "id": "e5c1e945eb68b6fe",
-     "title": "あさくま／愛知県に「ステーキのあさくま 瑞穂スタジアム店」27年春オープン",
-     "link": "https://www.ryutsuu.biz/store/s120972.html",
-     "source": "流通ニュース",
-     "image": "https://www.ryutsuu.biz/main/images/2026/12/20261209asakuma1-e1796719886549.webp"
+     "id": "86be0d43fc8afde8",
+     "title": "資さんうどんに旨辛鍋うどん2種登場！辛もつ鍋＆辛海老天鍋焼き、ご飯大盛り値下げも",
+     "link": "https://report.iko-yo.net/articles/36301",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36627/normal.jpg?1796815425"
     },
     {
-     "id": "4e27828c0ffb48e2",
-     "title": "全国138店舗から65店舗に半減のステーキチェーン 愛知の店舗閉店へ 跡地は急拡大のうどん店",
-     "link": "https://www.shizuoka-life.jp/post-16379/",
-     "source": "静岡ライフ",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/2396dc428c2df1a67fb54638f3903fc5.jpeg"
+     "id": "19b3a77cc4d92927",
+     "title": "【資さんうどん】ご飯大盛り（丼・カレー）値下げ！旨辛の『辛海老天鍋焼きうどん』『辛もつ鍋うどん』が新登場します！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000445.000037031.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/37031/445/37031-445-dd701e48f2a676c8fea5dbd3b1664b17-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "e8a4d7f882a1fa60",
-     "title": "【ステーキのあさくま】愛知県蒲郡市に初出店！12月16日（水）グランドオープン、12月13日（日）には極上ステーキ食べ放題「匠肉祭り」を開催。また、12月11日(金)メディア内覧会も開催",
-     "link": "https://www.asahi.com/and/pressrelease/17068675",
-     "source": "朝日新聞",
-     "image": "https://www.asahi.com/and/ogp/ogp_and.png"
+     "id": "60b6bfe6e306980d",
+     "title": "資さんうどん、冬のグランドメニューを12月から順次販売",
+     "link": "https://news.dellows.jp/1583427/",
+     "source": "Dellows News",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1583427_1.jpg"
     }
    ]
   },
@@ -176,8 +135,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -193,54 +152,6 @@
      "link": "https://prtimes.jp/main/html/rd/p/000001237.000097263.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/97263/1237/97263-1237-49dfcb24e2ba8d8380a8ad60e49b5241-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "うどん",
-   "q": "うどん",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.36,
-   "ratio": 2.63,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    2,
-    2
-   ],
-   "articles": [
-    {
-     "id": "09fd2b9672de74f2",
-     "title": "北九州のソウルフード「資さんうどん」がJR名古屋駅1番線ホームに登場！12月11日（金）から10日間限定のPOP-UPレストラン",
-     "link": "https://topics.smt.docomo.ne.jp/article/fukaboritokai/trend/fukaboritokai-26236",
-     "source": "dメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png"
-    },
-    {
-     "id": "7fa7248f9a571b30",
-     "title": "全国120店舗超のうどんチェーン 名古屋駅に10日間限定で出店 線路の上に客席",
-     "link": "https://www.shizuoka-life.jp/post-16388/",
-     "source": "shizuoka-life",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-2.jpg"
-    },
-    {
-     "id": "6c0e527a7b9ad79e",
-     "title": "「明星 若鯱家 コク旨カレーうどん」2027年1月11日(月)新発売",
-     "link": "https://www.kochinews.co.jp/article/detail/1073494",
-     "source": "高知新聞",
-     "image": null
     }
    ]
   },
@@ -255,7 +166,6 @@
    "daily": [
     0,
     0,
-    1,
     0,
     0,
     1,
@@ -266,7 +176,8 @@
     0,
     1,
     0,
-    2
+    3,
+    0
    ],
    "articles": [
     {
@@ -284,11 +195,11 @@
      "image": "https://prcdn.freetls.fastly.net/release_image/97263/1237/97263-1237-49dfcb24e2ba8d8380a8ad60e49b5241-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "a47840cc39229498",
-     "title": "【12/15グランドOPEN!!】新静岡セノバに誕生する『くし葉』では、自分で揚げる「串揚げ」に加え、寿司にスイーツ串・ジェラートまで食べ放題！選んで揚げて味わう至福の食体験をお届けいたします！",
-     "link": "https://prtimes.jp/main/html/rd/p/000001331.000033462.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/33462/1331/33462-1331-0f9a3e8d9fdc1065fd45fa18cd14836e-1200x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+     "id": "3fec52c878c1a1db",
+     "title": "明太子や押し寿司など、おいしいものが勢ぞろい！人気の九州物産展を名古屋で開催！",
+     "link": "https://www.walkerplus.com/article/1013436/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1013436/10115441_615.jpg"
     }
    ]
   }
