@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-10T06:44:49+00:00",
+ "updated": "2026-12-10T23:58:04+00:00",
  "days": [
-  "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
@@ -14,7 +13,8 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "recent_days": 3,
  "items": [
@@ -23,14 +23,13 @@
    "q": "うどん",
    "kind": "dish",
    "recent": 13,
-   "base_per_day": 0.45,
-   "ratio": 5.71,
+   "base_per_day": 0.55,
+   "ratio": 5.12,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    1,
     2,
     0,
     0,
@@ -40,7 +39,8 @@
     1,
     2,
     6,
-    5
+    7,
+    0
    ],
    "articles": [
     {
@@ -58,59 +58,11 @@
      "image": "https://fki.ismcdn.jp/mwimgs/3/4/-/img_34b93b39a6a5255771ce6cdcd2a740f866353.jpg"
     },
     {
-     "id": "ca718f7180c6912b",
-     "title": "東海地域・愛知県・名古屋市初出店！北九州のソウルフード資さんうどんは「資さんうどん 熱田一番店」を2027/1/21（木）グランドオープン！24時間いつでも美味しいお食事と笑顔で幸せをお届けします 。",
-     "link": "https://prtimes.jp/main/html/rd/p/000000444.000037031.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/37031/444/37031-444-0dae54713e4f220ec3c2b85f1f86e15f-1500x891.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "カレー",
-   "q": "カレー",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.09,
-   "ratio": 5.11,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    1,
-    1
-   ],
-   "articles": [
-    {
-     "id": "7f721e92da65bed1",
-     "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当の新商品！ロースカツカレーや麻婆丼など個性派弁当まとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-31727/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31727.jpg?ts=1796780700000"
-    },
-    {
-     "id": "19b3a77cc4d92927",
-     "title": "【資さんうどん】ご飯大盛り（丼・カレー）値下げ！旨辛の『辛海老天鍋焼きうどん』『辛もつ鍋うどん』が新登場します！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000445.000037031.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/37031/445/37031-445-dd701e48f2a676c8fea5dbd3b1664b17-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "c6cdfb6c95952db2",
-     "title": "石川のソウルフード「チャンピオンカレー」が「がブリチキン。」とコラボ！12月10日より限定メニュー登場",
-     "link": "https://www.at-s.com/feed/article/pr_times/2115410.html",
-     "source": "アットエス",
-     "image": null
+     "id": "93c605f543a98e1f",
+     "title": "『資さんうどん』JR名古屋駅の1番線で11日から期間限定イベント 1月には名古屋市熱田区に東海地方1号店がオープン",
+     "link": "https://www.msn.com/ja-jp/food-and-drink/recipes/%E8%B3%87%E3%81%95%E3%82%93%E3%81%86%E3%81%A9%E3%82%93-jr%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%81%AE1%E7%95%AA%E7%B7%9A%E3%81%A711%E6%97%A5%E3%81%8B%E3%82%89%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-1%E6%9C%88%E3%81%AB%E3%81%AF%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%86%B1%E7%94%B0%E5%8C%BA%E3%81%AB%E6%9D%B1%E6%B5%B7%E5%9C%B0%E6%96%B91%E5%8F%B7%E5%BA%97%E3%81%8C%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3/ar-AA2jgmhd",
+     "source": "FNNプライムオンライン on MSN",
+     "image": "http://www.bing.com/th?id=ONUT.N3wga07gCeIX36j42xd1fA&pid=News"
     }
    ]
   },
@@ -135,8 +87,8 @@
     0,
     0,
     0,
-    0,
-    3
+    3,
+    0
    ],
    "articles": [
     {
@@ -163,54 +115,6 @@
    ]
   },
   {
-   "label": "寿司",
-   "q": "寿司",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.36,
-   "ratio": 3.11,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    3,
-    2
-   ],
-   "articles": [
-    {
-     "id": "7f721e92da65bed1",
-     "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当の新商品！ロースカツカレーや麻婆丼など個性派弁当まとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-31727/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31727.jpg?ts=1796780700000"
-    },
-    {
-     "id": "2cdfa262fb0e281c",
-     "title": "【2026年12月第2週】コンビニおにぎり・コンビニ手巻寿司の新商品！枝豆ごはんおむすびやたらこ・ツナマヨ手巻きなどまとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-31726/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31726.jpg?ts=1796778900000"
-    },
-    {
-     "id": "adca47b4ea385b6a",
-     "title": "しろたんとお寿司の共演！「はま寿司のしろたん福箱2027」オリジナルコラボグッズを製作",
-     "link": "https://prtimes.jp/main/html/rd/p/000000307.000033942.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/33942/307/33942-307-a561a9beb50a19241e2e2bbf667f31de-2361x1353.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
    "label": "はま寿司",
    "q": "はま寿司",
    "kind": "chain",
@@ -230,8 +134,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0
    ],
    "articles": [
@@ -272,8 +176,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -293,28 +197,76 @@
    ]
   },
   {
-   "label": "ハンバーガー",
-   "q": "ハンバーガー",
+   "label": "寿司",
+   "q": "寿司",
    "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
+   "recent": 5,
+   "base_per_day": 0.45,
+   "ratio": 2.33,
    "new": false,
    "daily": [
     0,
     0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
     1,
     0,
     0,
     1,
     0,
+    1,
+    1,
+    3,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "7f721e92da65bed1",
+     "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当の新商品！ロースカツカレーや麻婆丼など個性派弁当まとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31727/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31727.jpg?ts=1796780700000"
+    },
+    {
+     "id": "2cdfa262fb0e281c",
+     "title": "【2026年12月第2週】コンビニおにぎり・コンビニ手巻寿司の新商品！枝豆ごはんおむすびやたらこ・ツナマヨ手巻きなどまとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31726/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31726.jpg?ts=1796778900000"
+    },
+    {
+     "id": "adca47b4ea385b6a",
+     "title": "しろたんとお寿司の共演！「はま寿司のしろたん福箱2027」オリジナルコラボグッズを製作",
+     "link": "https://prtimes.jp/main/html/rd/p/000000307.000033942.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/33942/307/33942-307-a561a9beb50a19241e2e2bbf667f31de-2361x1353.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "ハンバーガー",
+   "q": "ハンバーガー",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.18,
+   "ratio": 2.26,
+   "new": false,
+   "daily": [
     0,
-    3
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0
    ],
    "articles": [
     {
@@ -341,6 +293,47 @@
    ]
   },
   {
+   "label": "弁当",
+   "q": "弁当",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "284ee199ea69f19b",
+     "title": "「大吉ロースかつ弁当」",
+     "link": "https://ikebukuro.keizai.biz/photoflash/3012/",
+     "source": "池袋経済新聞",
+     "image": "https://images.keizai.biz/ikebukuro_keizai/photonews/1796891433_b.png"
+    },
+    {
+     "id": "7f721e92da65bed1",
+     "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当の新商品！ロースカツカレーや麻婆丼など個性派弁当まとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31727/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31727.jpg?ts=1796780700000"
+    }
+   ]
+  },
+  {
    "label": "鍋",
    "q": "鍋",
    "kind": "dish",
@@ -349,7 +342,6 @@
    "ratio": 1.67,
    "new": false,
    "daily": [
-    0,
     0,
     0,
     1,
@@ -362,7 +354,8 @@
     1,
     0,
     2,
-    1
+    1,
+    0
    ],
    "articles": [
     {
@@ -389,47 +382,6 @@
    ]
   },
   {
-   "label": "ハンバーグ",
-   "q": "ハンバーグ",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "7b85fdbabcba3d18",
-     "title": "パンチョの新作「ミラノ風ハンバーググラタンスパ」大盛り1kg超！ 12/16から期間限定",
-     "link": "https://report.iko-yo.net/articles/36327",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36660/normal.png?1796881414"
-    },
-    {
-     "id": "e572f430d080d59b",
-     "title": "肉汁じゅわ！ 熱々ハンバーグを食べに行こう！ | グルメ | よみもの",
-     "link": "https://locipo.jp/media/gourmet/entry-5637.html",
-     "source": "locipo.jp",
-     "image": "https://locipo.jp/media/media/001/202612/thmb_press_hamburg.jpg"
-    }
-   ]
-  },
-  {
    "label": "おにぎり",
    "q": "おにぎり",
    "kind": "dish",
@@ -440,7 +392,6 @@
    "daily": [
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -451,7 +402,8 @@
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "articles": [
     {
