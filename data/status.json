@@ -1,16 +1,13 @@
 {
- "updated": "2026-12-11T08:57:27+09:00",
- "items": 388,
- "with_image": 348,
- "google_decode_ok": 39,
+ "updated": "2026-12-11T23:51:55+09:00",
+ "items": 384,
+ "with_image": 346,
+ "google_decode_ok": 42,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "t.co: og:image なし (300 文字)",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.msn.com: og:image なし (43512 文字)",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "natalie.mu: HTTPError: HTTP Error 405: Not Allowed"
+  "www.msn.com: og:image なし (43140 文字)",
+  "www.ozmall.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "tver.jp: og:image なし (17557 文字)"
  ]
 }

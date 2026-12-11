@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:58:04+00:00",
+ "updated": "2026-12-11T14:52:28+00:00",
  "days": [
   "2026-11-28",
   "2026-11-29",
@@ -22,15 +22,15 @@
    "label": "うどん",
    "q": "うどん",
    "kind": "dish",
-   "recent": 13,
-   "base_per_day": 0.55,
-   "ratio": 5.12,
+   "recent": 16,
+   "base_per_day": 0.36,
+   "ratio": 7.89,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    2,
+    0,
     0,
     0,
     1,
@@ -39,30 +39,30 @@
     1,
     2,
     6,
-    7,
-    0
+    8,
+    2
    ],
    "articles": [
+    {
+     "id": "051b4e81a0e4347a",
+     "title": "【伏見駅前】山本屋本店のカレー煮込みうどん専門店『鯱市 錦通伏見店』が12月27日をもって閉店",
+     "link": "https://jouhou.nagoya/shachiichi-close/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/shachiichi-udon001-600x400.jpg"
+    },
+    {
+     "id": "3b638b808076c0a6",
+     "title": "資さんうどん、JR名古屋駅1番線ホームに限定出店。名物「肉ごぼ天うどん」をシール付き販売、土日は各1000食まで",
+     "link": "https://www.msn.com/ja-jp/food-and-drink/recipes/%E8%B3%87%E3%81%95%E3%82%93%E3%81%86%E3%81%A9%E3%82%93-jr%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%851%E7%95%AA%E7%B7%9A%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%AB%E9%99%90%E5%AE%9A%E5%87%BA%E5%BA%97-%E5%90%8D%E7%89%A9-%E8%82%89%E3%81%94%E3%81%BC%E5%A4%A9%E3%81%86%E3%81%A9%E3%82%93-%E3%82%92%E3%82%B7%E3%83%BC%E3%83%AB%E4%BB%98%E3%81%8D%E8%B2%A9%E5%A3%B2-%E5%9C%9F%E6%97%A5%E3%81%AF%E5%90%841000%E9%A3%9F%E3%81%BE%E3%81%A7/ar-AA2jlt7f",
+     "source": "トラベル Watch on MSN",
+     "image": "http://www.bing.com/th?id=ONUT.614sXWSlU5DY72pnaVkwPw&pid=News"
+    },
     {
      "id": "5f02e2a4f0ac7201",
      "title": "【名古屋】旬のいちごと九州各地のご当地グルメ“もつ鍋・皿うどん・チキン南蛮”を満喫！『いちごスイーツ&九州うまかもんフェア』開催",
      "link": "https://prtimes.jp/main/html/rd/p/000001393.000004975.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/4975/1393/4975-1393-36cdffd0d666e0c3dbf3a03bd2398195-3900x2499.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "3019dc2562551e81",
-     "title": "北九州のソウルフード「資さんうどん」が東海地方初出店 名古屋市1号店のオープン日決定",
-     "link": "https://www.fukuishimbun.co.jp/articles/-/2768515",
-     "source": "福井新聞社",
-     "image": "https://fki.ismcdn.jp/mwimgs/3/4/-/img_34b93b39a6a5255771ce6cdcd2a740f866353.jpg"
-    },
-    {
-     "id": "93c605f543a98e1f",
-     "title": "『資さんうどん』JR名古屋駅の1番線で11日から期間限定イベント 1月には名古屋市熱田区に東海地方1号店がオープン",
-     "link": "https://www.msn.com/ja-jp/food-and-drink/recipes/%E8%B3%87%E3%81%95%E3%82%93%E3%81%86%E3%81%A9%E3%82%93-jr%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%81%AE1%E7%95%AA%E7%B7%9A%E3%81%A711%E6%97%A5%E3%81%8B%E3%82%89%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-1%E6%9C%88%E3%81%AB%E3%81%AF%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%86%B1%E7%94%B0%E5%8C%BA%E3%81%AB%E6%9D%B1%E6%B5%B7%E5%9C%B0%E6%96%B91%E5%8F%B7%E5%BA%97%E3%81%8C%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3/ar-AA2jgmhd",
-     "source": "FNNプライムオンライン on MSN",
-     "image": "http://www.bing.com/th?id=ONUT.N3wga07gCeIX36j42xd1fA&pid=News"
     }
    ]
   },
@@ -293,6 +293,102 @@
    ]
   },
   {
+   "label": "鍋",
+   "q": "鍋",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.18,
+   "ratio": 2.26,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0
+   ],
+   "articles": [
+    {
+     "id": "5f02e2a4f0ac7201",
+     "title": "【名古屋】旬のいちごと九州各地のご当地グルメ“もつ鍋・皿うどん・チキン南蛮”を満喫！『いちごスイーツ&九州うまかもんフェア』開催",
+     "link": "https://prtimes.jp/main/html/rd/p/000001393.000004975.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/4975/1393/4975-1393-36cdffd0d666e0c3dbf3a03bd2398195-3900x2499.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "86be0d43fc8afde8",
+     "title": "資さんうどんに旨辛鍋うどん2種登場！辛もつ鍋＆辛海老天鍋焼き、ご飯大盛り値下げも",
+     "link": "https://report.iko-yo.net/articles/36301",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36627/normal.jpg?1796815425"
+    },
+    {
+     "id": "19b3a77cc4d92927",
+     "title": "【資さんうどん】ご飯大盛り（丼・カレー）値下げ！旨辛の『辛海老天鍋焼きうどん』『辛もつ鍋うどん』が新登場します！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000445.000037031.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/37031/445/37031-445-dd701e48f2a676c8fea5dbd3b1664b17-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "いちご",
+   "q": "いちご",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.55,
+   "ratio": 2.09,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    2
+   ],
+   "articles": [
+    {
+     "id": "5b61634f5021f7e9",
+     "title": "名古屋プリンスホテルでいちご×チョコ＆北海道ランチブッフェ！地上140mの絶景も満喫",
+     "link": "https://report.iko-yo.net/articles/36380",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36701/normal.jpg?1796985030"
+    },
+    {
+     "id": "28c0975b4cd52121",
+     "title": "いちご食べ放題＆パフェ作り体験！ストリングスホテル 名古屋で春のスイーツブッフェ",
+     "link": "https://report.iko-yo.net/articles/36353",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36672/normal.jpg?1796952919"
+    },
+    {
+     "id": "5f02e2a4f0ac7201",
+     "title": "【名古屋】旬のいちごと九州各地のご当地グルメ“もつ鍋・皿うどん・チキン南蛮”を満喫！『いちごスイーツ&九州うまかもんフェア』開催",
+     "link": "https://prtimes.jp/main/html/rd/p/000001393.000004975.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/4975/1393/4975-1393-36cdffd0d666e0c3dbf3a03bd2398195-3900x2499.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
    "label": "弁当",
    "q": "弁当",
    "kind": "dish",
@@ -334,65 +430,17 @@
    ]
   },
   {
-   "label": "鍋",
-   "q": "鍋",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.36,
-   "ratio": 1.67,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    2,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "5f02e2a4f0ac7201",
-     "title": "【名古屋】旬のいちごと九州各地のご当地グルメ“もつ鍋・皿うどん・チキン南蛮”を満喫！『いちごスイーツ&九州うまかもんフェア』開催",
-     "link": "https://prtimes.jp/main/html/rd/p/000001393.000004975.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/4975/1393/4975-1393-36cdffd0d666e0c3dbf3a03bd2398195-3900x2499.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "86be0d43fc8afde8",
-     "title": "資さんうどんに旨辛鍋うどん2種登場！辛もつ鍋＆辛海老天鍋焼き、ご飯大盛り値下げも",
-     "link": "https://report.iko-yo.net/articles/36301",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36627/normal.jpg?1796815425"
-    },
-    {
-     "id": "19b3a77cc4d92927",
-     "title": "【資さんうどん】ご飯大盛り（丼・カレー）値下げ！旨辛の『辛海老天鍋焼きうどん』『辛もつ鍋うどん』が新登場します！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000445.000037031.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/37031/445/37031-445-dd701e48f2a676c8fea5dbd3b1664b17-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
    "label": "おにぎり",
    "q": "おにぎり",
    "kind": "dish",
    "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
    "new": false,
    "daily": [
     0,
     0,
-    1,
+    0,
     0,
     1,
     0,
@@ -419,6 +467,102 @@
      "link": "https://www.oricon.co.jp/news/2498401/photo/2/?anc=261",
      "source": "オリコンニュース",
      "image": "https://contents.oricon.co.jp/upimg/news/2499000/2498401/20261209_124747_p_o_87648815.jpg"
+    }
+   ]
+  },
+  {
+   "label": "チョコ",
+   "q": "チョコ",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.27,
+   "ratio": 1.93,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "articles": [
+    {
+     "id": "5b61634f5021f7e9",
+     "title": "名古屋プリンスホテルでいちご×チョコ＆北海道ランチブッフェ！地上140mの絶景も満喫",
+     "link": "https://report.iko-yo.net/articles/36380",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36701/normal.jpg?1796985030"
+    },
+    {
+     "id": "ba7b33f3f00fc66c",
+     "title": "【2026年12月第2週】コンビニサンドイッチ・コンビニパンの新商品！フルーツサンドやもっちチョコパンなどまとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31728/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31728.jpg?ts=1796782500000"
+    },
+    {
+     "id": "b36ab1d0417490f7",
+     "title": "芸能界屈指の食通、ぼる塾が名古屋のトレンド最前線・栄エリアで茶色グルメを調査！【チョコサム】（メ〜テレ（名古屋テレビ））",
+     "link": "https://news.yahoo.co.jp/articles/527c548f31a0782562b27d98b5de0533597d8f73",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-90038367-nbnv-000-1-view.jpg?exp=10800"
+    }
+   ]
+  },
+  {
+   "label": "カレー",
+   "q": "カレー",
+   "kind": "dish",
+   "recent": 4,
+   "base_per_day": 0.45,
+   "ratio": 1.9,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    2,
+    1
+   ],
+   "articles": [
+    {
+     "id": "051b4e81a0e4347a",
+     "title": "【伏見駅前】山本屋本店のカレー煮込みうどん専門店『鯱市 錦通伏見店』が12月27日をもって閉店",
+     "link": "https://jouhou.nagoya/shachiichi-close/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/shachiichi-udon001-600x400.jpg"
+    },
+    {
+     "id": "7f721e92da65bed1",
+     "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当の新商品！ロースカツカレーや麻婆丼など個性派弁当まとめ",
+     "link": "https://mognavi.jp/news/matome/gen-newProduct-31727/",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-31727.jpg?ts=1796780700000"
+    },
+    {
+     "id": "814fbff32444a80d",
+     "title": "「ステーキのあさくま」が手がける新業態「カレーのあさくま」が名古屋・大須に7月下旬オープン！",
+     "link": "https://www.walkerplus.com/article/1275144/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1275144/14847983_615.jpg"
     }
    ]
   }
