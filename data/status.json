@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-11T23:51:55+09:00",
- "items": 384,
- "with_image": 346,
- "google_decode_ok": 42,
+ "updated": "2026-12-12T16:35:41+09:00",
+ "items": 381,
+ "with_image": 342,
+ "google_decode_ok": 53,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.msn.com: og:image なし (43140 文字)",
-  "www.ozmall.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "tver.jp: og:image なし (17557 文字)"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.hotpepper.jp: og:image なし (68744 文字)",
+  "tver.jp: og:image なし (17557 文字)",
+  "www.hotpepper.jp: og:image なし (66978 文字)"
  ]
 }
