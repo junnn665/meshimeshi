@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:57:55+00:00",
+ "updated": "2026-12-13T13:09:11+00:00",
  "days": [
   "2026-11-30",
   "2026-12-01",
@@ -63,6 +63,54 @@
      "link": "https://www.walkerplus.com/article/169066/",
      "source": "ウォーカープラス",
      "image": "https://news.walkerplus.com/article/169066/990510_615.jpg"
+    }
+   ]
+  },
+  {
+   "label": "いちご",
+   "q": "いちご",
+   "kind": "dish",
+   "recent": 4,
+   "base_per_day": 0.55,
+   "ratio": 1.71,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    3,
+    0,
+    1
+   ],
+   "articles": [
+    {
+     "id": "8d49a825ca6a5bd9",
+     "title": "ことしはイチゴスイーツが充実! タカシマヤのグルメフェア",
+     "link": "https://www.walkerplus.com/article/2268/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/2268/5314_615.jpg"
+    },
+    {
+     "id": "8108ab7ae99d2301",
+     "title": "名古屋プリンスホテル、いちご×チョコと北海道ランチのブッフェ開催",
+     "link": "https://www.rbbtoday.com/article/2026/12/11/257279.html",
+     "source": "RBB TODAY",
+     "image": "https://www.rbbtoday.com/imgs/ogp_f/1078011.jpg"
+    },
+    {
+     "id": "5b61634f5021f7e9",
+     "title": "名古屋プリンスホテルでいちご×チョコ＆北海道ランチブッフェ！地上140mの絶景も満喫",
+     "link": "https://report.iko-yo.net/articles/36380",
+     "source": "いこーよニュース",
+     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36701/normal.jpg?1796985030"
     }
    ]
   },

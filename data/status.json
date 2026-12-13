@@ -1,15 +1,12 @@
 {
- "updated": "2026-12-13T08:57:22+09:00",
- "items": 379,
- "with_image": 340,
- "google_decode_ok": 39,
+ "updated": "2026-12-13T22:08:41+09:00",
+ "items": 382,
+ "with_image": 344,
+ "google_decode_ok": 36,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.msn.com: og:image なし (43264 文字)",
   "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.hotpepper.jp: og:image なし (73526 文字)",
   "tver.jp: og:image なし (17557 文字)"
  ]
 }
