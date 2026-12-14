@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-14T04:58:02+00:00",
+ "updated": "2026-12-14T22:17:06+00:00",
  "days": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
@@ -14,57 +13,9 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "recent_days": 3,
- "items": [
-  {
-   "label": "プリン",
-   "q": "プリン",
-   "kind": "dish",
-   "recent": 4,
-   "base_per_day": 0.55,
-   "ratio": 1.71,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    4,
-    1,
-    2,
-    1
-   ],
-   "articles": [
-    {
-     "id": "a7d558e3a91793a0",
-     "title": "サンリオ「チョコレートの世界」雑貨やスイーツ、ポムポムプリンのマスコットなど松坂屋名古屋店で",
-     "link": "https://www.fashion-press.net/news/154629",
-     "source": "ファッションプレス",
-     "image": "https://www.fashion-press.net/img/news/154629/top.jpg?1797216202"
-    },
-    {
-     "id": "63d2511849613699",
-     "title": "焦がしバターのクレープと目の前で絞るモンブラン！名古屋プリンスホテル スカイタワー「ストロベリー×チョコレートスイーツ&北海道ランチブッフェ」",
-     "link": "https://dtimes.jp/post-1498626/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4a3caf18712a313718ed9470ddf1c6e6-20261211-34d250.jpg"
-    },
-    {
-     "id": "d27a9ac30b542172",
-     "title": "ボイル蟹や全7種の握り寿司が並ぶ！名古屋プリンスホテル スカイタワー「北海道グルメディナーブッフェ ～海と大地の贈り物～」",
-     "link": "https://news.livedoor.com/article/detail/33046705/",
-     "source": "ライブドアニュース",
-     "image": "https://image.news.livedoor.com/newsimage/stf/2/6/269c8_1604_415ae4f9_32fb7d40.jpg"
-    }
-   ]
-  }
- ]
+ "items": []
 }
