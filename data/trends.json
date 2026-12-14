@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-13T13:09:11+00:00",
+ "updated": "2026-12-14T04:58:02+00:00",
  "days": [
-  "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
@@ -14,7 +13,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "recent_days": 3,
  "items": [
@@ -22,15 +22,14 @@
    "label": "プリン",
    "q": "プリン",
    "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.18,
-   "ratio": 4.21,
+   "recent": 4,
+   "base_per_day": 0.55,
+   "ratio": 1.71,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -38,11 +37,19 @@
     0,
     1,
     0,
-    3,
+    4,
     1,
-    2
+    2,
+    1
    ],
    "articles": [
+    {
+     "id": "a7d558e3a91793a0",
+     "title": "サンリオ「チョコレートの世界」雑貨やスイーツ、ポムポムプリンのマスコットなど松坂屋名古屋店で",
+     "link": "https://www.fashion-press.net/news/154629",
+     "source": "ファッションプレス",
+     "image": "https://www.fashion-press.net/img/news/154629/top.jpg?1797216202"
+    },
     {
      "id": "63d2511849613699",
      "title": "焦がしバターのクレープと目の前で絞るモンブラン！名古屋プリンスホテル スカイタワー「ストロベリー×チョコレートスイーツ&北海道ランチブッフェ」",
@@ -56,109 +63,6 @@
      "link": "https://news.livedoor.com/article/detail/33046705/",
      "source": "ライブドアニュース",
      "image": "https://image.news.livedoor.com/newsimage/stf/2/6/269c8_1604_415ae4f9_32fb7d40.jpg"
-    },
-    {
-     "id": "21984553930ccada",
-     "title": "北海道の海の幸がてんこ盛り！プリン体たっぷりな“悪魔的にうまい”鍋が、名古屋の居酒屋に登場!!",
-     "link": "https://www.walkerplus.com/article/169066/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/169066/990510_615.jpg"
-    }
-   ]
-  },
-  {
-   "label": "いちご",
-   "q": "いちご",
-   "kind": "dish",
-   "recent": 4,
-   "base_per_day": 0.55,
-   "ratio": 1.71,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    1,
-    3,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "8d49a825ca6a5bd9",
-     "title": "ことしはイチゴスイーツが充実! タカシマヤのグルメフェア",
-     "link": "https://www.walkerplus.com/article/2268/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/2268/5314_615.jpg"
-    },
-    {
-     "id": "8108ab7ae99d2301",
-     "title": "名古屋プリンスホテル、いちご×チョコと北海道ランチのブッフェ開催",
-     "link": "https://www.rbbtoday.com/article/2026/12/11/257279.html",
-     "source": "RBB TODAY",
-     "image": "https://www.rbbtoday.com/imgs/ogp_f/1078011.jpg"
-    },
-    {
-     "id": "5b61634f5021f7e9",
-     "title": "名古屋プリンスホテルでいちご×チョコ＆北海道ランチブッフェ！地上140mの絶景も満喫",
-     "link": "https://report.iko-yo.net/articles/36380",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36701/normal.jpg?1796985030"
-    }
-   ]
-  },
-  {
-   "label": "チョコ",
-   "q": "チョコ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.36,
-   "ratio": 1.67,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    2,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "63d2511849613699",
-     "title": "焦がしバターのクレープと目の前で絞るモンブラン！名古屋プリンスホテル スカイタワー「ストロベリー×チョコレートスイーツ&北海道ランチブッフェ」",
-     "link": "https://dtimes.jp/post-1498626/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4a3caf18712a313718ed9470ddf1c6e6-20261211-34d250.jpg"
-    },
-    {
-     "id": "8108ab7ae99d2301",
-     "title": "名古屋プリンスホテル、いちご×チョコと北海道ランチのブッフェ開催",
-     "link": "https://www.rbbtoday.com/article/2026/12/11/257279.html",
-     "source": "RBB TODAY",
-     "image": "https://www.rbbtoday.com/imgs/ogp_f/1078011.jpg"
-    },
-    {
-     "id": "5b61634f5021f7e9",
-     "title": "名古屋プリンスホテルでいちご×チョコ＆北海道ランチブッフェ！地上140mの絶景も満喫",
-     "link": "https://report.iko-yo.net/articles/36380",
-     "source": "いこーよニュース",
-     "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36701/normal.jpg?1796985030"
     }
    ]
   }

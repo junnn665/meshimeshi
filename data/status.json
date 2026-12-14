@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-13T22:08:41+09:00",
- "items": 382,
- "with_image": 344,
- "google_decode_ok": 36,
+ "updated": "2026-12-14T13:57:27+09:00",
+ "items": 378,
+ "with_image": 340,
+ "google_decode_ok": 42,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "tver.jp: og:image なし (17557 文字)"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "tver.jp: og:image なし (17496 文字)",
+  "news.toremaga.com: TimeoutError: The read operation timed out"
  ]
 }
