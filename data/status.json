@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T07:16:33+09:00",
- "items": 388,
- "with_image": 351,
- "google_decode_ok": 33,
+ "updated": "2026-12-16T01:39:33+09:00",
+ "items": 384,
+ "with_image": 358,
+ "google_decode_ok": 42,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.chukei-news.co.jp: HTTPError: HTTP Error 403: Forbidden",
   "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden"
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.hotpepper.jp: og:image なし (74179 文字)"
  ]
 }
