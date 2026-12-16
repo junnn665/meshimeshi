@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-16T07:58:17+00:00",
+ "updated": "2026-12-16T18:50:41+00:00",
  "days": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
@@ -14,58 +13,11 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "recent_days": 3,
  "items": [
-  {
-   "label": "いちご",
-   "q": "いちご",
-   "kind": "dish",
-   "recent": 8,
-   "base_per_day": 0.82,
-   "ratio": 2.46,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    2,
-    3,
-    0,
-    1,
-    2,
-    3,
-    3
-   ],
-   "articles": [
-    {
-     "id": "64b5d9dcd157f845",
-     "title": "冬のごほうび、静岡市・久能 「石垣いちご」のシーズン到来！駿河湾を望むいちご狩りにホテルスイーツまで味わい尽くす",
-     "link": "https://prtimes.jp/main/html/rd/p/000000021.000185652.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/185652/21/185652-21-4bf6ea3f41c294bcb0cb05699b839dc4-800x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "96dd386da366545a",
-     "title": "タカノフルーツパーラーのショートケーキ♡丸ごと苺を2段に重ねた冬限定メニューが発売",
-     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661720",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661720.jpg"
-    },
-    {
-     "id": "8150e45327a74830",
-     "title": "ヒルトン名古屋「Strawberry Matcha Edit After Dark ストロベリー イブニングハイティー」｜いちごスイーツ4種とシャンドン",
-     "link": "https://dtimes.jp/post-1502047/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-68c441986bb3697666bc2c52c1db169f-20261215-9346a3.jpg"
-    }
-   ]
-  },
   {
    "label": "ケーキ",
    "q": "ケーキ",
@@ -78,7 +30,6 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     2,
@@ -88,7 +39,8 @@
     0,
     0,
     4,
-    1
+    1,
+    0
    ],
    "articles": [
     {
@@ -115,91 +67,50 @@
    ]
   },
   {
-   "label": "台湾ラーメン",
-   "q": "台湾ラーメン",
+   "label": "いちご",
+   "q": "いちご",
    "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.09,
-   "ratio": 1.96,
+   "recent": 6,
+   "base_per_day": 1.0,
+   "ratio": 1.62,
    "new": false,
    "daily": [
     0,
     0,
     0,
     0,
-    0,
+    1,
+    2,
+    2,
+    3,
     0,
     1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
+    2,
+    3,
+    3,
     0
    ],
    "articles": [
     {
-     "id": "b1d4df5bf2461163",
-     "title": "シンプルだけどクセになる！コンビニ冷食にもなった名古屋メシ、台湾ラーメンが進化した！その名も皿台湾",
-     "link": "https://news.yahoo.co.jp/expert/articles/06b330d6b073f9284dd13e207845f8881cf61c9c",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/mentateinafuji/02788397/title-1797337352072.jpeg?exp=10800"
+     "id": "64b5d9dcd157f845",
+     "title": "冬のごほうび、静岡市・久能 「石垣いちご」のシーズン到来！駿河湾を望むいちご狩りにホテルスイーツまで味わい尽くす",
+     "link": "https://prtimes.jp/main/html/rd/p/000000021.000185652.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/185652/21/185652-21-4bf6ea3f41c294bcb0cb05699b839dc4-800x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     },
     {
-     "id": "8c7f0d57ea3503fa",
-     "title": "寿がきやと超人気店がコラボ!!カップ麺がもらえる限定台湾ラーメンが登場！",
-     "link": "https://www.walkerplus.com/article/80491/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/80491/454094_615.jpg"
-    }
-   ]
-  },
-  {
-   "label": "パスタ",
-   "q": "パスタ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    2
-   ],
-   "articles": [
-    {
-     "id": "2198f91fd2d88a35",
-     "title": "今週新発売のセブンイレブン麺🍜まとめ！『チーズ推し クワトロチーズ焼きパスタ はちみつソース付き』、『期間限定 甲州天空かぼちゃのおほうとう』など",
-     "link": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121606/",
-     "source": "もぐナビ",
-     "image": "https://mognavi.jp/image/cache/blog/blog_eyecatch_og_image_recommend-hot2026121606.jpg?ts=1797399060000"
+     "id": "96dd386da366545a",
+     "title": "タカノフルーツパーラーのショートケーキ♡丸ごと苺を2段に重ねた冬限定メニューが発売",
+     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661720",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661720.jpg"
     },
     {
-     "id": "13604778c500662b",
-     "title": "【2026年12月第3週】コンビニ麺・コンビニパスタの新商品！贅沢濃厚海老のトマトクリームパスタなど注目商品まとめ",
-     "link": "https://mognavi.jp/news/matome/gen-newProduct-32092/",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/blog/wp-content/uploads/2026/12/gen-newProduct-32092.jpg?ts=1797389100000"
-    },
-    {
-     "id": "2e437099bf27658b",
-     "title": "ペルティカが12月17日に苺ドルチェを提供、スープパスタ２種も追加",
-     "link": "https://news.toremaga.com/gourmet/restaurant/4407472.html",
-     "source": "とれまがニュース",
-     "image": "https://news.toremaga.com/gourmet/restaurant/4407472.html/opengraph-image/"
+     "id": "8150e45327a74830",
+     "title": "ヒルトン名古屋「Strawberry Matcha Edit After Dark ストロベリー イブニングハイティー」｜いちごスイーツ4種とシャンドン",
+     "link": "https://dtimes.jp/post-1502047/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-68c441986bb3697666bc2c52c1db169f-20261215-9346a3.jpg"
     }
    ]
   }
