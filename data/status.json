@@ -1,17 +1,13 @@
 {
- "updated": "2026-12-17T03:50:11+09:00",
- "items": 386,
+ "updated": "2026-12-17T09:51:32+09:00",
+ "items": 385,
  "with_image": 360,
- "google_decode_ok": 30,
+ "google_decode_ok": 22,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
   "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.j-cast.com: og:image なし (224092 文字)",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.hotpepper.jp: og:image なし (71948 文字)",
-  "terukosan.com: og:image なし (152102 文字)"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
