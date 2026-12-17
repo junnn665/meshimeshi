@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:51:56+00:00",
+ "updated": "2026-12-17T07:04:35+00:00",
  "days": [
   "2026-12-04",
   "2026-12-05",
@@ -23,14 +23,14 @@
    "q": "ケーキ",
    "kind": "dish",
    "recent": 5,
-   "base_per_day": 0.45,
-   "ratio": 2.33,
+   "base_per_day": 0.36,
+   "ratio": 2.63,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    1,
+    0,
     1,
     2,
     1,
@@ -63,6 +63,47 @@
      "link": "https://www.fashion-press.net/news/154688",
      "source": "ファッションプレス",
      "image": "https://www.fashion-press.net/img/news/154688/top.jpg?1797298758"
+    }
+   ]
+  },
+  {
+   "label": "ひつまぶし・うなぎ",
+   "q": "ひつまぶし",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "articles": [
+    {
+     "id": "195835356168ddcd",
+     "title": "「うなぎ食べ放題 万福屋」が大阪/東京/愛知の5会場に期間限定オープン！ 炭火で焼くうなぎを70分食べ放題（グルメ Watch）",
+     "link": "https://news.yahoo.co.jp/articles/8682ce378588ea0598ffce3aea46108bcd0b0b42",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000017-impgrw-000-1-view.jpg?exp=10800"
+    },
+    {
+     "id": "774f439698226532",
+     "title": "「うなぎ食べ放題 万福屋」が再びオープン！/昨年は最大3時間待ちも/今年は大阪府、東京都、愛知県の全 5 会場へ期間限定出店！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000085.000113937.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/113937/85/113937-85-8c47d6eec5680c0cead986c48539418a-742x388.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   },

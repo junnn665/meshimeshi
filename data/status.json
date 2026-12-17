@@ -1,13 +1,19 @@
 {
- "updated": "2026-12-17T09:51:32+09:00",
- "items": 385,
- "with_image": 360,
- "google_decode_ok": 22,
+ "updated": "2026-12-17T16:04:02+09:00",
+ "items": 384,
+ "with_image": 358,
+ "google_decode_ok": 32,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
+  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
   "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.hotpepper.jp: og:image なし (71881 文字)",
+  "www.fashion-press.net: TimeoutError: The read operation timed out"
  ]
 }
