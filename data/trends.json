@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-17T14:12:27+00:00",
+ "updated": "2026-12-17T19:39:55+00:00",
  "days": [
-  "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
@@ -14,58 +13,11 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "recent_days": 3,
  "items": [
-  {
-   "label": "ケーキ",
-   "q": "ケーキ",
-   "kind": "dish",
-   "recent": 7,
-   "base_per_day": 0.36,
-   "ratio": 3.59,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    1,
-    0,
-    0,
-    0,
-    0,
-    4,
-    1,
-    2
-   ],
-   "articles": [
-    {
-     "id": "9f4f4646f6b6a823",
-     "title": "【12月15日〜発売】セブン・ファミマ・ローソン新作スイーツ特集｜「Uchi Café×Mrs. GREEN APPLE ノエルフロマージュ」・「ピエール・エルメ アンソロジー監修 チョコレート&ベリーのケーキ」など注目デザートまとめ",
-     "link": "https://topics.smt.docomo.ne.jp/article/entabe/trend/entabe-62610",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/entabe/m_entabe-62610.jpg"
-    },
-    {
-     "id": "d5f383ab8966250d",
-     "title": "NY発祥の人気ベーカリーがラシックに12/15オープン！多彩なドリンクに手作りケーキも",
-     "link": "https://news.livedoor.com/article/detail/33085107/",
-     "source": "ライブドアニュース",
-     "image": "https://image.news.livedoor.com/newsimage/stf/9/f/9f23b_1784_a510722d66a5408fdcb688c1b97d5931.jpg"
-    },
-    {
-     "id": "96dd386da366545a",
-     "title": "タカノフルーツパーラーのショートケーキ♡丸ごと苺を2段に重ねた冬限定メニューが発売",
-     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661720",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661720.jpg"
-    }
-   ]
-  },
   {
    "label": "ひつまぶし・うなぎ",
    "q": "ひつまぶし",
@@ -87,8 +39,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -104,143 +56,6 @@
      "link": "https://prtimes.jp/main/html/rd/p/000000085.000113937.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/113937/85/113937-85-8c47d6eec5680c0cead986c48539418a-742x388.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "モーニング",
-   "q": "モーニング",
-   "kind": "dish",
-   "recent": 7,
-   "base_per_day": 1.18,
-   "ratio": 1.65,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    3,
-    1,
-    2,
-    2,
-    2,
-    1,
-    5,
-    1
-   ],
-   "articles": [
-    {
-     "id": "5c69d8d889499585",
-     "title": "名古屋喫茶の「モーニング」を提供 幕別・シェアキッチン",
-     "link": "https://kachimai.jp/article/index.php?no=2026121600627",
-     "source": "十勝毎日新聞電子版",
-     "image": "https://img.kachimai.jp/image/20261217/2026121600627.jpg"
-    },
-    {
-     "id": "30c0f284a70cce0e",
-     "title": "【実食】星乃珈琲店のモーニングは「ハムチーズトースト」が高コスパ！＋100円で満足度が激変する理由",
-     "link": "https://news.yahoo.co.jp/expert/articles/a3b2f16b42c790b5f86360b5c75a7df6934fd05b",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/minamimorielena/02788958/title-1797411520191.jpeg?exp=10800"
-    },
-    {
-     "id": "24e88f8cef25735d",
-     "title": "玉川徹氏、吉本新喜劇デビューを「モーニングショー」で生報告 「かいーの」熱演は「放送は絶対できないｗ」",
-     "link": "https://news.livedoor.com/article/detail/33069861/",
-     "source": "ライブドアニュース",
-     "image": "https://image.news.livedoor.com/newsimage/stf/8/c/8c3e5_50_279eb60e_c0a64892.jpg"
-    }
-   ]
-  },
-  {
-   "label": "いちご",
-   "q": "いちご",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 1.0,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    2,
-    3,
-    0,
-    1,
-    2,
-    3,
-    3,
-    0
-   ],
-   "articles": [
-    {
-     "id": "64b5d9dcd157f845",
-     "title": "冬のごほうび、静岡市・久能 「石垣いちご」のシーズン到来！駿河湾を望むいちご狩りにホテルスイーツまで味わい尽くす",
-     "link": "https://prtimes.jp/main/html/rd/p/000000021.000185652.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/185652/21/185652-21-4bf6ea3f41c294bcb0cb05699b839dc4-800x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "96dd386da366545a",
-     "title": "タカノフルーツパーラーのショートケーキ♡丸ごと苺を2段に重ねた冬限定メニューが発売",
-     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661720",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661720.jpg"
-    },
-    {
-     "id": "8150e45327a74830",
-     "title": "ヒルトン名古屋「Strawberry Matcha Edit After Dark ストロベリー イブニングハイティー」｜いちごスイーツ4種とシャンドン",
-     "link": "https://dtimes.jp/post-1502047/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-68c441986bb3697666bc2c52c1db169f-20261215-9346a3.jpg"
-    }
-   ]
-  },
-  {
-   "label": "韓国グルメ",
-   "q": "韓国",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    1
-   ],
-   "articles": [
-    {
-     "id": "854e155170da1a85",
-     "title": "【名古屋・栄】サムギョプサルを囲んで韓国気分！人気の韓国グルメを一度に楽しめる「サムギョプサル＆韓国グルメ満喫コース」が新登場！",
-     "link": "https://news.nicovideo.jp/watch/nw20138926?news_ref=20_20",
-     "source": "ニコニコニュース",
-     "image": null
-    },
-    {
-     "id": "96f74a3f15707fe1",
-     "title": "「chaさんの2026年12月の投稿」 | サウィ食堂 名古屋栄店(韓国料理)の口コミ",
-     "link": "https://www.hotpepper.jp/strJ004633449/report/detail_om0001829394_rn20261216A03014/",
-     "source": "ホットペッパーグルメ",
-     "image": null
     }
    ]
   }
