@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-18T20:07:43+09:00",
- "items": 381,
- "with_image": 355,
- "google_decode_ok": 31,
+ "updated": "2026-12-19T02:38:10+09:00",
+ "items": 378,
+ "with_image": 352,
+ "google_decode_ok": 33,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.msn.com: og:image なし (43442 文字)",
-  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
-  "abema.tv: og:image なし (31457 文字)"
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "spice.eplus.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }

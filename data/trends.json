@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-18T11:08:13+00:00",
+ "updated": "2026-12-18T17:38:40+00:00",
  "days": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
@@ -14,7 +13,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "recent_days": 3,
  "items": [
@@ -38,9 +38,9 @@
     0,
     0,
     0,
-    0,
     3,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -67,6 +67,54 @@
    ]
   },
   {
+   "label": "コメダ",
+   "q": "コメダ",
+   "kind": "chain",
+   "recent": 3,
+   "base_per_day": 0.18,
+   "ratio": 2.26,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0
+   ],
+   "articles": [
+    {
+     "id": "03e8aa5ccd8ae289",
+     "title": "コメダのおむすび専門店『米屋の太郎』東海初店舗がオアシス21に2027年3月オープン！和喫茶おかげ庵と同時出店",
+     "link": "https://jouhou.nagoya/okagean-omusubi/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/okagean-omusubi001-600x400.jpg"
+    },
+    {
+     "id": "67d5912244b079d8",
+     "title": "「コメダ和喫茶 おかげ庵・おむすび米屋の太郎 栄オアシス21店」の注目ポイント",
+     "link": "https://nagoyato.com/posts/21920",
+     "source": "ナゴヤトコトン",
+     "image": "https://nagoyato.com/wp-content/uploads/2026/12/img_658473_2.png"
+    },
+    {
+     "id": "e6dfc34a4bdddcca",
+     "title": "「コメダ和喫茶 おかげ庵」が2027年3月 名古屋栄オアシス21に出店 ...",
+     "link": "https://newscast.jp/smart/news/6442702",
+     "source": "NEWSCAST",
+     "image": "https://www.atpress.ne.jp/attachments/xMTVYe12OSJ0zZ1W7mXa.jpg"
+    }
+   ]
+  },
+  {
    "label": "さつまいも",
    "q": "さつまいも",
    "kind": "dish",
@@ -77,7 +125,6 @@
    "daily": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -88,7 +135,8 @@
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "articles": [
     {
@@ -108,43 +156,50 @@
    ]
   },
   {
-   "label": "コメダ",
-   "q": "コメダ",
-   "kind": "chain",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
+   "label": "焼肉",
+   "q": "焼肉",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
    "new": false,
    "daily": [
     0,
     0,
     0,
+    0,
+    1,
+    1,
+    0,
+    1,
     1,
     0,
     0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
     2,
     0
    ],
    "articles": [
     {
-     "id": "67d5912244b079d8",
-     "title": "「コメダ和喫茶 おかげ庵・おむすび米屋の太郎 栄オアシス21店」の注目ポイント",
-     "link": "https://nagoyato.com/posts/21920",
-     "source": "ナゴヤトコトン",
-     "image": "https://nagoyato.com/wp-content/uploads/2026/12/img_658473_2.png"
+     "id": "bff1fddffd93bb4c",
+     "title": "【七輪焼肉 安安】大阪・東海店舗限定 12月21日より「年末年始大感謝セール」を開催！人気焼肉メニューやドリンクが期間限定でお得に",
+     "link": "http://www.excite.co.jp/news/article/Prtimes_2026-12-18-178899-36/",
+     "source": "Excite エキサイト",
+     "image": null
     },
     {
-     "id": "e6dfc34a4bdddcca",
-     "title": "「コメダ和喫茶 おかげ庵」が2027年3月 名古屋栄オアシス21に出店 ...",
-     "link": "https://newscast.jp/smart/news/6442702",
-     "source": "NEWSCAST",
-     "image": "https://www.atpress.ne.jp/attachments/xMTVYe12OSJ0zZ1W7mXa.jpg"
+     "id": "f92da2a7ca71d43e",
+     "title": "こだわりの飛騨牛や松阪牛が味わえる！東海に来たら絶対に行きたい焼肉店3選",
+     "link": "https://www.walkerplus.com/article/202391/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/202391/1238594_615.jpg"
+    },
+    {
+     "id": "b66351c8198f5dbb",
+     "title": "【名古屋・金山】渋谷でも話題の「大衆焼肉しんすけ」が東海初出店！日本一に輝いた和牛が今だけ299円!!〈12月18日OPEN〉",
+     "link": "https://www.atpress.ne.jp/news/5616203",
+     "source": "アットプレス",
+     "image": "https://www.atpress.ne.jp/attachments/WNozq2oYw5cox6GUHHlm.jpg"
     }
    ]
   }
