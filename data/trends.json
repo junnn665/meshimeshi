@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:38:40+00:00",
+ "updated": "2026-12-18T21:50:51+00:00",
  "days": [
   "2026-12-06",
   "2026-12-07",
@@ -71,13 +71,13 @@
    "q": "コメダ",
    "kind": "chain",
    "recent": 3,
-   "base_per_day": 0.18,
-   "ratio": 2.26,
+   "base_per_day": 0.09,
+   "ratio": 2.75,
    "new": false,
    "daily": [
     0,
     0,
-    1,
+    0,
     0,
     0,
     1,
@@ -111,6 +111,54 @@
      "link": "https://newscast.jp/smart/news/6442702",
      "source": "NEWSCAST",
      "image": "https://www.atpress.ne.jp/attachments/xMTVYe12OSJ0zZ1W7mXa.jpg"
+    }
+   ]
+  },
+  {
+   "label": "焼肉",
+   "q": "焼肉",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.36,
+   "ratio": 2.63,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    3,
+    1
+   ],
+   "articles": [
+    {
+     "id": "56af10f8aaaa8ae0",
+     "title": "【黒毛和牛焼肉 凱旋門】松阪牛のわずか数％しか存在しない“最高峰の幻”「特産松阪牛」を総料理長が現地で2頭競り落とし！凱旋門全6店舗にて「特産松阪牛フェア」を12月12日より開催",
+     "link": "https://prtimes.jp/main/html/rd/p/000000007.000126403.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/126403/7/126403-7-7cf21da0d111617587a33242fa293b0c-3128x1637.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "38a2691b8dfa4795",
+     "title": "七輪焼肉 安安が大阪・東海で年末年始セール、牛タン塩など値引き",
+     "link": "https://news.toremaga.com/gourmet/restaurant/4419161.html",
+     "source": "とれまがニュース",
+     "image": "https://news.toremaga.com/gourmet/restaurant/4419161.html/opengraph-image/"
+    },
+    {
+     "id": "bff1fddffd93bb4c",
+     "title": "【七輪焼肉 安安】大阪・東海店舗限定 12月21日より「年末年始大感謝セール」を開催！人気焼肉メニューやドリンクが期間限定でお得に",
+     "link": "http://www.excite.co.jp/news/article/Prtimes_2026-12-18-178899-36/",
+     "source": "Excite エキサイト",
+     "image": null
     }
    ]
   },
@@ -152,54 +200,6 @@
      "link": "https://topics.smt.docomo.ne.jp/article/wasabee/region/wasabee-20261217-20905763",
      "source": "ｄメニューニュース",
      "image": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png"
-    }
-   ]
-  },
-  {
-   "label": "焼肉",
-   "q": "焼肉",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.36,
-   "ratio": 1.67,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0,
-    1,
-    2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "bff1fddffd93bb4c",
-     "title": "【七輪焼肉 安安】大阪・東海店舗限定 12月21日より「年末年始大感謝セール」を開催！人気焼肉メニューやドリンクが期間限定でお得に",
-     "link": "http://www.excite.co.jp/news/article/Prtimes_2026-12-18-178899-36/",
-     "source": "Excite エキサイト",
-     "image": null
-    },
-    {
-     "id": "f92da2a7ca71d43e",
-     "title": "こだわりの飛騨牛や松阪牛が味わえる！東海に来たら絶対に行きたい焼肉店3選",
-     "link": "https://www.walkerplus.com/article/202391/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/202391/1238594_615.jpg"
-    },
-    {
-     "id": "b66351c8198f5dbb",
-     "title": "【名古屋・金山】渋谷でも話題の「大衆焼肉しんすけ」が東海初出店！日本一に輝いた和牛が今だけ299円!!〈12月18日OPEN〉",
-     "link": "https://www.atpress.ne.jp/news/5616203",
-     "source": "アットプレス",
-     "image": "https://www.atpress.ne.jp/attachments/WNozq2oYw5cox6GUHHlm.jpg"
     }
    ]
   }
