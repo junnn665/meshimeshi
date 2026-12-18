@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:05:39+00:00",
+ "updated": "2026-12-18T11:08:13+00:00",
  "days": [
   "2026-12-05",
   "2026-12-06",
@@ -22,9 +22,9 @@
    "label": "ひつまぶし・うなぎ",
    "q": "ひつまぶし",
    "kind": "dish",
-   "recent": 2,
+   "recent": 5,
    "base_per_day": 0.0,
-   "ratio": 2.5,
+   "ratio": 5.5,
    "new": true,
    "daily": [
     0,
@@ -39,23 +39,112 @@
     0,
     0,
     0,
-    2,
-    0
+    3,
+    2
    ],
    "articles": [
+    {
+     "id": "dca64b47593637ac",
+     "title": "うなぎのしゃぶしゃぶ！？味噌煮込みラーメンも…意外な ...",
+     "link": "https://news.yahoo.co.jp/articles/cdc4a273715ec133534483b7fa0605cb80c8003c",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90000001-cbc-000-1-view.jpg?exp=10800"
+    },
+    {
+     "id": "4381792982225fa7",
+     "title": "マジか!?「うなぎ食べ放題」が東京・大阪・愛知で！ 70分制、自分で炭火焼き",
+     "link": "https://www.msn.com/ja-jp/news/other/%E3%83%9E%E3%82%B8%E3%81%8B-%E3%81%86%E3%81%AA%E3%81%8E%E9%A3%9F%E3%81%B9%E6%94%BE%E9%A1%8C-%E3%81%8C%E6%9D%B1%E4%BA%AC-%E5%A4%A7%E9%98%AA-%E6%84%9B%E7%9F%A5%E3%81%A7-70%E5%88%86%E5%88%B6-%E8%87%AA%E5%88%86%E3%81%A7%E7%82%AD%E7%81%AB%E7%84%BC%E3%81%8D/ar-AA2jQ75c",
+     "source": "アスキー on MSN",
+     "image": "http://www.bing.com/th?id=ONUT.-vU5epb3AWCOqerkkH5UxQ&pid=News"
+    },
     {
      "id": "195835356168ddcd",
      "title": "「うなぎ食べ放題 万福屋」が大阪/東京/愛知の5会場に期間限定オープン！ 炭火で焼くうなぎを70分食べ放題（グルメ Watch）",
      "link": "https://news.yahoo.co.jp/articles/8682ce378588ea0598ffce3aea46108bcd0b0b42",
      "source": "Yahoo!ニュース",
      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000017-impgrw-000-1-view.jpg?exp=10800"
+    }
+   ]
+  },
+  {
+   "label": "さつまいも",
+   "q": "さつまいも",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "articles": [
+    {
+     "id": "98b38195deb80b10",
+     "title": "今週新発売のコンビニホットスナックまとめ！『からあげクン バジル＆ガーリック味』、『２６ ムーチーまん 紅芋』など",
+     "link": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121801/",
+     "source": "もぐナビ",
+     "image": null
     },
     {
-     "id": "774f439698226532",
-     "title": "「うなぎ食べ放題 万福屋」が再びオープン！/昨年は最大3時間待ちも/今年は大阪府、東京都、愛知県の全 5 会場へ期間限定出店！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000085.000113937.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/113937/85/113937-85-8c47d6eec5680c0cead986c48539418a-742x388.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+     "id": "d17f7574db99dc72",
+     "title": "12月26日から5日間！NEOPASA浜松の上りは「肉」、下りは「芋」 入場無料のグルメイベント開催",
+     "link": "https://topics.smt.docomo.ne.jp/article/wasabee/region/wasabee-20261217-20905763",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png"
+    }
+   ]
+  },
+  {
+   "label": "コメダ",
+   "q": "コメダ",
+   "kind": "chain",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "67d5912244b079d8",
+     "title": "「コメダ和喫茶 おかげ庵・おむすび米屋の太郎 栄オアシス21店」の注目ポイント",
+     "link": "https://nagoyato.com/posts/21920",
+     "source": "ナゴヤトコトン",
+     "image": "https://nagoyato.com/wp-content/uploads/2026/12/img_658473_2.png"
+    },
+    {
+     "id": "e6dfc34a4bdddcca",
+     "title": "「コメダ和喫茶 おかげ庵」が2027年3月 名古屋栄オアシス21に出店 ...",
+     "link": "https://newscast.jp/smart/news/6442702",
+     "source": "NEWSCAST",
+     "image": "https://www.atpress.ne.jp/attachments/xMTVYe12OSJ0zZ1W7mXa.jpg"
     }
    ]
   }
