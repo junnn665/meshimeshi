@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:30:37+09:00",
+ "updated": "2026-12-18T14:01:29+09:00",
  "items": [
   {
    "id": "98b38195deb80b10",
@@ -37,6 +37,22 @@
    "start": "2026-12-19",
    "end": "2026-12-20",
    "group": "f4511d71f03a"
+  },
+  {
+   "id": "b66351c8198f5dbb",
+   "title": "【名古屋・金山】渋谷でも話題の「大衆焼肉しんすけ」が東海初出 ...",
+   "link": "https://www.atpress.ne.jp/news/5616203",
+   "source": "アットプレス",
+   "image": "https://www.atpress.ne.jp/attachments/WNozq2oYw5cox6GUHHlm.jpg",
+   "category": "wadai",
+   "area": "名古屋",
+   "published": "2026-12-17T23:07:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-18T14:01:29+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
   },
   {
    "id": "0e6d35e0a29a0957",
@@ -6266,6 +6282,24 @@
    "shop_name": null
   },
   {
+   "id": "6cce7a214d3841cb",
+   "title": "和歌山南部の魅力、物産展で 名古屋で12日から…梅酒など60種集結",
+   "link": "https://www.yomiuri.co.jp/local/chubu/news/20261208-GYTNT00018/",
+   "source": "読売新聞オンライン",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261208-GYTNI00020-1.jpg?type=ogp",
+   "category": "event",
+   "area": "名古屋",
+   "published": "2026-12-08T10:40:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-18T14:01:29+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null,
+   "place": "indoor",
+   "group": "acf6e060353d"
+  },
+  {
    "id": "36093d1b06293d07",
    "title": "和歌山南部の魅力、物産展で 名古屋で１２日から…梅酒など６０種集結 ：地域ニュース",
    "link": "https://www.yomiuri.co.jp/local/chubu/news/20261208-GYTNT00018/",
@@ -6503,6 +6537,22 @@
    "image_checked": true,
    "image_v4": true,
    "shop": false,
+   "shop_name": null
+  },
+  {
+   "id": "6b1e0304d66ca6d7",
+   "title": "名古屋のレンガ亭でほっとするモーニング",
+   "link": "https://note.com/oishii_ni_ho_n/n/n00bbd96778e8",
+   "source": "note",
+   "image": "https://assets.st-note.com/production/uploads/images/346110805/rectangle_large_type_2_82b87c5ab7062aed5041357ac49248bf.jpg?fit=bounds&quality=85&width=1280",
+   "category": "yasuuma",
+   "area": "名古屋",
+   "published": "2026-12-07T10:25:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-18T14:01:29+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": true,
    "shop_name": null
   }
  ]
