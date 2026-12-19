@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-20T03:14:06+09:00",
+ "updated": "2026-12-20T06:59:02+09:00",
  "items": [
+  {
+   "id": "22d080cfb199992e",
+   "title": "「街中華 敦煌食堂」11月21日、宇部市にオープン/敦煌と長崎ちゃんめんベースの新ブランド店",
+   "link": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114659",
+   "source": "山口新聞 電子版",
+   "image": null,
+   "category": "shinten",
+   "area": "東海",
+   "published": "2026-12-20T06:00:00+09:00",
+   "provider": "google",
+   "added": "2026-12-20T06:59:02+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
+  },
   {
    "id": "8042355e16442599",
    "title": "【名古屋・栄】クリスマスアフタヌーンティーと限定パフェが登場｜LOUANGE TOKYO Le Chateau、「AFTERNOON TEA “CHRISTMAS”」と清水パフェ第4弾を提供開始",
@@ -2332,6 +2349,23 @@
    "shop_name": null
   },
   {
+   "id": "f5b8027a42a29e30",
+   "title": "「シンフォニー豊田ビル」に浜松餃子の元祖『石松餃子』が12月21日（月）オープン",
+   "link": "https://prtimes.com/main/html/rd/p/000000083.000043358.html",
+   "source": "PR TIMES",
+   "image": "https://prcdn.freetls.fastly.net/release_image/43358/83/43358-83-18ede9282bd0505769c126c72638562c-889x867.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "category": "shinten",
+   "area": "愛知",
+   "published": "2026-12-15T11:00:02+09:00",
+   "provider": "google",
+   "added": "2026-12-20T06:59:02+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": true,
+   "shop_name": "シンフォニー豊田ビル"
+  },
+  {
    "id": "399b5503aa4a495d",
    "title": "資さんうどんの年越しそばが10％割引！予約で2人前1,000円から、新作ごぼ天3本そばも",
    "link": "https://report.iko-yo.net/articles/36429",
@@ -2638,6 +2672,22 @@
    "image_checked": true,
    "image_v4": true,
    "shop": true,
+   "shop_name": null
+  },
+  {
+   "id": "a8580afd212a9a7f",
+   "title": "「十割そば 二代目長助 岩倉店」2026年12月18日（金）グランド ...",
+   "link": "https://www.jiji.com/jc/article?k=000000501.000031654&g=prt",
+   "source": "時事ドットコム",
+   "image": "https://prcdn.freetls.fastly.net/release_image/31654/501/31654-501-7d2f722c0b7caa1dc0d00301d9acf0fd-512x717.png",
+   "category": "shinten",
+   "area": "東海",
+   "published": "2026-12-15T01:00:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-20T06:59:02+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
    "shop_name": null
   },
   {
@@ -6517,57 +6567,6 @@
    "image_v4": true,
    "shop": false,
    "shop_name": null
-  },
-  {
-   "id": "607200a832b21e75",
-   "title": "ジャンクガレッジ、「シュクメルリラーメン」を12/16より販売！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000115.000087198.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/87198/115/87198-115-3f1159ce85f02d7b28cba6b618f1eece-724x1028.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "category": "chain",
-   "area": "東海",
-   "published": "2026-12-09T11:00:03+09:00",
-   "provider": "google",
-   "added": "2026-12-10T01:22:45+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": false,
-   "shop_name": null
-  },
-  {
-   "id": "a188d4b7b9c1ad5e",
-   "title": "作中メニューが登場！ミュージアム形式の「スター・ウォーズ」OH MY CAFEが名古屋にオープン",
-   "link": "https://www.walkerplus.com/article/218989/",
-   "source": "ウォーカープラス",
-   "image": "https://news.walkerplus.com/article/218989/1369755_615.jpg",
-   "category": "shinten",
-   "area": "名古屋",
-   "published": "2026-12-09T10:54:03+09:00",
-   "provider": "google",
-   "added": "2026-12-10T15:44:12+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": true,
-   "shop_name": "スター・ウォーズ"
-  },
-  {
-   "id": "e5c1e945eb68b6fe",
-   "title": "あさくま／愛知県に「ステーキのあさくま 瑞穂スタジアム店」27年春オープン",
-   "link": "https://www.ryutsuu.biz/store/s120972.html",
-   "source": "流通ニュース",
-   "image": "https://www.ryutsuu.biz/main/images/2026/12/20261209asakuma1-e1796719886549.webp",
-   "category": "shinten",
-   "area": "愛知",
-   "published": "2026-12-09T10:15:00+09:00",
-   "provider": "google",
-   "added": "2026-12-09T11:28:04+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": true,
-   "shop_name": "ステーキのあさくま 瑞穂スタジアム店"
   }
  ]
 }
