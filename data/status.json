@@ -1,15 +1,13 @@
 {
- "updated": "2026-12-19T22:59:54+09:00",
- "items": 382,
- "with_image": 352,
- "google_decode_ok": 25,
+ "updated": "2026-12-20T03:14:06+09:00",
+ "items": 384,
+ "with_image": 354,
+ "google_decode_ok": 23,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
-  "thetv.jp: og:image なし (45495 文字)",
-  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
+  "thetv.jp: og:image なし (45561 文字)",
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
-  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden"
+  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
