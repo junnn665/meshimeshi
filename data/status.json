@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-19T16:43:31+09:00",
- "items": 379,
- "with_image": 351,
- "google_decode_ok": 29,
+ "updated": "2026-12-19T22:59:54+09:00",
+ "items": 382,
+ "with_image": 352,
+ "google_decode_ok": 25,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "thetv.jp: og:image なし (45600 文字)",
-  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.hotpepper.jp: og:image なし (71747 文字)",
-  "www.hotpepper.jp: og:image なし (70810 文字)",
+  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
+  "thetv.jp: og:image なし (45495 文字)",
+  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
-  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
+  "tetsudo-ch.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }

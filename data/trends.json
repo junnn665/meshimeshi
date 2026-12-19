@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:43:57+00:00",
+ "updated": "2026-12-19T14:00:21+00:00",
  "days": [
   "2026-12-06",
   "2026-12-07",
@@ -22,9 +22,9 @@
    "label": "ひつまぶし・うなぎ",
    "q": "ひつまぶし",
    "kind": "dish",
-   "recent": 5,
+   "recent": 6,
    "base_per_day": 0.0,
-   "ratio": 5.5,
+   "ratio": 6.5,
    "new": true,
    "daily": [
     0,
@@ -39,10 +39,17 @@
     0,
     0,
     3,
-    2,
+    3,
     0
    ],
    "articles": [
+    {
+     "id": "6e04af14c5958e33",
+     "title": "大阪府、東京都、愛知県の全 5 会場へ期間限定出店！「うなぎ食べ放題 万福屋」がオープン (2026年12月18日掲載)",
+     "link": "https://news.livedoor.com/topics/detail/33098320/",
+     "source": "ライブドアニュース",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/8/d8345_223_fb0b03fcdcb255414e1a5db28d1fa5c7.png"
+    },
     {
      "id": "dca64b47593637ac",
      "title": "うなぎのしゃぶしゃぶ！？味噌煮込みラーメンも…意外な ...",
@@ -56,13 +63,6 @@
      "link": "https://www.msn.com/ja-jp/news/other/%E3%83%9E%E3%82%B8%E3%81%8B-%E3%81%86%E3%81%AA%E3%81%8E%E9%A3%9F%E3%81%B9%E6%94%BE%E9%A1%8C-%E3%81%8C%E6%9D%B1%E4%BA%AC-%E5%A4%A7%E9%98%AA-%E6%84%9B%E7%9F%A5%E3%81%A7-70%E5%88%86%E5%88%B6-%E8%87%AA%E5%88%86%E3%81%A7%E7%82%AD%E7%81%AB%E7%84%BC%E3%81%8D/ar-AA2jQ75c",
      "source": "アスキー on MSN",
      "image": "http://www.bing.com/th?id=ONUT.-vU5epb3AWCOqerkkH5UxQ&pid=News"
-    },
-    {
-     "id": "195835356168ddcd",
-     "title": "「うなぎ食べ放題 万福屋」が大阪/東京/愛知の5会場に期間限定オープン！ 炭火で焼くうなぎを70分食べ放題（グルメ Watch）",
-     "link": "https://news.yahoo.co.jp/articles/8682ce378588ea0598ffce3aea46108bcd0b0b42",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000017-impgrw-000-1-view.jpg?exp=10800"
     }
    ]
   },
