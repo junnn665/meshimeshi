@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-20T11:58:17+00:00",
+ "updated": "2026-12-20T17:10:13+00:00",
  "days": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
@@ -14,146 +13,9 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "recent_days": 3,
- "items": [
-  {
-   "label": "ひつまぶし・うなぎ",
-   "q": "ひつまぶし",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.27,
-   "ratio": 3.02,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    3,
-    1,
-    1
-   ],
-   "articles": [
-    {
-     "id": "0dcf3ebf42fcb6b8",
-     "title": "【楽天トラベル ブラックフライデー】朝食がおいしい名古屋のホテル5選！ひつまぶしや味噌カツ、きしめんなど名古屋めしが朝から味わえる",
-     "link": "https://www.walkerplus.com/article/1459333/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/1459333/19244669_615.jpg"
-    },
-    {
-     "id": "f903c1dd8842edfd",
-     "title": "炭火鰻と特選和牛ふじさん 半田口店(半田市/居酒屋)＜ネット予約可",
-     "link": "https://www.hotpepper.jp/strJ004724182/?vos=nhppalsa000016",
-     "source": "ホットペッパーグルメ",
-     "image": "https://imgfp.hotp.jp/IMGH/18/77/P047511877/P047511877_480.jpg"
-    },
-    {
-     "id": "6e04af14c5958e33",
-     "title": "大阪府、東京都、愛知県の全 5 会場へ期間限定出店！「うなぎ食べ放題 万福屋」がオープン (2026年12月18日掲載)",
-     "link": "https://news.livedoor.com/topics/detail/33098320/",
-     "source": "ライブドアニュース",
-     "image": "https://image.news.livedoor.com/newsimage/stf/d/8/d8345_223_fb0b03fcdcb255414e1a5db28d1fa5c7.png"
-    }
-   ]
-  },
-  {
-   "label": "焼肉",
-   "q": "焼肉",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.45,
-   "ratio": 2.33,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0,
-    1,
-    3,
-    2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "99f2f21d5683b39a",
-     "title": "「焼肉焼いて」とおねだり! 2度美味しいメイド居酒屋",
-     "link": "https://www.walkerplus.com/article/2953/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/2953/7017_615.jpg"
-    },
-    {
-     "id": "56af10f8aaaa8ae0",
-     "title": "【黒毛和牛焼肉 凱旋門】松阪牛のわずか数％しか存在しない“最高峰の幻”「特産松阪牛」を総料理長が現地で2頭競り落とし！凱旋門全6店舗にて「特産松阪牛フェア」を12月12日より開催",
-     "link": "https://prtimes.jp/main/html/rd/p/000000007.000126403.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/126403/7/126403-7-7cf21da0d111617587a33242fa293b0c-3128x1637.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "38a2691b8dfa4795",
-     "title": "七輪焼肉 安安が大阪・東海で年末年始セール、牛タン塩など値引き",
-     "link": "https://news.toremaga.com/gourmet/restaurant/4419161.html",
-     "source": "とれまがニュース",
-     "image": "https://news.toremaga.com/gourmet/restaurant/4419161.html/opengraph-image/"
-    }
-   ]
-  },
-  {
-   "label": "さつまいも",
-   "q": "さつまいも",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.09,
-   "ratio": 1.96,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "15b681a0135bad87",
-     "title": "第2回芋フェス！IN愛・地球博記念公園｜全国の焼き芋店と芋スイーツ店が集う入場無料の2日間",
-     "link": "https://dtimes.jp/post-1512153/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-c648965079aebaeaae4a2726479e70eb-20261219-b73333.jpg"
-    },
-    {
-     "id": "98b38195deb80b10",
-     "title": "今週新発売のコンビニホットスナックまとめ！『からあげクン バジル＆ガーリック味』、『２６ ムーチーまん 紅芋』など",
-     "link": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121801/",
-     "source": "もぐナビ",
-     "image": null
-    }
-   ]
-  }
- ]
+ "items": []
 }
