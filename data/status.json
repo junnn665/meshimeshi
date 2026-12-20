@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T06:59:02+09:00",
- "items": 384,
- "with_image": 353,
- "google_decode_ok": 17,
+ "updated": "2026-12-20T09:43:57+09:00",
+ "items": 382,
+ "with_image": 351,
+ "google_decode_ok": 24,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "yama.minato-yamaguchi.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "thetv.jp: og:image なし (45506 文字)",
+  "thetv.jp: og:image なし (45501 文字)",
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
-  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
+  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden",
+  "koto.goguynet.jp: TimeoutError: The read operation timed out"
  ]
 }
