@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:09:44+09:00",
+ "updated": "2026-12-21T06:26:04+09:00",
  "items": [
   {
    "id": "0dcf3ebf42fcb6b8",
@@ -34,6 +34,23 @@
    "image_v4": true,
    "shop": true,
    "shop_name": "半妖の夜叉姫カフェ"
+  },
+  {
+   "id": "05678916615461a0",
+   "title": "この夏おすすめ 名古屋で食べる最新かき氷4選！トロピカル＆アートな盛り付けにうっとり(1/2)",
+   "link": "https://www.walkerplus.com/article/1144031/",
+   "source": "ウォーカープラス",
+   "image": "https://news.walkerplus.com/article/1144031/11912508_615.jpg",
+   "category": "wadai",
+   "area": "名古屋",
+   "published": "2026-12-20T15:32:50+09:00",
+   "provider": "google",
+   "added": "2026-12-21T06:26:04+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
   },
   {
    "id": "948da985379be6cd",
@@ -477,7 +494,7 @@
   },
   {
    "id": "c01b1ac091fec464",
-   "title": "コーヒー代だけでパンが無料？外国人が驚いた「日本のモーニング」という奇跡の文化（マッシ） - エキスパート",
+   "title": "コーヒー代だけでパンが無料？外国人が驚いた「日本のモーニング」という奇跡の文化（マッシ）のコメント一覧",
    "link": "https://news.yahoo.co.jp/expert/articles/fa2d8e566665b1947041e1c3c17aba322be69570",
    "source": "Yahoo!ニュース",
    "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/masshi/02790779/title-1797640462168.jpeg?exp=10800",
@@ -2037,6 +2054,23 @@
    "published": "2026-12-16T15:00:04+09:00",
    "provider": "google",
    "added": "2026-12-16T16:57:39+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
+  },
+  {
+   "id": "8289b1a465ff05be",
+   "title": "【開催レポート】三省堂書店名古屋本店で『読まないひと書店』開催！ティモンディ前田さんのトークショーや体験コンテンツで大盛り上がり",
+   "link": "https://article.auone.jp/2c69319b-626c-4144-b4bb-1c581b02894b",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/16/https___news_jp_i_1505809518352253813_w1024.webp",
+   "category": "deka",
+   "area": "名古屋",
+   "published": "2026-12-16T14:49:25+09:00",
+   "provider": "google",
+   "added": "2026-12-21T06:26:04+09:00",
    "decode_v2": true,
    "image_checked": true,
    "image_v4": true,
@@ -6560,22 +6594,6 @@
    "shop_name": null,
    "place": "indoor",
    "group": "acf6e060353d"
-  },
-  {
-   "id": "3dcefd35059df74c",
-   "title": "淡路島東海岸に誕生したフード＆ショッピングモールwaSTEP AWAJISHIMA ...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000292.000040849.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/40849/292/40849-292-bef71f4f637769a4e57844fc86b64d11-1150x1419.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "category": "chain",
-   "area": "東海",
-   "published": "2026-12-08T01:00:00+09:00",
-   "provider": "bing",
-   "added": "2026-12-21T02:09:44+09:00",
-   "image_checked": true,
-   "image_v4": true,
-   "shop": false,
-   "shop_name": null
   }
  ]
 }

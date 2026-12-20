@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-21T02:09:44+09:00",
- "items": 384,
- "with_image": 355,
+ "updated": "2026-12-21T06:26:04+09:00",
+ "items": 385,
+ "with_image": 356,
  "google_decode_ok": 16,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden"
+  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
+  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
