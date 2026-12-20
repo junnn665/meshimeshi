@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:04:09+00:00",
+ "updated": "2026-12-20T11:58:17+00:00",
  "days": [
   "2026-12-07",
   "2026-12-08",
@@ -22,9 +22,9 @@
    "label": "ひつまぶし・うなぎ",
    "q": "ひつまぶし",
    "kind": "dish",
-   "recent": 4,
+   "recent": 5,
    "base_per_day": 0.27,
-   "ratio": 2.48,
+   "ratio": 3.02,
    "new": false,
    "daily": [
     0,
@@ -40,9 +40,16 @@
     3,
     3,
     1,
-    0
+    1
    ],
    "articles": [
+    {
+     "id": "0dcf3ebf42fcb6b8",
+     "title": "【楽天トラベル ブラックフライデー】朝食がおいしい名古屋のホテル5選！ひつまぶしや味噌カツ、きしめんなど名古屋めしが朝から味わえる",
+     "link": "https://www.walkerplus.com/article/1459333/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1459333/19244669_615.jpg"
+    },
     {
      "id": "f903c1dd8842edfd",
      "title": "炭火鰻と特選和牛ふじさん 半田口店(半田市/居酒屋)＜ネット予約可",
@@ -56,13 +63,6 @@
      "link": "https://news.livedoor.com/topics/detail/33098320/",
      "source": "ライブドアニュース",
      "image": "https://image.news.livedoor.com/newsimage/stf/d/8/d8345_223_fb0b03fcdcb255414e1a5db28d1fa5c7.png"
-    },
-    {
-     "id": "dca64b47593637ac",
-     "title": "うなぎのしゃぶしゃぶ！？味噌煮込みラーメンも…意外な ...",
-     "link": "https://news.yahoo.co.jp/articles/cdc4a273715ec133534483b7fa0605cb80c8003c",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90000001-cbc-000-1-view.jpg?exp=10800"
     }
    ]
   },
