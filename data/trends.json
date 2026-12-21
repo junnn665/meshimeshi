@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:26:30+00:00",
+ "updated": "2026-12-21T01:05:50+00:00",
  "days": [
   "2026-12-08",
   "2026-12-09",
@@ -17,5 +17,47 @@
   "2026-12-21"
  ],
  "recent_days": 3,
- "items": []
+ "items": [
+  {
+   "label": "ドーナツ",
+   "q": "ドーナツ",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "articles": [
+    {
+     "id": "9e2b8d5e0dfca10e",
+     "title": "札幌で誕生した生ドーナツの人気店「MILK DO dore iku？」が名古屋にオープン！新感覚ドーナツを味わおう",
+     "link": "https://www.walkerplus.com/article/1202048/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1202048/13161990_615.jpg"
+    },
+    {
+     "id": "cfbc4eae76a66d24",
+     "title": "【12月22日〜発売】セブン-イレブン 新商品パンまとめ「ティラミスクリームデニッシュ」「ふんわりドーナツ いちご＆ホイップサンド」など",
+     "link": "https://topics.smt.docomo.ne.jp/amp/article/entabe/trend/entabe-62609",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/entabe/m_entabe-62609.jpg"
+    }
+   ]
+  }
+ ]
 }

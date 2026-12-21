@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-21T06:26:04+09:00",
- "items": 385,
- "with_image": 356,
- "google_decode_ok": 16,
+ "updated": "2026-12-21T10:05:22+09:00",
+ "items": 383,
+ "with_image": 354,
+ "google_decode_ok": 20,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
   "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
   "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
