@@ -1,17 +1,9 @@
 {
- "updated": "2026-12-21T16:09:01+09:00",
- "items": 384,
- "with_image": 351,
- "google_decode_ok": 30,
+ "updated": "2026-12-22T02:49:19+09:00",
+ "items": 387,
+ "with_image": 354,
+ "google_decode_ok": 0,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": [
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
-  "mediadogs.jp: HTTPError: HTTP Error 403: Forbidden"
- ]
+ "image_failures": []
 }

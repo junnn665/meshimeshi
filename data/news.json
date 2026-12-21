@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:09:01+09:00",
+ "updated": "2026-12-22T02:49:19+09:00",
  "items": [
   {
    "id": "90196b0223dac20c",
@@ -64,6 +64,22 @@
    "provider": "google",
    "added": "2026-12-21T16:09:01+09:00",
    "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
+  },
+  {
+   "id": "414b5f2a258e74ec",
+   "title": "金粉入りの宝船丼に3段のしらす城も！新東名・駿河湾沼津SAで年末 ...",
+   "link": "https://news.yahoo.co.jp/articles/ea6153a67f6a807dc06e8a9368e61cf1b1225b0a",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90040546-sut-000-1-view.jpg?exp=10800",
+   "category": "chain",
+   "area": "静岡",
+   "published": "2026-12-21T13:00:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-22T02:49:19+09:00",
    "image_checked": true,
    "image_v4": true,
    "shop": false,
@@ -6580,6 +6596,44 @@
    "image_v4": true,
    "shop": false,
    "shop_name": null
+  },
+  {
+   "id": "8f564e823e8ada80",
+   "title": "名古屋駅・JRゲートタワーにてクリスマスミニマルシェ開催中！7 ...",
+   "link": "https://news.ameba.jp/entry/20261209-65242086/",
+   "source": "アメーバニュース",
+   "image": "https://image.ext-news.ameba.jp/59fa8439/NmU0Y2Q0MzYtYWMyYi00MDI0LWFiMmUtMTk4ZmE0Y2Q0MGUw",
+   "category": "event",
+   "area": "名古屋",
+   "published": "2026-12-09T01:01:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-22T02:49:19+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null,
+   "venue": "名古屋駅",
+   "lat": 35.17298,
+   "lng": 136.88165,
+   "group": "22c3479926d5"
+  },
+  {
+   "id": "6cce7a214d3841cb",
+   "title": "和歌山南部の魅力、物産展で 名古屋で12日から…梅酒など60種集結",
+   "link": "https://www.yomiuri.co.jp/local/chubu/news/20261208-GYTNT00018/",
+   "source": "読売新聞オンライン",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261208-GYTNI00020-1.jpg?type=ogp",
+   "category": "event",
+   "area": "名古屋",
+   "published": "2026-12-08T10:40:00+09:00",
+   "provider": "bing",
+   "added": "2026-12-22T02:49:19+09:00",
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null,
+   "place": "indoor",
+   "group": "acf6e060353d"
   }
  ]
 }
