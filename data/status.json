@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-22T02:49:19+09:00",
- "items": 387,
- "with_image": 354,
- "google_decode_ok": 0,
+ "updated": "2026-12-22T09:22:41+09:00",
+ "items": 383,
+ "with_image": 349,
+ "google_decode_ok": 36,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": []
+ "image_failures": [
+  "mognavi.jp: HTTPError: HTTP Error 403: Forbidden",
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
+  "www.nagoyatv.com: og:image なし (42915 文字)",
+  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden",
+  "prtimes.jp: HTTPError: HTTP Error 404: Not Found"
+ ]
 }

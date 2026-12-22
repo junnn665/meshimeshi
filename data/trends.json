@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:53:30+00:00",
+ "updated": "2026-12-22T00:23:16+00:00",
  "days": [
   "2026-12-09",
   "2026-12-10",
@@ -19,12 +19,53 @@
  "recent_days": 3,
  "items": [
   {
+   "label": "ゲートフロント久屋大通",
+   "q": "ゲートフロント久屋大通",
+   "kind": "shop",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "9d2a38a284c595de",
+     "title": "名古屋・栄に新たな複合ビルが誕生 「ゲートフロント久屋大通」 「エアウィーヴ」や飲食店 1月15日から順次オープン アネックスビル跡地（CBCテレビ）",
+     "link": "https://news.yahoo.co.jp/articles/e17072225f159b67bbacefafb7e534ca89e49e3e",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-23172010-cbcv-000-2-thumb.jpg?exp=10800"
+    },
+    {
+     "id": "3d6c3202114e66ca",
+     "title": "名古屋・栄の新複合ビル「ゲートフロント久屋大通」アクタスの旗艦店や27年夏頃には飲食店も",
+     "link": "https://www.fashion-press.net/news/154945",
+     "source": "ファッションプレス",
+     "image": "https://www.fashion-press.net/img/news/154945/top.jpg?1797823402"
+    }
+   ]
+  },
+  {
    "label": "クレープ",
    "q": "クレープ",
    "kind": "dish",
-   "recent": 2,
+   "recent": 3,
    "base_per_day": 0.18,
-   "ratio": 1.62,
+   "ratio": 2.26,
    "new": false,
    "daily": [
     0,
@@ -39,10 +80,17 @@
     0,
     0,
     0,
-    2,
+    3,
     0
    ],
    "articles": [
+    {
+     "id": "4b1b4602d5e86b50",
+     "title": "【Buttery Cafe】いちご＆濃厚ピスタチオクリームの「いちごバタートースト」「いちごクレープ」など、期間限定いちごスイーツ新発売！",
+     "link": "https://prtimes.com/main/html/rd/p/000000085.000133073.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/133073/85/133073-85-4d6118d52c5f05c64eb7737f5a8406b6-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
     {
      "id": "90196b0223dac20c",
      "title": "ジェラート ピケ カフェ、干支「未（ひつじ）」にちなんだ「【PIQUE BEAR】ひつじクレープ」を期間限定発売",
@@ -56,6 +104,47 @@
      "link": "https://news.nicovideo.jp/watch/nw20156398?news_ref=watch_50_nw19996518",
      "source": "ニコニコニュース",
      "image": null
+    }
+   ]
+  },
+  {
+   "label": "ビール",
+   "q": "ビール",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "c96d09f1074487e0",
+     "title": "【七輪焼肉 安安】牛タン塩が110円引きの539円！生ビール275円・トントロ319円 12月21日から1月31日まで 大阪・東海の店舗限定",
+     "link": "https://entabe.jp/62693/anan-yakiniku-thanks-sale-december-2026",
+     "source": "えん食べ [グルメニュース]",
+     "image": "https://image.entabe.jp/upload/20261219/images/thumb_anan_20261219.jpg"
+    },
+    {
+     "id": "85490ec5eb967533",
+     "title": "沼津仲見世商店街でクラフトビールフェス、品評会で6銘柄を表彰",
+     "link": "https://news.dellows.jp/1765364/",
+     "source": "Dellows News",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1765364_1.jpg"
     }
    ]
   }
