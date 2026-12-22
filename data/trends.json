@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:23:16+00:00",
+ "updated": "2026-12-22T07:29:34+00:00",
  "days": [
   "2026-12-09",
   "2026-12-10",
@@ -60,6 +60,47 @@
    ]
   },
   {
+   "label": "きしめん",
+   "q": "きしめん",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "articles": [
+    {
+     "id": "4a7590462029b995",
+     "title": "近藤真彦、名古屋駅の新幹線ホームで“590円のきしめん”を絶賛⇨行列に並ぶ姿に「えー！」「後ろに並びたかった」",
+     "link": "https://www.huffingtonpost.jp/entry/story_jp_6b289139e4b0246dde093fbe",
+     "source": "ハフポスト",
+     "image": "https://img.huffingtonpost.com/asset/69db3c861800004bc8a15ac1.jpg?ops=1200_630"
+    },
+    {
+     "id": "0dcf3ebf42fcb6b8",
+     "title": "【楽天トラベル ブラックフライデー】朝食がおいしい名古屋のホテル5選！ひつまぶしや味噌カツ、きしめんなど名古屋めしが朝から味わえる",
+     "link": "https://www.walkerplus.com/article/1459333/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1459333/19244669_615.jpg"
+    }
+   ]
+  },
+  {
    "label": "クレープ",
    "q": "クレープ",
    "kind": "dish",
@@ -104,6 +145,95 @@
      "link": "https://news.nicovideo.jp/watch/nw20156398?news_ref=watch_50_nw19996518",
      "source": "ニコニコニュース",
      "image": null
+    }
+   ]
+  },
+  {
+   "label": "ステーキ",
+   "q": "ステーキ",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.64,
+   "ratio": 1.89,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    3,
+    2
+   ],
+   "articles": [
+    {
+     "id": "1a78e58ebe6e788a",
+     "title": "【ステーキガスト】ステーキガストで必ずもらえる！アプリで当たる！『すかいらーく年末宝くじ』開催 ～お会計500円（税込）ごとに宝くじ1枚プレゼント！1等10,000pt・3,000本～",
+     "link": "https://prtimes.jp/main/html/rd/p/000000854.000017486.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/17486/854/17486-854-bce2bdcc1368545e70177413dcc48d48-2880x1440.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "6dbce9be58adcbaa",
+     "title": "【ブロンコビリー】オーシャンビーフ・ぶどう牛・国産ヒレ 年末年始限定ステーキが12月25日（金）から3つの地域でそれぞれ登場",
+     "link": "https://www.agara.co.jp/article/729776",
+     "source": "AGARA 紀伊民報",
+     "image": "https://prtimes.jp/img/27084/248/resize/d27084-248-cbf8963b3b73e5fe0146-0.jpg"
+    },
+    {
+     "id": "70f4be1d58d355e5",
+     "title": "ブロンコビリー、年末年始限定でミスジやヒレステーキが味わえる！ 地域ごとに異なるステーキメニューを発売",
+     "link": "https://gourmet.watch.impress.co.jp/docs/news/2166765.html",
+     "source": "グルメ Watch",
+     "image": "https://gourmet.watch.impress.co.jp/img/grw/list/2166/765/00.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ドーナツ",
+   "q": "ドーナツ",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "articles": [
+    {
+     "id": "7b1fb87df5b632cb",
+     "title": "セブン-イレブン 三層仕立て ホイップデニッシュドーナツ（セブン-イレブン）コンビニオリジナル/コンビニドーナツの商品情報・クチコミ",
+     "link": "https://mognavi.jp/product/1424782",
+     "source": "もぐナビ",
+     "image": null
+    },
+    {
+     "id": "9e2b8d5e0dfca10e",
+     "title": "札幌で誕生した生ドーナツの人気店「MILK DO dore iku？」が名古屋にオープン！新感覚ドーナツを味わおう",
+     "link": "https://www.walkerplus.com/article/1202048/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1202048/13161990_615.jpg"
     }
    ]
   },
