@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-23T00:45:21+09:00",
+ "updated": "2026-12-23T06:22:43+09:00",
  "items": [
+  {
+   "id": "26102ca5566a9e10",
+   "title": "「町中華で飲ろうぜ」ファン交流イベント 愛知・三河で開催 【BS-TBS】",
+   "link": "https://theatertainment.jp/feed-allow-post/160008/",
+   "source": "シアターテイメントNEWS",
+   "image": "https://theatertainment.jp/wp-content/uploads/2026/12/main-83.jpg",
+   "category": "wadai",
+   "area": "愛知",
+   "published": "2026-12-22T23:09:01+09:00",
+   "provider": "google",
+   "added": "2026-12-23T06:22:43+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
+  },
   {
    "id": "cd1da6381bb76578",
    "title": "にしおマラソン過去最多9644人エントリー 前回より約1600人増 元モーニング娘。牧野さんも応援",
@@ -2131,6 +2148,23 @@
    "shop_name": null
   },
   {
+   "id": "b36bd6827a97bc78",
+   "title": "シナモロールのコラボ最新一覧｜開催中・開催予定のイベントとコラボカフェ",
+   "link": "https://charagoo.jp/cinnamon-news/",
+   "source": "キャラグー",
+   "image": "https://charagoo.jp/wp-content/uploads/2026/10/cinnamon-news-20261005.jpg",
+   "category": "conbini",
+   "area": "東海",
+   "published": "2026-12-18T08:09:25+09:00",
+   "provider": "google",
+   "added": "2026-12-23T06:22:43+09:00",
+   "decode_v2": true,
+   "image_checked": true,
+   "image_v4": true,
+   "shop": false,
+   "shop_name": null
+  },
+  {
    "id": "736228f35274585b",
    "title": "名古屋のソウルフード！「どて煮」専門店が東京・高円寺にオープン",
    "link": "https://www.walkerplus.com/article/85180/",
@@ -2370,7 +2404,7 @@
   },
   {
    "id": "0800f0ea7b294532",
-   "title": "RIZINを体感できる『らいじん酒場』が東京・名古屋で期間限定オープン！ 秋元強真や朝倉未来のコラボメニュー＆限定グッズ販売",
+   "title": "RIZINを体感できる『らいじん酒場』が東京・名古屋で期間限定オープン！ 秋元強真や朝倉未来のコラボメニュー＆限定グッズ販売（SPICE）",
    "link": "https://spice.eplus.jp/articles/351316",
    "source": "エンタメ特化型情報メディア スパイス",
    "image": null,
@@ -6573,74 +6607,6 @@
    "image_v4": true,
    "shop": false,
    "shop_name": null
-  },
-  {
-   "id": "5420770d82885136",
-   "title": "愛知・豊橋駅前の「くるまやラーメン」で辛ねぎみそ｜愛知県内唯一のくるまや、餃子は浜松スタイルでもやし付き",
-   "link": "https://www.gummaumaimono.info/entry/2026/12/10/235315",
-   "source": "ぐんぐるブログ",
-   "image": "https://cdn.image.st-hatena.com/image/scale/000171286de311649834a686957f55afb92ae1f5/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgumma_umaimono%2F20261210%2F20261210234612.jpg",
-   "category": "wadai",
-   "area": "愛知",
-   "published": "2026-12-10T23:53:15+09:00",
-   "provider": "google",
-   "added": "2026-12-11T08:57:27+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": true,
-   "shop_name": "くるまやラーメン"
-  },
-  {
-   "id": "9efcadfd60554cb8",
-   "title": "日頃のご愛顧に感謝を込めて、今年最後の「てんや Week!!」開催「てんやの上天丼弁当」を期間限定160円引きの600円で販売",
-   "link": "https://news.nicovideo.jp/watch/nw20112236",
-   "source": "ニコニコニュース",
-   "image": null,
-   "category": "chain",
-   "area": "東海",
-   "published": "2026-12-10T22:45:38+09:00",
-   "provider": "google",
-   "added": "2026-12-13T22:08:41+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": false,
-   "shop_name": null
-  },
-  {
-   "id": "13d781c1571046c2",
-   "title": "12/11オープン！名古屋で人気のお店が大阪へ。海老をふんだんに味わえる1杯を、飛び跳ねる美味しさ。",
-   "link": "https://news.yahoo.co.jp/expert/articles/491c6e070329682f894716cf3959846438036639",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/mentateinafuji/02785100/title-1796908088096.jpeg?exp=10800",
-   "category": "shinten",
-   "area": "名古屋",
-   "published": "2026-12-10T22:21:53+09:00",
-   "provider": "google",
-   "added": "2026-12-11T08:57:27+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": false,
-   "shop_name": null
-  },
-  {
-   "id": "e51b094cf1cd350a",
-   "title": "東海エリア初！『ちいかわベーカリー』が名古屋パルコに12月11日から限定オープン。整理券情報もご紹介",
-   "link": "https://jouhou.nagoya/chiikawa-bakery202612/",
-   "source": "名古屋情報通",
-   "image": "https://jouhou.nagoya/wp-content/uploads/2026/11/chiikawa-bakery-image001-600x337.jpg",
-   "category": "shinten",
-   "area": "名古屋",
-   "published": "2026-12-10T21:37:32+09:00",
-   "provider": "google",
-   "added": "2026-12-11T08:57:27+09:00",
-   "decode_v2": true,
-   "image_checked": true,
-   "image_v4": true,
-   "shop": true,
-   "shop_name": "ちいかわベーカリー"
   }
  ]
 }

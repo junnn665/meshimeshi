@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:45:49+00:00",
+ "updated": "2026-12-22T21:23:05+00:00",
  "days": [
   "2026-12-10",
   "2026-12-11",
@@ -104,6 +104,47 @@
      "link": "https://news.nicovideo.jp/watch/nw20156398?news_ref=watch_50_nw19996518",
      "source": "ニコニコニュース",
      "image": null
+    }
+   ]
+  },
+  {
+   "label": "中華",
+   "q": "町中華",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "26102ca5566a9e10",
+     "title": "「町中華で飲ろうぜ」ファン交流イベント 愛知・三河で開催 【BS-TBS】",
+     "link": "https://theatertainment.jp/feed-allow-post/160008/",
+     "source": "シアターテイメントNEWS",
+     "image": "https://theatertainment.jp/wp-content/uploads/2026/12/main-83.jpg"
+    },
+    {
+     "id": "638adc7e58f2724d",
+     "title": "【BS-TBS】「町中華で飲ろうぜ」ファン交流イベント 愛知・三河での開催が決定！",
+     "link": "https://prtimes.com/main/html/rd/p/000000390.000005544.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/5544/390/5544-390-e71b43df5655bd786d43c88a7952369a-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   },
