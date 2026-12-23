@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-23T17:42:01+09:00",
- "items": 385,
- "with_image": 355,
- "google_decode_ok": 31,
+ "updated": "2026-12-24T01:28:26+09:00",
+ "items": 384,
+ "with_image": 354,
+ "google_decode_ok": 25,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.scketto.com: og:image なし (397886 文字)",
-  "tver.jp: og:image なし (17656 文字)",
   "kurumefan.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
