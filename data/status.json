@@ -1,15 +1,13 @@
 {
- "updated": "2026-12-23T11:06:12+09:00",
- "items": 386,
- "with_image": 356,
- "google_decode_ok": 21,
+ "updated": "2026-12-23T17:42:01+09:00",
+ "items": 385,
+ "with_image": 355,
+ "google_decode_ok": 31,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "t.co: og:image なし (286 文字)",
-  "t.co: og:image なし (337 文字)",
-  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "www.tokyocitykeiba.com: HTTPError: HTTP Error 403: Forbidden"
+  "www.scketto.com: og:image なし (397886 文字)",
+  "tver.jp: og:image なし (17656 文字)",
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }

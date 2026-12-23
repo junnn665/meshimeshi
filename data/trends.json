@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:06:43+00:00",
+ "updated": "2026-12-23T08:42:30+00:00",
  "days": [
   "2026-12-10",
   "2026-12-11",
@@ -104,6 +104,47 @@
      "link": "https://news.nicovideo.jp/watch/nw20156398?news_ref=watch_50_nw19996518",
      "source": "ニコニコニュース",
      "image": null
+    }
+   ]
+  },
+  {
+   "label": "ハンバーガー",
+   "q": "ハンバーガー",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "articles": [
+    {
+     "id": "1cd3234f622522d1",
+     "title": "【静岡初出店】ハワイ生まれのグルメバーガー専門店『クア・アイナ』「御殿場プレミアム・アウトレット」に12月23日（水）オープン！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000953.000002646.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/2646/953/2646-953-4219a4a8231333f8687cf54b88809fa4-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "aab53430b791d465",
+     "title": "静岡・愛知で9日間に3店舗オープン 77店舗まで減ったハンバーガーチェーン 7年半で5倍超",
+     "link": "https://www.shizuoka-life.jp/post-16575/",
+     "source": "shizuoka-life",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/LineCamera_20261222_115027_420.jpeg"
     }
    ]
   },
