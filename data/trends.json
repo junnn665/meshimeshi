@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:28:59+00:00",
+ "updated": "2026-12-23T21:53:27+00:00",
  "days": [
   "2026-12-11",
   "2026-12-12",
@@ -18,6 +18,47 @@
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "사위식당（サウィ食堂）",
+   "q": "사위식당（サウィ食堂）",
+   "kind": "shop",
+   "recent": 2,
+   "base_per_day": 0.0,
+   "ratio": 2.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "27705d0299b3e593",
+     "title": "【情報】韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！",
+     "link": "https://korepo.com/archives/1745422",
+     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "image": "https://korepo.com/wp-content/uploads/2026/12/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480-1.jpg"
+    },
+    {
+     "id": "618618849827d4bc",
+     "title": "韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！（PR TIMES）",
+     "link": "https://www.jiji.com/jc/article?k=000000035.000144523&g=prt",
+     "source": "時事ドットコム",
+     "image": "https://prcdn.freetls.fastly.net/release_image/144523/35/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480.jpg"
+    }
+   ]
+  },
   {
    "label": "ハンバーガー",
    "q": "ハンバーガー",
@@ -97,6 +138,54 @@
      "link": "https://prtimes.com/main/html/rd/p/000000390.000005544.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/5544/390/5544-390-e71b43df5655bd786d43c88a7952369a-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "韓国グルメ",
+   "q": "韓国",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "articles": [
+    {
+     "id": "27705d0299b3e593",
+     "title": "【情報】韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！",
+     "link": "https://korepo.com/archives/1745422",
+     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+     "image": "https://korepo.com/wp-content/uploads/2026/12/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480-1.jpg"
+    },
+    {
+     "id": "618618849827d4bc",
+     "title": "韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！（PR TIMES）",
+     "link": "https://www.jiji.com/jc/article?k=000000035.000144523&g=prt",
+     "source": "時事ドットコム",
+     "image": "https://prcdn.freetls.fastly.net/release_image/144523/35/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480.jpg"
+    },
+    {
+     "id": "cc67ba816260a13a",
+     "title": "野菜詰め放題、韓国料理食べ放題、ゲームセンター遊び放題…東海3 ...",
+     "link": "https://news.yahoo.co.jp/articles/49faa14024f611aa8a5e50ecc99c8568048baa00",
+     "source": "Yahoo!ニュース",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015002-nbnv-000-1-view.jpg?exp=10800"
     }
    ]
   }
