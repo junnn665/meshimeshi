@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T06:53:00+09:00",
- "items": 381,
- "with_image": 353,
- "google_decode_ok": 27,
+ "updated": "2026-12-24T11:23:37+09:00",
+ "items": 384,
+ "with_image": 356,
+ "google_decode_ok": 26,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
   "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "thetv.jp: og:image なし (46703 文字)"
+  "thetv.jp: og:image なし (46758 文字)"
  ]
 }

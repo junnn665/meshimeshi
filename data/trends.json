@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:53:27+00:00",
+ "updated": "2026-12-24T02:24:02+00:00",
  "days": [
   "2026-12-11",
   "2026-12-12",
@@ -138,6 +138,54 @@
      "link": "https://prtimes.com/main/html/rd/p/000000390.000005544.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/5544/390/5544-390-e71b43df5655bd786d43c88a7952369a-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "餃子",
+   "q": "餃子",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.64,
+   "ratio": 1.89,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    3
+   ],
+   "articles": [
+    {
+     "id": "2a4360d22de162c3",
+     "title": "RIZIN公式の高たんぱく冷凍餃子、12月31日発売",
+     "link": "https://news.dellows.jp/1826581/",
+     "source": "news.dellows.jp",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1826581_1.jpg"
+    },
+    {
+     "id": "113c5c841629fbf3",
+     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルにオープン",
+     "link": "https://jouhou.nagoya/ishimatsu-gyoza/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu001-600x399.jpg"
+    },
+    {
+     "id": "f551195529ce014c",
+     "title": "RIZIN公式の高たんぱく冷凍餃子「RIZINプロテイン餃子」12月31日（木）発売。大晦日「株式会社トップ presents 超RIZIN.6」の会場ではキッチンカーでも販売",
+     "link": "https://www.jiji.com/jc/article?k=000000011.000124734&g=prt",
+     "source": "時事ドットコム",
+     "image": "https://prcdn.freetls.fastly.net/release_image/124734/11/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664.jpg"
     }
    ]
   },
