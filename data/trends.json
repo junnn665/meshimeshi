@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-24T10:05:10+00:00",
+ "updated": "2026-12-24T17:11:50+00:00",
  "days": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
@@ -14,7 +13,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "recent_days": 3,
  "items": [
@@ -38,8 +38,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0
    ],
    "articles": [
@@ -60,54 +60,6 @@
    ]
   },
   {
-   "label": "ハンバーガー",
-   "q": "ハンバーガー",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.09,
-   "ratio": 2.75,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1
-   ],
-   "articles": [
-    {
-     "id": "6c579c4db42f7bcf",
-     "title": "創業初日はわずか12食 日本上陸から29年 ハワイ発のハンバーガー店が静岡県初出店",
-     "link": "https://www.shizuoka-life.jp/post-16604/",
-     "source": "静岡ライフ",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-8.jpg"
-    },
-    {
-     "id": "1cd3234f622522d1",
-     "title": "【静岡初出店】ハワイ生まれのグルメバーガー専門店『クア・アイナ』「御殿場プレミアム・アウトレット」に12月23日（水）オープン！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000953.000002646.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/2646/953/2646-953-4219a4a8231333f8687cf54b88809fa4-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "aab53430b791d465",
-     "title": "静岡・愛知で9日間に3店舗オープン 77店舗まで減ったハンバーガーチェーン 7年半で5倍超",
-     "link": "https://www.shizuoka-life.jp/post-16575/",
-     "source": "shizuoka-life",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/LineCamera_20261222_115027_420.jpeg"
-    }
-   ]
-  },
-  {
    "label": "パスタ",
    "q": "パスタ",
    "kind": "dish",
@@ -118,7 +70,6 @@
    "daily": [
     0,
     0,
-    0,
     2,
     0,
     2,
@@ -129,7 +80,8 @@
     0,
     0,
     1,
-    3
+    3,
+    0
    ],
    "articles": [
     {
@@ -166,7 +118,6 @@
    "daily": [
     0,
     0,
-    1,
     0,
     2,
     1,
@@ -175,9 +126,10 @@
     1,
     0,
     1,
-    0,
+    1,
     2,
-    3
+    3,
+    0
    ],
    "articles": [
     {
@@ -204,14 +156,15 @@
    ]
   },
   {
-   "label": "中華",
-   "q": "町中華",
+   "label": "ハンバーガー",
+   "q": "ハンバーガー",
    "kind": "dish",
    "recent": 2,
-   "base_per_day": 0.09,
-   "ratio": 1.96,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
    "new": false,
    "daily": [
+    0,
     0,
     0,
     1,
@@ -221,74 +174,25 @@
     0,
     0,
     0,
-    0,
-    0,
-    2,
-    0,
+    1,
+    1,
+    1,
     0
    ],
    "articles": [
     {
-     "id": "26102ca5566a9e10",
-     "title": "「町中華で飲ろうぜ」ファン交流イベント 愛知・三河で開催 【BS-TBS】",
-     "link": "https://theatertainment.jp/feed-allow-post/160008/",
-     "source": "シアターテイメントNEWS",
-     "image": "https://theatertainment.jp/wp-content/uploads/2026/12/main-83.jpg"
+     "id": "6c579c4db42f7bcf",
+     "title": "創業初日はわずか12食 日本上陸から29年 ハワイ発のハンバーガー店が静岡県初出店",
+     "link": "https://www.shizuoka-life.jp/post-16604/",
+     "source": "静岡ライフ",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-8.jpg"
     },
     {
-     "id": "638adc7e58f2724d",
-     "title": "【BS-TBS】「町中華で飲ろうぜ」ファン交流イベント 愛知・三河での開催が決定！",
-     "link": "https://prtimes.com/main/html/rd/p/000000390.000005544.html",
+     "id": "1cd3234f622522d1",
+     "title": "【静岡初出店】ハワイ生まれのグルメバーガー専門店『クア・アイナ』「御殿場プレミアム・アウトレット」に12月23日（水）オープン！",
+     "link": "https://prtimes.jp/main/html/rd/p/000000953.000002646.html",
      "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/5544/390/5544-390-e71b43df5655bd786d43c88a7952369a-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "韓国グルメ",
-   "q": "韓国",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "27705d0299b3e593",
-     "title": "【情報】韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！",
-     "link": "https://korepo.com/archives/1745422",
-     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
-     "image": "https://korepo.com/wp-content/uploads/2026/12/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480-1.jpg"
-    },
-    {
-     "id": "618618849827d4bc",
-     "title": "韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！（PR TIMES）",
-     "link": "https://www.jiji.com/jc/article?k=000000035.000144523&g=prt",
-     "source": "時事ドットコム",
-     "image": "https://prcdn.freetls.fastly.net/release_image/144523/35/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480.jpg"
-    },
-    {
-     "id": "cc67ba816260a13a",
-     "title": "野菜詰め放題、韓国料理食べ放題、ゲームセンター遊び放題…東海3 ...",
-     "link": "https://news.yahoo.co.jp/articles/49faa14024f611aa8a5e50ecc99c8568048baa00",
-     "source": "Yahoo!ニュース",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015002-nbnv-000-1-view.jpg?exp=10800"
+     "image": "https://prcdn.freetls.fastly.net/release_image/2646/953/2646-953-4219a4a8231333f8687cf54b88809fa4-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   }
