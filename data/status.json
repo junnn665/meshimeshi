@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-24T11:23:37+09:00",
- "items": 384,
- "with_image": 356,
- "google_decode_ok": 26,
+ "updated": "2026-12-24T19:04:42+09:00",
+ "items": 382,
+ "with_image": 354,
+ "google_decode_ok": 32,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
   "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "thetv.jp: og:image なし (46758 文字)"
+  "thetv.jp: og:image なし (46719 文字)"
  ]
 }

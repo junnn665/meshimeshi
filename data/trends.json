@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:24:02+00:00",
+ "updated": "2026-12-24T10:05:10+00:00",
  "days": [
   "2026-12-11",
   "2026-12-12",
@@ -63,9 +63,9 @@
    "label": "ハンバーガー",
    "q": "ハンバーガー",
    "kind": "dish",
-   "recent": 2,
+   "recent": 3,
    "base_per_day": 0.09,
-   "ratio": 1.96,
+   "ratio": 2.75,
    "new": false,
    "daily": [
     0,
@@ -81,9 +81,16 @@
     0,
     1,
     1,
-    0
+    1
    ],
    "articles": [
+    {
+     "id": "6c579c4db42f7bcf",
+     "title": "創業初日はわずか12食 日本上陸から29年 ハワイ発のハンバーガー店が静岡県初出店",
+     "link": "https://www.shizuoka-life.jp/post-16604/",
+     "source": "静岡ライフ",
+     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-8.jpg"
+    },
     {
      "id": "1cd3234f622522d1",
      "title": "【静岡初出店】ハワイ生まれのグルメバーガー専門店『クア・アイナ』「御殿場プレミアム・アウトレット」に12月23日（水）オープン！",
@@ -97,6 +104,102 @@
      "link": "https://www.shizuoka-life.jp/post-16575/",
      "source": "shizuoka-life",
      "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/LineCamera_20261222_115027_420.jpeg"
+    }
+   ]
+  },
+  {
+   "label": "パスタ",
+   "q": "パスタ",
+   "kind": "dish",
+   "recent": 4,
+   "base_per_day": 0.36,
+   "ratio": 2.15,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3
+   ],
+   "articles": [
+    {
+     "id": "7192c9cbb48568eb",
+     "title": "GOSSO、サーモンレアカツをのせたチーズパスタを大宮などで発売",
+     "link": "https://news.toremaga.com/gourmet/restaurant/4428110.html",
+     "source": "とれまがニュース",
+     "image": "https://news.toremaga.com/gourmet/restaurant/4428110.html/opengraph-image/"
+    },
+    {
+     "id": "3ac387e98cbd735d",
+     "title": "サーモン、レアで。チーズ、溶岩で。『とろけるサーモンレアカツの溶岩チーズパスタ』2027年1月4日(月)より販売開始",
+     "link": "https://prtimes.com/main/html/rd/p/000000472.000036476.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/36476/472/36476-472-990719e939e9d008eac0907485a98c7b-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "4f981d8ceee34048",
+     "title": "サーモンレアカツの溶岩チーズパスタ、6店舗で期間限定販売",
+     "link": "https://news.dellows.jp/1833268/",
+     "source": "news.dellows.jp",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1833268_1.jpg"
+    }
+   ]
+  },
+  {
+   "label": "餃子",
+   "q": "餃子",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.55,
+   "ratio": 2.09,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    3
+   ],
+   "articles": [
+    {
+     "id": "2a4360d22de162c3",
+     "title": "RIZIN公式の高たんぱく冷凍餃子、12月31日発売",
+     "link": "https://news.dellows.jp/1826581/",
+     "source": "news.dellows.jp",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1826581_1.jpg"
+    },
+    {
+     "id": "113c5c841629fbf3",
+     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルにオープン",
+     "link": "https://jouhou.nagoya/ishimatsu-gyoza/",
+     "source": "名古屋情報通",
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu001-600x399.jpg"
+    },
+    {
+     "id": "f551195529ce014c",
+     "title": "RIZIN公式の高たんぱく冷凍餃子「RIZINプロテイン餃子」12月31日（木）発売。大晦日「株式会社トップ presents 超RIZIN.6」の会場ではキッチンカーでも販売",
+     "link": "https://www.jiji.com/jc/article?k=000000011.000124734&g=prt",
+     "source": "時事ドットコム",
+     "image": "https://prcdn.freetls.fastly.net/release_image/124734/11/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664.jpg"
     }
    ]
   },
@@ -142,65 +245,17 @@
    ]
   },
   {
-   "label": "餃子",
-   "q": "餃子",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.64,
-   "ratio": 1.89,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    2,
-    0,
-    2,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    2,
-    3
-   ],
-   "articles": [
-    {
-     "id": "2a4360d22de162c3",
-     "title": "RIZIN公式の高たんぱく冷凍餃子、12月31日発売",
-     "link": "https://news.dellows.jp/1826581/",
-     "source": "news.dellows.jp",
-     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1826581_1.jpg"
-    },
-    {
-     "id": "113c5c841629fbf3",
-     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルにオープン",
-     "link": "https://jouhou.nagoya/ishimatsu-gyoza/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu001-600x399.jpg"
-    },
-    {
-     "id": "f551195529ce014c",
-     "title": "RIZIN公式の高たんぱく冷凍餃子「RIZINプロテイン餃子」12月31日（木）発売。大晦日「株式会社トップ presents 超RIZIN.6」の会場ではキッチンカーでも販売",
-     "link": "https://www.jiji.com/jc/article?k=000000011.000124734&g=prt",
-     "source": "時事ドットコム",
-     "image": "https://prcdn.freetls.fastly.net/release_image/124734/11/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664.jpg"
-    }
-   ]
-  },
-  {
    "label": "韓国グルメ",
    "q": "韓国",
    "kind": "dish",
    "recent": 3,
-   "base_per_day": 0.36,
-   "ratio": 1.67,
+   "base_per_day": 0.27,
+   "ratio": 1.93,
    "new": false,
    "daily": [
     0,
     0,
-    1,
+    0,
     0,
     1,
     0,
