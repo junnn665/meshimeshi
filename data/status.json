@@ -1,15 +1,13 @@
 {
- "updated": "2026-12-25T19:12:33+09:00",
- "items": 392,
- "with_image": 361,
+ "updated": "2026-12-26T02:37:18+09:00",
+ "items": 389,
+ "with_image": 358,
  "google_decode_ok": 20,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden"
+  "plus.chunichi.co.jp: og:image なし (1262 文字)",
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
+  "www.goobike.com: URLError: <urlopen error timed out>"
  ]
 }

@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-25T10:12:57+00:00",
+ "updated": "2026-12-25T17:37:48+00:00",
  "days": [
-  "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
@@ -14,58 +13,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "recent_days": 3,
  "items": [
-  {
-   "label": "餃子",
-   "q": "餃子",
-   "kind": "dish",
-   "recent": 10,
-   "base_per_day": 0.55,
-   "ratio": 3.98,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    2,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    2,
-    5,
-    3
-   ],
-   "articles": [
-    {
-     "id": "b2099effce572683",
-     "title": "【RIZIN】“強くなる”プロテイン餃子を発売！大晦日大会では選手のサインが当たるくじも",
-     "link": "https://efight.jp/news-20261225_1766011",
-     "source": "イーファイト",
-     "image": "https://efight.jp/wp-content/uploads/2026/12/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664-1.webp"
-    },
-    {
-     "id": "8be190a3c7dc49f5",
-     "title": "RIZIN餃子",
-     "link": "https://jp.rizinff.com/_tags/RIZIN%E9%A4%83%E5%AD%90",
-     "source": "RIZIN",
-     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/portal/16777301/rc/2016/05/02/ab79cfddf00faac028db6d2506959051700bbac6_xlarge.jpg"
-    },
-    {
-     "id": "9d44d25cdd4ce259",
-     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
-     "link": "https://jp.rizinff.com/_ct/17884641",
-     "source": "RIZIN",
-     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
-    }
-   ]
-  },
   {
    "label": "定食",
    "q": "定食",
@@ -86,8 +38,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0
    ],
    "articles": [
@@ -119,11 +71,10 @@
    "q": "ローソン",
    "kind": "chain",
    "recent": 7,
-   "base_per_day": 0.45,
-   "ratio": 3.17,
+   "base_per_day": 0.55,
+   "ratio": 2.84,
    "new": false,
    "daily": [
-    0,
     0,
     0,
     2,
@@ -136,7 +87,8 @@
     1,
     1,
     1,
-    5
+    6,
+    0
    ],
    "articles": [
     {
@@ -154,58 +106,65 @@
      "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-2748314a385514965f202ee1be132d0b-20261225-40ecc4.jpg"
     },
     {
-     "id": "0b61279e31d48ff8",
-     "title": "2027年1月5日（火）から「ご当地うまいもん祭」開催 全国7地区で地元食材やご当地グルメとコラボ｜ローソン公式サイト",
-     "link": "https://www.lawson.co.jp/company/news/detail/1535935_2504.html",
-     "source": "LAWSON",
-     "image": "https://www.lawson.co.jp/common2015/__icsFiles/afieldfile/2015/05/26/og_default.jpg"
+     "id": "4fa6e3cd820f4f2b",
+     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
+     "link": "https://dtimes.jp/post-1524469/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
     }
    ]
   },
   {
-   "label": "사위식당（サウィ食堂）",
-   "q": "사위식당（サウィ食堂）",
-   "kind": "shop",
-   "recent": 2,
-   "base_per_day": 0.0,
-   "ratio": 2.5,
-   "new": true,
+   "label": "餃子",
+   "q": "餃子",
+   "kind": "dish",
+   "recent": 8,
+   "base_per_day": 0.64,
+   "ratio": 2.92,
+   "new": false,
    "daily": [
     0,
     0,
+    1,
+    1,
     0,
     0,
+    1,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
     2,
-    0,
+    5,
+    3,
     0
    ],
    "articles": [
     {
-     "id": "27705d0299b3e593",
-     "title": "【情報】韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！",
-     "link": "https://korepo.com/archives/1745422",
-     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
-     "image": "https://korepo.com/wp-content/uploads/2026/12/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480-1.jpg"
+     "id": "b2099effce572683",
+     "title": "【RIZIN】“強くなる”プロテイン餃子を発売！大晦日大会では選手のサインが当たるくじも",
+     "link": "https://efight.jp/news-20261225_1766011",
+     "source": "イーファイト",
+     "image": "https://efight.jp/wp-content/uploads/2026/12/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664-1.webp"
     },
     {
-     "id": "618618849827d4bc",
-     "title": "韓国本場ナッコプセ専門店「사위식당（サウィ食堂）」、12月28日（月）に名古屋栄店はなれオープン！（PR TIMES）",
-     "link": "https://www.jiji.com/jc/article?k=000000035.000144523&g=prt",
-     "source": "時事ドットコム",
-     "image": "https://prcdn.freetls.fastly.net/release_image/144523/35/144523-35-2f707300b067d8dd6362d6ba57af5bf9-1748x2480.jpg"
+     "id": "8be190a3c7dc49f5",
+     "title": "RIZIN餃子",
+     "link": "https://jp.rizinff.com/_tags/RIZIN%E9%A4%83%E5%AD%90",
+     "source": "RIZIN",
+     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/portal/16777301/rc/2016/05/02/ab79cfddf00faac028db6d2506959051700bbac6_xlarge.jpg"
+    },
+    {
+     "id": "9d44d25cdd4ce259",
+     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
+     "link": "https://jp.rizinff.com/_ct/17884641",
+     "source": "RIZIN",
+     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
     }
    ]
   },
   {
-   "label": "パスタ",
-   "q": "パスタ",
+   "label": "からあげ",
+   "q": "からあげ",
    "kind": "dish",
    "recent": 4,
    "base_per_day": 0.18,
@@ -213,6 +172,53 @@
    "new": false,
    "daily": [
     0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   "articles": [
+    {
+     "id": "4fa6e3cd820f4f2b",
+     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
+     "link": "https://dtimes.jp/post-1524469/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
+    },
+    {
+     "id": "a2003fef31e2278a",
+     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
+     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
+     "source": "ニコニコニュース",
+     "image": null
+    },
+    {
+     "id": "2c81e33f5f53fba8",
+     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
+     "link": "https://dtimes.jp/post-1524402/",
+     "source": "dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
+    }
+   ]
+  },
+  {
+   "label": "パスタ",
+   "q": "パスタ",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.27,
+   "ratio": 1.93,
+   "new": false,
+   "daily": [
     0,
     0,
     0,
@@ -225,6 +231,7 @@
     0,
     1,
     3,
+    0,
     0
    ],
    "articles": [
@@ -248,143 +255,6 @@
      "link": "https://news.dellows.jp/1833268/",
      "source": "news.dellows.jp",
      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1833268_1.jpg"
-    }
-   ]
-  },
-  {
-   "label": "からあげ",
-   "q": "からあげ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.18,
-   "ratio": 2.26,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    2
-   ],
-   "articles": [
-    {
-     "id": "a2003fef31e2278a",
-     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
-     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
-     "source": "ニコニコニュース",
-     "image": null
-    },
-    {
-     "id": "2c81e33f5f53fba8",
-     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
-     "link": "https://dtimes.jp/post-1524402/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
-    },
-    {
-     "id": "49eee63855608491",
-     "title": "年末年始の食卓を彩る、熱々鉄板の贅沢メニュー！醤油の香ばしさと牛肉の旨みが重なる「特選醤油からあげの牛すきやき定食」が季節限定で新登場",
-     "link": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/32350/1413/32350-1413-88451ba73109a8399396dd8a9a0fa741-2760x1415.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
-   "label": "パン",
-   "q": "パン",
-   "kind": "dish",
-   "recent": 7,
-   "base_per_day": 1.09,
-   "ratio": 1.76,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    2,
-    3,
-    1,
-    0,
-    3,
-    1,
-    2,
-    0,
-    5,
-    0,
-    2
-   ],
-   "articles": [
-    {
-     "id": "c4bf86b58a827f42",
-     "title": "生ドーナツ・サンドイッチの専門店『ヨシノベーカリー』名古屋駅地下街・サンロードにオープン",
-     "link": "https://jouhou.nagoya/yoshino-bakery/",
-     "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/yoshino-bakery001-600x400.jpg"
-    },
-    {
-     "id": "35d6b4a171ef0ea6",
-     "title": "ローソン「ゴーゴーカレー監修 メンチカツカレーパン」｜スパイシーでずっしりの食べ応え",
-     "link": "https://dtimes.jp/post-1524477/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-2748314a385514965f202ee1be132d0b-20261225-40ecc4.jpg"
-    },
-    {
-     "id": "b53dcccfe15b1e7a",
-     "title": "松坂屋名古屋店に卵・乳製品不使用のパン「はぐぱん」 クリスマス商品も",
-     "link": "https://topics.smt.docomo.ne.jp/amp/article/minkei/region/minkei-sakae4048",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/minkei/m_minkei-sakae4048.jpg"
-    }
-   ]
-  },
-  {
-   "label": "ハンバーガー",
-   "q": "ハンバーガー",
-   "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "6c579c4db42f7bcf",
-     "title": "創業初日はわずか12食 日本上陸から29年 ハワイ発のハンバーガー店が静岡県初出店",
-     "link": "https://www.shizuoka-life.jp/post-16604/",
-     "source": "静岡ライフ",
-     "image": "https://www.shizuoka-life.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-8.jpg"
-    },
-    {
-     "id": "1cd3234f622522d1",
-     "title": "【静岡初出店】ハワイ生まれのグルメバーガー専門店『クア・アイナ』「御殿場プレミアム・アウトレット」に12月23日（水）オープン！",
-     "link": "https://prtimes.jp/main/html/rd/p/000000953.000002646.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/2646/953/2646-953-4219a4a8231333f8687cf54b88809fa4-1448x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
     }
    ]
   }
