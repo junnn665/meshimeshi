@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:44:14+00:00",
+ "updated": "2026-12-25T02:58:49+00:00",
  "days": [
   "2026-12-12",
   "2026-12-13",
@@ -18,6 +18,54 @@
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "定食",
+   "q": "定食",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.0,
+   "ratio": 3.5,
+   "new": true,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "articles": [
+    {
+     "id": "1f6464b432ddb87c",
+     "title": "【2026年12月発売】定食新商品まとめ 大戸屋「国産黒毛和牛のすき鍋 ...",
+     "link": "https://entabe.jp/62776/summary-2026-december-new-teishoku",
+     "source": "えん食べ",
+     "image": "https://image.entabe.jp/upload/20261224/images/teishoku1224_thumb.jpg"
+    },
+    {
+     "id": "e477326047996d38",
+     "title": "「やよい軒」世界共通“NABE FAIR” 第３弾！『つくば鶏もも肉の水炊き定食』『つくば鶏もも肉のしょうが鍋定食』",
+     "link": "https://prtimes.jp/main/html/rd/p/000001784.000054093.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/54093/1784/54093-1784-7292b11065cb3769ef3a1eb9cac47a05-1080x1440.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    },
+    {
+     "id": "49eee63855608491",
+     "title": "年末年始の食卓を彩る、熱々鉄板の贅沢メニュー！醤油の香ばしさと牛肉の旨みが重なる「特選醤油からあげの牛すきやき定食」が季節限定で新登場",
+     "link": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/32350/1413/32350-1413-88451ba73109a8399396dd8a9a0fa741-2760x1415.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
   {
    "label": "사위식당（サウィ食堂）",
    "q": "사위식당（サウィ食堂）",
@@ -64,13 +112,13 @@
    "q": "パスタ",
    "kind": "dish",
    "recent": 4,
-   "base_per_day": 0.27,
-   "ratio": 2.48,
+   "base_per_day": 0.18,
+   "ratio": 2.91,
    "new": false,
    "daily": [
     0,
     0,
-    1,
+    0,
     0,
     2,
     0,
@@ -111,9 +159,9 @@
    "label": "餃子",
    "q": "餃子",
    "kind": "dish",
-   "recent": 5,
+   "recent": 6,
    "base_per_day": 0.55,
-   "ratio": 2.09,
+   "ratio": 2.47,
    "new": false,
    "daily": [
     0,
@@ -129,9 +177,16 @@
     1,
     2,
     3,
-    0
+    1
    ],
    "articles": [
+    {
+     "id": "9d44d25cdd4ce259",
+     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
+     "link": "https://jp.rizinff.com/_ct/17884641",
+     "source": "RIZIN",
+     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
+    },
     {
      "id": "2a4360d22de162c3",
      "title": "RIZIN公式の高たんぱく冷凍餃子、12月31日発売",
@@ -145,13 +200,6 @@
      "link": "https://jouhou.nagoya/ishimatsu-gyoza/",
      "source": "名古屋情報通",
      "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu001-600x399.jpg"
-    },
-    {
-     "id": "f551195529ce014c",
-     "title": "RIZIN公式の高たんぱく冷凍餃子「RIZINプロテイン餃子」12月31日（木）発売。大晦日「株式会社トップ presents 超RIZIN.6」の会場ではキッチンカーでも販売",
-     "link": "https://www.jiji.com/jc/article?k=000000011.000124734&g=prt",
-     "source": "時事ドットコム",
-     "image": "https://prcdn.freetls.fastly.net/release_image/124734/11/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664.jpg"
     }
    ]
   },

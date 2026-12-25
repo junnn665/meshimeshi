@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T07:43:44+09:00",
+ "updated": "2026-12-25T11:58:21+09:00",
  "items": 388,
- "with_image": 360,
- "google_decode_ok": 16,
+ "with_image": 359,
+ "google_decode_ok": 20,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "report.iko-yo.net: HTTPError: HTTP Error 403: Forbidden"
+  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
