@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:58:49+00:00",
+ "updated": "2026-12-25T10:12:57+00:00",
  "days": [
   "2026-12-12",
   "2026-12-13",
@@ -18,6 +18,54 @@
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "餃子",
+   "q": "餃子",
+   "kind": "dish",
+   "recent": 10,
+   "base_per_day": 0.55,
+   "ratio": 3.98,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    2,
+    5,
+    3
+   ],
+   "articles": [
+    {
+     "id": "b2099effce572683",
+     "title": "【RIZIN】“強くなる”プロテイン餃子を発売！大晦日大会では選手のサインが当たるくじも",
+     "link": "https://efight.jp/news-20261225_1766011",
+     "source": "イーファイト",
+     "image": "https://efight.jp/wp-content/uploads/2026/12/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664-1.webp"
+    },
+    {
+     "id": "8be190a3c7dc49f5",
+     "title": "RIZIN餃子",
+     "link": "https://jp.rizinff.com/_tags/RIZIN%E9%A4%83%E5%AD%90",
+     "source": "RIZIN",
+     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/portal/16777301/rc/2016/05/02/ab79cfddf00faac028db6d2506959051700bbac6_xlarge.jpg"
+    },
+    {
+     "id": "9d44d25cdd4ce259",
+     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
+     "link": "https://jp.rizinff.com/_ct/17884641",
+     "source": "RIZIN",
+     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
+    }
+   ]
+  },
   {
    "label": "定食",
    "q": "定食",
@@ -63,6 +111,54 @@
      "link": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
      "source": "PR TIMES",
      "image": "https://prcdn.freetls.fastly.net/release_image/32350/1413/32350-1413-88451ba73109a8399396dd8a9a0fa741-2760x1415.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "ローソン",
+   "q": "ローソン",
+   "kind": "chain",
+   "recent": 7,
+   "base_per_day": 0.45,
+   "ratio": 3.17,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    5
+   ],
+   "articles": [
+    {
+     "id": "d50b6fa6f812cb2d",
+     "title": "オリコンニュース：ローソン、新年は“いちご祭り” 2日間限定ロールケーキに”まるで飲むいちごミルク”なシュー、いちご3.5個分サンド…新作21品ずらり",
+     "link": "https://mainichi.jp/articles/20261225/orc/00m/200/201000c",
+     "source": "毎日新聞",
+     "image": null
+    },
+    {
+     "id": "35d6b4a171ef0ea6",
+     "title": "ローソン「ゴーゴーカレー監修 メンチカツカレーパン」｜スパイシーでずっしりの食べ応え",
+     "link": "https://dtimes.jp/post-1524477/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-2748314a385514965f202ee1be132d0b-20261225-40ecc4.jpg"
+    },
+    {
+     "id": "0b61279e31d48ff8",
+     "title": "2027年1月5日（火）から「ご当地うまいもん祭」開催 全国7地区で地元食材やご当地グルメとコラボ｜ローソン公式サイト",
+     "link": "https://www.lawson.co.jp/company/news/detail/1535935_2504.html",
+     "source": "LAWSON",
+     "image": "https://www.lawson.co.jp/common2015/__icsFiles/afieldfile/2015/05/26/og_default.jpg"
     }
    ]
   },
@@ -156,50 +252,98 @@
    ]
   },
   {
-   "label": "餃子",
-   "q": "餃子",
+   "label": "からあげ",
+   "q": "からあげ",
    "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.55,
-   "ratio": 2.47,
+   "recent": 3,
+   "base_per_day": 0.18,
+   "ratio": 2.26,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "articles": [
+    {
+     "id": "a2003fef31e2278a",
+     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
+     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
+     "source": "ニコニコニュース",
+     "image": null
+    },
+    {
+     "id": "2c81e33f5f53fba8",
+     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
+     "link": "https://dtimes.jp/post-1524402/",
+     "source": "dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
+    },
+    {
+     "id": "49eee63855608491",
+     "title": "年末年始の食卓を彩る、熱々鉄板の贅沢メニュー！醤油の香ばしさと牛肉の旨みが重なる「特選醤油からあげの牛すきやき定食」が季節限定で新登場",
+     "link": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
+     "source": "PR TIMES",
+     "image": "https://prcdn.freetls.fastly.net/release_image/32350/1413/32350-1413-88451ba73109a8399396dd8a9a0fa741-2760x1415.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+    }
+   ]
+  },
+  {
+   "label": "パン",
+   "q": "パン",
+   "kind": "dish",
+   "recent": 7,
+   "base_per_day": 1.09,
+   "ratio": 1.76,
    "new": false,
    "daily": [
     0,
     0,
     0,
     2,
+    3,
     1,
     0,
-    0,
-    1,
-    0,
-    1,
+    3,
     1,
     2,
-    3,
-    1
+    0,
+    5,
+    0,
+    2
    ],
    "articles": [
     {
-     "id": "9d44d25cdd4ce259",
-     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
-     "link": "https://jp.rizinff.com/_ct/17884641",
-     "source": "RIZIN",
-     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
-    },
-    {
-     "id": "2a4360d22de162c3",
-     "title": "RIZIN公式の高たんぱく冷凍餃子、12月31日発売",
-     "link": "https://news.dellows.jp/1826581/",
-     "source": "news.dellows.jp",
-     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1826581_1.jpg"
-    },
-    {
-     "id": "113c5c841629fbf3",
-     "title": "浜松餃子の元祖『石松餃子』が名古屋駅前・シンフォニー豊田ビルにオープン",
-     "link": "https://jouhou.nagoya/ishimatsu-gyoza/",
+     "id": "c4bf86b58a827f42",
+     "title": "生ドーナツ・サンドイッチの専門店『ヨシノベーカリー』名古屋駅地下街・サンロードにオープン",
+     "link": "https://jouhou.nagoya/yoshino-bakery/",
      "source": "名古屋情報通",
-     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/gyoza-ishimatsu001-600x399.jpg"
+     "image": "https://jouhou.nagoya/wp-content/uploads/2026/12/yoshino-bakery001-600x400.jpg"
+    },
+    {
+     "id": "35d6b4a171ef0ea6",
+     "title": "ローソン「ゴーゴーカレー監修 メンチカツカレーパン」｜スパイシーでずっしりの食べ応え",
+     "link": "https://dtimes.jp/post-1524477/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-2748314a385514965f202ee1be132d0b-20261225-40ecc4.jpg"
+    },
+    {
+     "id": "b53dcccfe15b1e7a",
+     "title": "松坂屋名古屋店に卵・乳製品不使用のパン「はぐぱん」 クリスマス商品も",
+     "link": "https://topics.smt.docomo.ne.jp/amp/article/minkei/region/minkei-sakae4048",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/minkei/m_minkei-sakae4048.jpg"
     }
    ]
   },

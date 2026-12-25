@@ -1,12 +1,15 @@
 {
- "updated": "2026-12-25T11:58:21+09:00",
- "items": 388,
- "with_image": 359,
+ "updated": "2026-12-25T19:12:33+09:00",
+ "items": 392,
+ "with_image": 361,
  "google_decode_ok": 20,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.at-s.com: HTTPError: HTTP Error 405: Not Allowed",
+  "mainichi.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
   "kurumefan.com: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
