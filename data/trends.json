@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17:57+00:00",
+ "updated": "2026-12-26T20:45:53+00:00",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -22,13 +22,13 @@
    "label": "ローソン",
    "q": "ローソン",
    "kind": "chain",
-   "recent": 6,
-   "base_per_day": 0.55,
-   "ratio": 2.47,
+   "recent": 8,
+   "base_per_day": 0.45,
+   "ratio": 3.6,
    "new": false,
    "daily": [
     0,
-    1,
+    0,
     0,
     1,
     1,
@@ -39,30 +39,30 @@
     1,
     1,
     6,
-    0,
+    2,
     0
    ],
    "articles": [
+    {
+     "id": "81f8e35e438f7d08",
+     "title": "ローソン『プレミアムロールケーキ』に限定味、ずんだ・和栗・メロン…全国7地域で“ご当地”仕様に",
+     "link": "https://www.sanyonews.jp/article/1972244?kw=2024%3Cbr",
+     "source": "山陽新聞",
+     "image": "https://static.sanyonews.jp/image/article/size1/7/1/a/1/71a1a7d660a0060144a022ca41e2ff2e_1.jpg"
+    },
+    {
+     "id": "947e88bcce2dee60",
+     "title": "ローソン、味仙・七宝麻辣湯・重慶飯店監修の“痺れ・旨辛グルメ”発売 名店の味を手頃な価格で",
+     "link": "https://www.sanyonews.jp/article/2029778?kw=%E5%8C%BB%E7%99%82",
+     "source": "山陽新聞",
+     "image": "https://static.sanyonews.jp/image/article/size1/f/0/6/f/f06f34a6ac8d7d14912a39623e07d51e_1.jpg"
+    },
     {
      "id": "d50b6fa6f812cb2d",
      "title": "オリコンニュース：ローソン、新年は“いちご祭り” 2日間限定ロールケーキに”まるで飲むいちごミルク”なシュー、いちご3.5個分サンド…新作21品ずらり",
      "link": "https://mainichi.jp/articles/20261225/orc/00m/200/201000c",
      "source": "毎日新聞",
      "image": null
-    },
-    {
-     "id": "35d6b4a171ef0ea6",
-     "title": "ローソン「ゴーゴーカレー監修 メンチカツカレーパン」｜スパイシーでずっしりの食べ応え",
-     "link": "https://dtimes.jp/post-1524477/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-2748314a385514965f202ee1be132d0b-20261225-40ecc4.jpg"
-    },
-    {
-     "id": "4fa6e3cd820f4f2b",
-     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
-     "link": "https://dtimes.jp/post-1524469/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
     }
    ]
   },

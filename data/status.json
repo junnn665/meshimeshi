@@ -1,9 +1,12 @@
 {
- "updated": "2026-12-27T01:13:31+09:00",
- "items": 391,
- "with_image": 362,
- "google_decode_ok": 0,
+ "updated": "2026-12-27T05:45:23+09:00",
+ "items": 388,
+ "with_image": 360,
+ "google_decode_ok": 31,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": []
+ "image_failures": [
+  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
+  "www.goobike.com: URLError: <urlopen error timed out>"
+ ]
 }
