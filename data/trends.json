@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:53:21+00:00",
+ "updated": "2026-12-26T09:42:30+00:00",
  "days": [
   "2026-12-13",
   "2026-12-14",
@@ -18,6 +18,54 @@
  ],
  "recent_days": 3,
  "items": [
+  {
+   "label": "からあげ",
+   "q": "からあげ",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.18,
+   "ratio": 3.56,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   "articles": [
+    {
+     "id": "4fa6e3cd820f4f2b",
+     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
+     "link": "https://dtimes.jp/post-1524469/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
+    },
+    {
+     "id": "a2003fef31e2278a",
+     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
+     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
+     "source": "ニコニコニュース",
+     "image": null
+    },
+    {
+     "id": "2c81e33f5f53fba8",
+     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
+     "link": "https://dtimes.jp/post-1524402/",
+     "source": "dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
+    }
+   ]
+  },
   {
    "label": "定食",
    "q": "定食",
@@ -71,13 +119,13 @@
    "q": "ローソン",
    "kind": "chain",
    "recent": 7,
-   "base_per_day": 0.55,
-   "ratio": 2.84,
+   "base_per_day": 0.45,
+   "ratio": 3.17,
    "new": false,
    "daily": [
     0,
     0,
-    2,
+    1,
     0,
     1,
     1,
@@ -119,13 +167,13 @@
    "q": "餃子",
    "kind": "dish",
    "recent": 8,
-   "base_per_day": 0.64,
-   "ratio": 2.92,
+   "base_per_day": 0.55,
+   "ratio": 3.22,
    "new": false,
    "daily": [
     0,
     0,
-    1,
+    0,
     1,
     0,
     0,
@@ -159,54 +207,6 @@
      "link": "https://jp.rizinff.com/_ct/17884641",
      "source": "RIZIN",
      "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
-    }
-   ]
-  },
-  {
-   "label": "からあげ",
-   "q": "からあげ",
-   "kind": "dish",
-   "recent": 4,
-   "base_per_day": 0.18,
-   "ratio": 2.91,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    3,
-    0
-   ],
-   "articles": [
-    {
-     "id": "4fa6e3cd820f4f2b",
-     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
-     "link": "https://dtimes.jp/post-1524469/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
-    },
-    {
-     "id": "a2003fef31e2278a",
-     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
-     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
-     "source": "ニコニコニュース",
-     "image": null
-    },
-    {
-     "id": "2c81e33f5f53fba8",
-     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
-     "link": "https://dtimes.jp/post-1524402/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
     }
    ]
   },
@@ -255,6 +255,54 @@
      "link": "https://news.dellows.jp/1833268/",
      "source": "news.dellows.jp",
      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1833268_1.jpg"
+    }
+   ]
+  },
+  {
+   "label": "うどん",
+   "q": "うどん",
+   "kind": "dish",
+   "recent": 3,
+   "base_per_day": 0.36,
+   "ratio": 1.67,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "articles": [
+    {
+     "id": "9dc1525295be0337",
+     "title": "2027年1月27日オープンへ準備着々！【資さんうどん】市内初出店が「駅から徒歩約15分！？」「国道1号沿いかぁ～」",
+     "link": "https://yomuno.jp/posts/145933",
+     "source": "ヨムーノ",
+     "image": "https://image.yomuno.jp/store/article/header_image/large-f1254e2e4e2759670b89a35f7df745c8.jpeg"
+    },
+    {
+     "id": "fb02d7ab2c646a90",
+     "title": "台湾ラーメン×味噌煮込みうどん 名古屋名物が合体",
+     "link": "https://www.walkerplus.com/article/1513/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1513/3605_615.jpg"
+    },
+    {
+     "id": "28eee724aa99e634",
+     "title": "「どんどん」のだし×ごま豆乳×ピリ辛！山口のソウルフードに3日間1日20食限定「坦々うどん」登場！社長も本気に動かされた！考案はインターン学生",
+     "link": "https://article.auone.jp/c5ebf6f1-50d7-4117-99eb-cf40e461bc32",
+     "source": "au Webポータル",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/12/24/https___news_jp_i_1508757416303870244_w1200.webp"
     }
    ]
   }
