@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-26T18:42:03+09:00",
- "items": 389,
- "with_image": 360,
- "google_decode_ok": 18,
+ "updated": "2026-12-27T01:13:31+09:00",
+ "items": 391,
+ "with_image": 362,
+ "google_decode_ok": 0,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": [
-  "plus.chunichi.co.jp: og:image なし (1262 文字)",
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "www.goobike.com: URLError: <urlopen error timed out>"
- ]
+ "image_failures": []
 }

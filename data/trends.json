@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-26T09:42:30+00:00",
+ "updated": "2026-12-26T16:17:57+00:00",
  "days": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
@@ -14,116 +13,20 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "recent_days": 3,
  "items": [
   {
-   "label": "からあげ",
-   "q": "からあげ",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.18,
-   "ratio": 3.56,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    3,
-    0
-   ],
-   "articles": [
-    {
-     "id": "4fa6e3cd820f4f2b",
-     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
-     "link": "https://dtimes.jp/post-1524469/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
-    },
-    {
-     "id": "a2003fef31e2278a",
-     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
-     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
-     "source": "ニコニコニュース",
-     "image": null
-    },
-    {
-     "id": "2c81e33f5f53fba8",
-     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
-     "link": "https://dtimes.jp/post-1524402/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
-    }
-   ]
-  },
-  {
-   "label": "定食",
-   "q": "定食",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.0,
-   "ratio": 3.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "1f6464b432ddb87c",
-     "title": "【2026年12月発売】定食新商品まとめ 大戸屋「国産黒毛和牛のすき鍋 ...",
-     "link": "https://entabe.jp/62776/summary-2026-december-new-teishoku",
-     "source": "えん食べ",
-     "image": "https://image.entabe.jp/upload/20261224/images/teishoku1224_thumb.jpg"
-    },
-    {
-     "id": "e477326047996d38",
-     "title": "「やよい軒」世界共通“NABE FAIR” 第３弾！『つくば鶏もも肉の水炊き定食』『つくば鶏もも肉のしょうが鍋定食』",
-     "link": "https://prtimes.jp/main/html/rd/p/000001784.000054093.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/54093/1784/54093-1784-7292b11065cb3769ef3a1eb9cac47a05-1080x1440.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "49eee63855608491",
-     "title": "年末年始の食卓を彩る、熱々鉄板の贅沢メニュー！醤油の香ばしさと牛肉の旨みが重なる「特選醤油からあげの牛すきやき定食」が季節限定で新登場",
-     "link": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/32350/1413/32350-1413-88451ba73109a8399396dd8a9a0fa741-2760x1415.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    }
-   ]
-  },
-  {
    "label": "ローソン",
    "q": "ローソン",
    "kind": "chain",
-   "recent": 7,
-   "base_per_day": 0.45,
-   "ratio": 3.17,
+   "recent": 6,
+   "base_per_day": 0.55,
+   "ratio": 2.47,
    "new": false,
    "daily": [
-    0,
     0,
     1,
     0,
@@ -136,6 +39,7 @@
     1,
     1,
     6,
+    0,
     0
    ],
    "articles": [
@@ -163,104 +67,8 @@
    ]
   },
   {
-   "label": "餃子",
-   "q": "餃子",
-   "kind": "dish",
-   "recent": 8,
-   "base_per_day": 0.55,
-   "ratio": 3.22,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    2,
-    5,
-    3,
-    0
-   ],
-   "articles": [
-    {
-     "id": "b2099effce572683",
-     "title": "【RIZIN】“強くなる”プロテイン餃子を発売！大晦日大会では選手のサインが当たるくじも",
-     "link": "https://efight.jp/news-20261225_1766011",
-     "source": "イーファイト",
-     "image": "https://efight.jp/wp-content/uploads/2026/12/124734-11-f059c087bc19382f956bb1102e68e6c2-2496x1664-1.webp"
-    },
-    {
-     "id": "8be190a3c7dc49f5",
-     "title": "RIZIN餃子",
-     "link": "https://jp.rizinff.com/_tags/RIZIN%E9%A4%83%E5%AD%90",
-     "source": "RIZIN",
-     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/portal/16777301/rc/2016/05/02/ab79cfddf00faac028db6d2506959051700bbac6_xlarge.jpg"
-    },
-    {
-     "id": "9d44d25cdd4ce259",
-     "title": "高たんぱく冷凍餃子「RIZINプロテイン餃子」が12月31日（木）に発売！さらに大晦日大会でキッチンカーでの販売も決定！",
-     "link": "https://jp.rizinff.com/_ct/17884641",
-     "source": "RIZIN",
-     "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16782696/rc/2026/12/24/6bc62ca53ba3b467849a8f131d3c4d8ff67d38fa_xlarge.jpg"
-    }
-   ]
-  },
-  {
-   "label": "パスタ",
-   "q": "パスタ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    3,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "7192c9cbb48568eb",
-     "title": "GOSSO、サーモンレアカツをのせたチーズパスタを大宮などで発売",
-     "link": "https://news.toremaga.com/gourmet/restaurant/4428110.html",
-     "source": "とれまがニュース",
-     "image": "https://news.toremaga.com/gourmet/restaurant/4428110.html/opengraph-image/"
-    },
-    {
-     "id": "3ac387e98cbd735d",
-     "title": "サーモン、レアで。チーズ、溶岩で。『とろけるサーモンレアカツの溶岩チーズパスタ』2027年1月4日(月)より販売開始",
-     "link": "https://prtimes.com/main/html/rd/p/000000472.000036476.html",
-     "source": "PR TIMES",
-     "image": "https://prcdn.freetls.fastly.net/release_image/36476/472/36476-472-990719e939e9d008eac0907485a98c7b-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-    },
-    {
-     "id": "4f981d8ceee34048",
-     "title": "サーモンレアカツの溶岩チーズパスタ、6店舗で期間限定販売",
-     "link": "https://news.dellows.jp/1833268/",
-     "source": "news.dellows.jp",
-     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1833268_1.jpg"
-    }
-   ]
-  },
-  {
-   "label": "うどん",
-   "q": "うどん",
+   "label": "からあげ",
+   "q": "からあげ",
    "kind": "dish",
    "recent": 3,
    "base_per_day": 0.36,
@@ -271,38 +79,38 @@
     0,
     0,
     0,
-    0,
-    0,
-    2,
     2,
     0,
     0,
     0,
-    1,
-    1,
-    1
+    0,
+    0,
+    2,
+    3,
+    0,
+    0
    ],
    "articles": [
     {
-     "id": "9dc1525295be0337",
-     "title": "2027年1月27日オープンへ準備着々！【資さんうどん】市内初出店が「駅から徒歩約15分！？」「国道1号沿いかぁ～」",
-     "link": "https://yomuno.jp/posts/145933",
-     "source": "ヨムーノ",
-     "image": "https://image.yomuno.jp/store/article/header_image/large-f1254e2e4e2759670b89a35f7df745c8.jpeg"
+     "id": "4fa6e3cd820f4f2b",
+     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
+     "link": "https://dtimes.jp/post-1524469/",
+     "source": "Dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
     },
     {
-     "id": "fb02d7ab2c646a90",
-     "title": "台湾ラーメン×味噌煮込みうどん 名古屋名物が合体",
-     "link": "https://www.walkerplus.com/article/1513/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/1513/3605_615.jpg"
+     "id": "a2003fef31e2278a",
+     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
+     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
+     "source": "ニコニコニュース",
+     "image": null
     },
     {
-     "id": "28eee724aa99e634",
-     "title": "「どんどん」のだし×ごま豆乳×ピリ辛！山口のソウルフードに3日間1日20食限定「坦々うどん」登場！社長も本気に動かされた！考案はインターン学生",
-     "link": "https://article.auone.jp/c5ebf6f1-50d7-4117-99eb-cf40e461bc32",
-     "source": "au Webポータル",
-     "image": "https://portal.auone.jp/media/thumbnails/2026/12/24/https___news_jp_i_1508757416303870244_w1200.webp"
+     "id": "2c81e33f5f53fba8",
+     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
+     "link": "https://dtimes.jp/post-1524402/",
+     "source": "dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
     }
    ]
   }
