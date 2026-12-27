@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:00:30+00:00",
+ "updated": "2026-12-27T14:24:24+00:00",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -67,50 +67,98 @@
    ]
   },
   {
-   "label": "からあげ",
-   "q": "からあげ",
+   "label": "いちご",
+   "q": "いちご",
    "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.36,
-   "ratio": 1.67,
+   "recent": 6,
+   "base_per_day": 0.73,
+   "ratio": 2.04,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    0,
+    3
+   ],
+   "articles": [
+    {
+     "id": "d7faa74c0f0873dc",
+     "title": "キル フェ ボンで楽しむ苺づくしの2週間！4種のショートケーキタルトが期間限定で登場",
+     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-665623",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-665623.jpg"
+    },
+    {
+     "id": "f08f55fd776ba1b4",
+     "title": "松坂屋名古屋店、いちごの菓子や喫茶メニューを1月6日から展開",
+     "link": "https://news.toremaga.com/gourmet/sweets/4432977.html",
+     "source": "とれまがニュース",
+     "image": "https://news.toremaga.com/gourmet/sweets/4432977.html/opengraph-image/"
+    },
+    {
+     "id": "c515507c6c8aa637",
+     "title": "松坂屋名古屋店“My Sweet Strawberry！いちごに恋して”｜パフェや大福 ...",
+     "link": "https://dtimes.jp/post-1526471/",
+     "source": "dtimes",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-871aab6b95d8b752e332bc8d1b2befa7-20261227-925d40.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ケーキ",
+   "q": "ケーキ",
+   "kind": "dish",
+   "recent": 5,
+   "base_per_day": 0.64,
+   "ratio": 1.89,
    "new": false,
    "daily": [
     0,
     0,
     0,
-    0,
     2,
+    1,
     0,
     0,
     0,
-    0,
-    0,
+    1,
+    1,
     2,
-    3,
-    0,
-    0
+    2,
+    2,
+    1
    ],
    "articles": [
     {
-     "id": "4fa6e3cd820f4f2b",
-     "title": "ローソン「からあげクン 白えび香ばしうま塩味（富山湾産白えび粉末使用）」｜東海北陸で味わう繊細で上品な旨み",
-     "link": "https://dtimes.jp/post-1524469/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-aad427fcfc814115d635f97b4cbfc0ab-20261225-8de144.jpg"
+     "id": "d7faa74c0f0873dc",
+     "title": "キル フェ ボンで楽しむ苺づくしの2週間！4種のショートケーキタルトが期間限定で登場",
+     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-665623",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-665623.jpg"
     },
     {
-     "id": "a2003fef31e2278a",
-     "title": "ご当地うまいもん祭 東海北陸 『からあげクン 白えび香ばしうま塩味』や まちかど厨房『福井ソースカツ丼』など 計9品を2027年1月5日（火）から発売！ | 株式会社ローソン",
-     "link": "https://news.nicovideo.jp/watch/nw20176374?news_ref=search_search",
-     "source": "ニコニコニュース",
-     "image": null
+     "id": "6d935a14f1388f17",
+     "title": "【中評価】「クリスマス限定ご褒美ケーキ🍰 粉糖 抹... - 抹茶のクリスマスツリー」のクチコミ・評価 - まこぴーさん",
+     "link": "https://mognavi.jp/assessment/11433835",
+     "source": "もぐナビ",
+     "image": "https://img1.esimg.jp/resize/320x320/image/food/02/39/01/3708528.jpg"
     },
     {
-     "id": "2c81e33f5f53fba8",
-     "title": "ローソン“ご当地うまいもん祭 東海北陸”｜白えびのからあげクンや福井ソースカツ丼",
-     "link": "https://dtimes.jp/post-1524402/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b5111d8ccbbd0ac500ce173c72e9f084-20261225-c23d2f.jpg"
+     "id": "81f8e35e438f7d08",
+     "title": "ローソン『プレミアムロールケーキ』に限定味、ずんだ・和栗・メロン…全国7地域で“ご当地”仕様に",
+     "link": "https://www.sanyonews.jp/article/1972244?kw=2024%3Cbr",
+     "source": "山陽新聞",
+     "image": "https://static.sanyonews.jp/image/article/size1/7/1/a/1/71a1a7d660a0060144a022ca41e2ff2e_1.jpg"
     }
    ]
   }
