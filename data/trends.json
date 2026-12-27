@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:45:53+00:00",
+ "updated": "2026-12-27T00:33:11+00:00",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -22,9 +22,9 @@
    "label": "ローソン",
    "q": "ローソン",
    "kind": "chain",
-   "recent": 8,
+   "recent": 9,
    "base_per_day": 0.45,
-   "ratio": 3.6,
+   "ratio": 4.02,
    "new": false,
    "daily": [
     0,
@@ -38,7 +38,7 @@
     1,
     1,
     1,
-    6,
+    7,
     2,
     0
    ],
@@ -58,11 +58,11 @@
      "image": "https://static.sanyonews.jp/image/article/size1/f/0/6/f/f06f34a6ac8d7d14912a39623e07d51e_1.jpg"
     },
     {
-     "id": "d50b6fa6f812cb2d",
-     "title": "オリコンニュース：ローソン、新年は“いちご祭り” 2日間限定ロールケーキに”まるで飲むいちごミルク”なシュー、いちご3.5個分サンド…新作21品ずらり",
-     "link": "https://mainichi.jp/articles/20261225/orc/00m/200/201000c",
-     "source": "毎日新聞",
-     "image": null
+     "id": "c052a1b1b2cdcacf",
+     "title": "ローソン、新年は“いちご祭り” 2日間限定ロールケーキに”まるで飲むいちごミルク”なシュー、いちご3.5個分サンド…新作21品ずらり",
+     "link": "https://www.oricon.co.jp/news/2502495/full/",
+     "source": "オリコンニュース",
+     "image": "https://contents.oricon.co.jp/upimg/news/2503000/2502495/20261225_160813_p_o_10407487.jpg"
     }
    ]
   },

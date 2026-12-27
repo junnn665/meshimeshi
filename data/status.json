@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-27T05:45:23+09:00",
- "items": 388,
- "with_image": 360,
- "google_decode_ok": 31,
+ "updated": "2026-12-27T09:32:43+09:00",
+ "items": 391,
+ "with_image": 363,
+ "google_decode_ok": 15,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "www.excite.co.jp: HTTPError: HTTP Error 403: Forbidden",
   "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
   "www.goobike.com: URLError: <urlopen error timed out>"
  ]
