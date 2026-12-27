@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-28T04:36:26+09:00",
- "items": 396,
- "with_image": 370,
- "google_decode_ok": 0,
+ "updated": "2026-12-28T08:40:35+09:00",
+ "items": 392,
+ "with_image": 367,
+ "google_decode_ok": 14,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "www.j-cast.com: og:image なし (216789 文字)"
+  "thetv.jp: og:image なし (51947 文字)",
+  "plus.chunichi.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.goobike.com: URLError: <urlopen error timed out>"
  ]
 }
