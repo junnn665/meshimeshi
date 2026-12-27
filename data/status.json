@@ -1,15 +1,11 @@
 {
- "updated": "2026-12-27T23:23:54+09:00",
- "items": 392,
- "with_image": 366,
- "google_decode_ok": 18,
+ "updated": "2026-12-28T04:36:26+09:00",
+ "items": 396,
+ "with_image": 370,
+ "google_decode_ok": 0,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "thetv.jp: og:image なし (51950 文字)",
-  "abema.tv: og:image なし (31457 文字)",
-  "plus.chunichi.co.jp: og:image なし (1262 文字)",
-  "kurumefan.com: HTTPError: HTTP Error 403: Forbidden",
-  "www.goobike.com: URLError: <urlopen error timed out>"
+  "www.j-cast.com: og:image なし (216789 文字)"
  ]
 }

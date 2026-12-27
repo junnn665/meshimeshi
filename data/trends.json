@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-27T14:24:24+00:00",
+ "updated": "2026-12-27T19:40:49+00:00",
  "days": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
@@ -14,153 +13,9 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "recent_days": 3,
- "items": [
-  {
-   "label": "ローソン",
-   "q": "ローソン",
-   "kind": "chain",
-   "recent": 10,
-   "base_per_day": 0.45,
-   "ratio": 4.44,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    8,
-    2,
-    0
-   ],
-   "articles": [
-    {
-     "id": "81f8e35e438f7d08",
-     "title": "ローソン『プレミアムロールケーキ』に限定味、ずんだ・和栗・メロン…全国7地域で“ご当地”仕様に",
-     "link": "https://www.sanyonews.jp/article/1972244?kw=2024%3Cbr",
-     "source": "山陽新聞",
-     "image": "https://static.sanyonews.jp/image/article/size1/7/1/a/1/71a1a7d660a0060144a022ca41e2ff2e_1.jpg"
-    },
-    {
-     "id": "947e88bcce2dee60",
-     "title": "ローソン、味仙・七宝麻辣湯・重慶飯店監修の“痺れ・旨辛グルメ”発売 名店の味を手頃な価格で",
-     "link": "https://www.sanyonews.jp/article/2029778?kw=%E5%8C%BB%E7%99%82",
-     "source": "山陽新聞",
-     "image": "https://static.sanyonews.jp/image/article/size1/f/0/6/f/f06f34a6ac8d7d14912a39623e07d51e_1.jpg"
-    },
-    {
-     "id": "c052a1b1b2cdcacf",
-     "title": "ローソン、新年は“いちご祭り” 2日間限定ロールケーキに”まるで飲むいちごミルク”なシュー、いちご3.5個分サンド…新作21品ずらり",
-     "link": "https://www.oricon.co.jp/news/2502495/full/",
-     "source": "オリコンニュース",
-     "image": "https://contents.oricon.co.jp/upimg/news/2503000/2502495/20261225_160813_p_o_10407487.jpg"
-    }
-   ]
-  },
-  {
-   "label": "いちご",
-   "q": "いちご",
-   "kind": "dish",
-   "recent": 6,
-   "base_per_day": 0.73,
-   "ratio": 2.04,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    1,
-    0,
-    2,
-    1,
-    0,
-    1,
-    0,
-    1,
-    2,
-    3,
-    0,
-    3
-   ],
-   "articles": [
-    {
-     "id": "d7faa74c0f0873dc",
-     "title": "キル フェ ボンで楽しむ苺づくしの2週間！4種のショートケーキタルトが期間限定で登場",
-     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-665623",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-665623.jpg"
-    },
-    {
-     "id": "f08f55fd776ba1b4",
-     "title": "松坂屋名古屋店、いちごの菓子や喫茶メニューを1月6日から展開",
-     "link": "https://news.toremaga.com/gourmet/sweets/4432977.html",
-     "source": "とれまがニュース",
-     "image": "https://news.toremaga.com/gourmet/sweets/4432977.html/opengraph-image/"
-    },
-    {
-     "id": "c515507c6c8aa637",
-     "title": "松坂屋名古屋店“My Sweet Strawberry！いちごに恋して”｜パフェや大福 ...",
-     "link": "https://dtimes.jp/post-1526471/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-871aab6b95d8b752e332bc8d1b2befa7-20261227-925d40.jpg"
-    }
-   ]
-  },
-  {
-   "label": "ケーキ",
-   "q": "ケーキ",
-   "kind": "dish",
-   "recent": 5,
-   "base_per_day": 0.64,
-   "ratio": 1.89,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    2,
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    2,
-    2,
-    2,
-    1
-   ],
-   "articles": [
-    {
-     "id": "d7faa74c0f0873dc",
-     "title": "キル フェ ボンで楽しむ苺づくしの2週間！4種のショートケーキタルトが期間限定で登場",
-     "link": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-665623",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-665623.jpg"
-    },
-    {
-     "id": "6d935a14f1388f17",
-     "title": "【中評価】「クリスマス限定ご褒美ケーキ🍰 粉糖 抹... - 抹茶のクリスマスツリー」のクチコミ・評価 - まこぴーさん",
-     "link": "https://mognavi.jp/assessment/11433835",
-     "source": "もぐナビ",
-     "image": "https://img1.esimg.jp/resize/320x320/image/food/02/39/01/3708528.jpg"
-    },
-    {
-     "id": "81f8e35e438f7d08",
-     "title": "ローソン『プレミアムロールケーキ』に限定味、ずんだ・和栗・メロン…全国7地域で“ご当地”仕様に",
-     "link": "https://www.sanyonews.jp/article/1972244?kw=2024%3Cbr",
-     "source": "山陽新聞",
-     "image": "https://static.sanyonews.jp/image/article/size1/7/1/a/1/71a1a7d660a0060144a022ca41e2ff2e_1.jpg"
-    }
-   ]
-  }
- ]
+ "items": []
 }
