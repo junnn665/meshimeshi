@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-28T08:40:35+09:00",
+ "updated": "2026-12-28T14:57:40+09:00",
  "items": 392,
  "with_image": 367,
- "google_decode_ok": 14,
+ "google_decode_ok": 22,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "thetv.jp: og:image なし (51947 文字)",
-  "plus.chunichi.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
+  "www.msn.com: og:image なし (43238 文字)",
+  "plus.chunichi.co.jp: og:image なし (1262 文字)",
   "www.goobike.com: URLError: <urlopen error timed out>"
  ]
 }
