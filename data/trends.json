@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-29T08:05:43+00:00",
+ "updated": "2026-12-29T16:28:28+00:00",
  "days": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
@@ -14,7 +13,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "recent_days": 3,
  "items": [
@@ -32,7 +32,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -40,6 +39,7 @@
     0,
     0,
     3,
+    0,
     0
    ],
    "articles": [
@@ -63,54 +63,6 @@
      "link": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122801/",
      "source": "もぐナビ",
      "image": "https://mognavi.jp/image/cache/blog/blog_eyecatch_og_image_recommend-hot2026122801.jpg?ts=1798408860000"
-    }
-   ]
-  },
-  {
-   "label": "パフェ",
-   "q": "パフェ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.18,
-   "ratio": 2.26,
-   "new": false,
-   "daily": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    2
-   ],
-   "articles": [
-    {
-     "id": "107425df705d45ee",
-     "title": "【名古屋栄三越】完全会員制パフェバー「Remake easy」が「Tea Picknic 2027」に出店！フランスの名店で修行した2人のパティシエによる限定コラボパフェが登場",
-     "link": "https://news.infoseek.co.jp/article/prtimes_000000148_000108055/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png"
-    },
-    {
-     "id": "52f958bb90cef47a",
-     "title": "名古屋栄三越“Tea Picknic 2027”Remake easy｜薄い飴を崩して味わう限定洋梨パフェ",
-     "link": "https://dtimes.jp/post-1528683/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-1755bf25fff51845794fd9dde5eced67-20261229-96b0f1.jpg"
-    },
-    {
-     "id": "c515507c6c8aa637",
-     "title": "松坂屋名古屋店“My Sweet Strawberry！いちごに恋して”｜パフェや大福 ...",
-     "link": "https://dtimes.jp/post-1526471/",
-     "source": "dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-871aab6b95d8b752e332bc8d1b2befa7-20261227-925d40.jpg"
     }
    ]
   }

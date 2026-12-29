@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-29T17:05:10+09:00",
- "items": 391,
- "with_image": 368,
- "google_decode_ok": 22,
+ "updated": "2026-12-30T01:27:57+09:00",
+ "items": 393,
+ "with_image": 371,
+ "google_decode_ok": 19,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden",
   "www.goobike.com: URLError: <urlopen error timed out>"
  ]
 }
