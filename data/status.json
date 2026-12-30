@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-30T12:25:53+09:00",
- "items": 393,
- "with_image": 373,
- "google_decode_ok": 16,
+ "updated": "2026-12-30T20:44:22+09:00",
+ "items": 391,
+ "with_image": 372,
+ "google_decode_ok": 14,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
+  "thetv.jp: og:image なし (45426 文字)",
   "www.goobike.com: URLError: <urlopen error timed out>"
  ]
 }
