@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-31T07:52:18+00:00",
+ "updated": "2026-12-31T16:17:05+00:00",
  "days": [
-  "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
@@ -14,70 +13,22 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "recent_days": 3,
  "items": [
-  {
-   "label": "パフェ",
-   "q": "パフェ",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.27,
-   "ratio": 1.93,
-   "new": false,
-   "daily": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    3,
-    0,
-    0
-   ],
-   "articles": [
-    {
-     "id": "f2b478d8a9475dbf",
-     "title": "Remake easy、名古屋栄三越で洋梨と紅茶のパフェを限定提供",
-     "link": "https://news.toremaga.com/gourmet/sweets/4434843.html",
-     "source": "とれまがニュース",
-     "image": "https://news.toremaga.com/gourmet/sweets/4434843.html/opengraph-image/"
-    },
-    {
-     "id": "107425df705d45ee",
-     "title": "【名古屋栄三越】完全会員制パフェバー「Remake easy」が「Tea Picknic 2027」に出店！フランスの名店で修行した2人のパティシエによる限定コラボパフェが登場",
-     "link": "https://news.infoseek.co.jp/article/prtimes_000000148_000108055/",
-     "source": "Infoseek",
-     "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png"
-    },
-    {
-     "id": "52f958bb90cef47a",
-     "title": "名古屋栄三越“Tea Picknic 2027”Remake easy｜薄い飴を崩して味わう限定洋梨パフェ",
-     "link": "https://dtimes.jp/post-1528683/",
-     "source": "Dtimes",
-     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-1755bf25fff51845794fd9dde5eced67-20261229-96b0f1.jpg"
-    }
-   ]
-  },
   {
    "label": "ハンバーグ",
    "q": "ハンバーグ",
    "kind": "dish",
    "recent": 2,
-   "base_per_day": 0.18,
-   "ratio": 1.62,
+   "base_per_day": 0.09,
+   "ratio": 1.96,
    "new": false,
    "daily": [
     0,
     0,
-    1,
     0,
     0,
     0,
@@ -88,7 +39,8 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "articles": [
     {
@@ -104,6 +56,47 @@
      "link": "https://news.infoseek.co.jp/article/itmedia_nlab_4113217/",
      "source": "Infoseek",
      "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4113217_0-enlarge.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ひつまぶし・うなぎ",
+   "q": "ひつまぶし",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "articles": [
+    {
+     "id": "6057c732b2a5b76d",
+     "title": "【実際の投稿】ひつまぶし、天むす、コンパルのサンドイッチ…ジョージア大使、家族で名古屋グルメ満喫",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zLTRvdXJtaDc1TUhKbmJIZHVJVXZ4Mi0xZVBXd0c2RFhWY0VHbVQ3Y0lqOGJUT2V6R1R3Um9BNGZ4bi1OWmtJWThMNHlJWXkyNnowQw?oc=5",
+     "source": "中日新聞Web",
+     "image": null
+    },
+    {
+     "id": "d27bf92daf01fd7d",
+     "title": "【2026年】浜松市のグルメ年間アクセスランキングTOP10！ニューオープンのコッペパンや名物うなぎを押さえ、1位に輝いたのは？",
+     "link": "https://topics.smt.docomo.ne.jp/article/ats_sbs/region/ats_sbs-2125713",
+     "source": "ｄメニューニュース",
+     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png"
     }
    ]
   }
