@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:59:00+00:00",
+ "updated": "2026-12-31T07:52:18+00:00",
  "days": [
   "2026-12-18",
   "2026-12-19",
@@ -63,6 +63,47 @@
      "link": "https://dtimes.jp/post-1528683/",
      "source": "Dtimes",
      "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-1755bf25fff51845794fd9dde5eced67-20261229-96b0f1.jpg"
+    }
+   ]
+  },
+  {
+   "label": "ハンバーグ",
+   "q": "ハンバーグ",
+   "kind": "dish",
+   "recent": 2,
+   "base_per_day": 0.18,
+   "ratio": 1.62,
+   "new": false,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "articles": [
+    {
+     "id": "6fc9c83032f5b9dd",
+     "title": "愛知県の「ハンバーグ」の名店10選！ あなたの好きなお店はどこ？ | 愛知県 ねとらぼリサーチ",
+     "link": "https://nlab.itmedia.co.jp/research/articles/4116034/",
+     "source": "ねとらぼ",
+     "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/11/1795507190_1718398730_pixta_85545815_M-min.jpg"
+    },
+    {
+     "id": "164bbc5aa9b2755b",
+     "title": "愛知県の「ハンバーグの名店」であなたの好きなお店はどこ？ 「挽き肉のトリコ 栄店」「Beef Junkie」などを紹介！",
+     "link": "https://news.infoseek.co.jp/article/itmedia_nlab_4113217/",
+     "source": "Infoseek",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4113217_0-enlarge.jpg"
     }
    ]
   }
