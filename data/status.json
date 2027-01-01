@@ -1,9 +1,12 @@
 {
- "updated": "2027-01-01T07:36:26+09:00",
- "items": 394,
- "with_image": 361,
- "google_decode_ok": 16,
+ "updated": "2027-01-01T12:42:42+09:00",
+ "items": 392,
+ "with_image": 357,
+ "google_decode_ok": 18,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": []
+ "image_failures": [
+  "www.ozmall.co.jp: HTTPError: HTTP Error 403: Forbidden",
+  "news.nicovideo.jp: HTTPError: HTTP Error 403: Forbidden"
+ ]
 }
