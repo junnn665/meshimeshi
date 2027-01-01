@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:43:08+00:00",
+ "updated": "2027-01-01T12:32:51+00:00",
  "days": [
   "2026-12-19",
   "2026-12-20",
@@ -22,14 +22,13 @@
    "label": "ひつまぶし・うなぎ",
    "q": "ひつまぶし",
    "kind": "dish",
-   "recent": 2,
-   "base_per_day": 0.09,
-   "ratio": 1.96,
-   "new": false,
+   "recent": 3,
+   "base_per_day": 0.0,
+   "ratio": 3.5,
+   "new": true,
    "daily": [
     0,
     0,
-    1,
     0,
     0,
     0,
@@ -38,7 +37,8 @@
     0,
     0,
     0,
-    1,
+    0,
+    2,
     1,
     0
    ],
@@ -49,6 +49,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zLTRvdXJtaDc1TUhKbmJIZHVJVXZ4Mi0xZVBXd0c2RFhWY0VHbVQ3Y0lqOGJUT2V6R1R3Um9BNGZ4bi1OWmtJWThMNHlJWXkyNnowQw?oc=5",
      "source": "中日新聞Web",
      "image": null
+    },
+    {
+     "id": "0dcf3ebf42fcb6b8",
+     "title": "【楽天トラベル ブラックフライデー】朝食がおいしい名古屋のホテル5選！ひつまぶしや味噌カツ、きしめんなど名古屋めしが朝から味わえる",
+     "link": "https://www.walkerplus.com/article/1459333/",
+     "source": "ウォーカープラス",
+     "image": "https://news.walkerplus.com/article/1459333/19244669_615.jpg"
     },
     {
      "id": "d27bf92daf01fd7d",
