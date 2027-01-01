@@ -1,7 +1,6 @@
 {
- "updated": "2027-01-01T12:32:51+00:00",
+ "updated": "2027-01-01T20:47:15+00:00",
  "days": [
-  "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
@@ -14,58 +13,11 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "recent_days": 3,
  "items": [
-  {
-   "label": "ひつまぶし・うなぎ",
-   "q": "ひつまぶし",
-   "kind": "dish",
-   "recent": 3,
-   "base_per_day": 0.0,
-   "ratio": 3.5,
-   "new": true,
-   "daily": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    1,
-    0
-   ],
-   "articles": [
-    {
-     "id": "6057c732b2a5b76d",
-     "title": "【実際の投稿】ひつまぶし、天むす、コンパルのサンドイッチ…ジョージア大使、家族で名古屋グルメ満喫",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zLTRvdXJtaDc1TUhKbmJIZHVJVXZ4Mi0xZVBXd0c2RFhWY0VHbVQ3Y0lqOGJUT2V6R1R3Um9BNGZ4bi1OWmtJWThMNHlJWXkyNnowQw?oc=5",
-     "source": "中日新聞Web",
-     "image": null
-    },
-    {
-     "id": "0dcf3ebf42fcb6b8",
-     "title": "【楽天トラベル ブラックフライデー】朝食がおいしい名古屋のホテル5選！ひつまぶしや味噌カツ、きしめんなど名古屋めしが朝から味わえる",
-     "link": "https://www.walkerplus.com/article/1459333/",
-     "source": "ウォーカープラス",
-     "image": "https://news.walkerplus.com/article/1459333/19244669_615.jpg"
-    },
-    {
-     "id": "d27bf92daf01fd7d",
-     "title": "【2026年】浜松市のグルメ年間アクセスランキングTOP10！ニューオープンのコッペパンや名物うなぎを押さえ、1位に輝いたのは？",
-     "link": "https://topics.smt.docomo.ne.jp/article/ats_sbs/region/ats_sbs-2125713",
-     "source": "ｄメニューニュース",
-     "image": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png"
-    }
-   ]
-  },
   {
    "label": "ハンバーグ",
    "q": "ハンバーグ",
@@ -79,7 +31,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -88,6 +39,7 @@
     0,
     0,
     2,
+    0,
     0
    ],
    "articles": [

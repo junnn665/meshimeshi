@@ -1,13 +1,11 @@
 {
- "updated": "2027-01-01T21:32:24+09:00",
+ "updated": "2027-01-02T05:46:52+09:00",
  "items": 389,
- "with_image": 355,
- "google_decode_ok": 23,
+ "with_image": 356,
+ "google_decode_ok": 14,
  "google_decode_failed": 0,
  "google_decode_samples": [],
  "image_failures": [
-  "tver.jp: og:image なし (18590 文字)",
-  "www.chukei-news.co.jp: HTTPError: HTTP Error 403: Forbidden",
-  "www.msn.com: og:image なし (43000 文字)"
+  "www.chukei-news.co.jp: HTTPError: HTTP Error 403: Forbidden"
  ]
 }
