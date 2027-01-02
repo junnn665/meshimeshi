@@ -1,11 +1,9 @@
 {
- "updated": "2027-01-02T05:46:52+09:00",
+ "updated": "2027-01-02T10:55:04+09:00",
  "items": 389,
- "with_image": 356,
- "google_decode_ok": 14,
+ "with_image": 357,
+ "google_decode_ok": 17,
  "google_decode_failed": 0,
  "google_decode_samples": [],
- "image_failures": [
-  "www.chukei-news.co.jp: HTTPError: HTTP Error 403: Forbidden"
- ]
+ "image_failures": []
 }
